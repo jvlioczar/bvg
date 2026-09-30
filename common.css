@@ -32,7 +32,7 @@ a, button {
   cursor: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'><g transform='translate(4,2) rotate(45 12 14)'><path d='M12 0C6.5 0 2 4.5 2 10c0 7.5 10 18 10 18s10-10.5 10-18C22 4.5 17.5 0 12 0z' fill='%23d4a847'/></g></svg>") 6 26, pointer;
 }
 
-body { background: var(--cream); font-family: 'DM Sans', sans-serif; color: var(--text); }
+body { background: var(--cream); font-family: 'Albert Sans', sans-serif; color: var(--text); }
 
 /* ── NAV ── */
 .nav {
@@ -203,7 +203,7 @@ body { background: var(--cream); font-family: 'DM Sans', sans-serif; color: var(
 .share-toast {
   position: fixed; left: 24px; bottom: 78px; z-index: 90;
   background: var(--forest); color: var(--cream);
-  font-family: 'DM Sans', sans-serif; font-size: 13px; font-weight: 600;
+  font-family: 'Albert Sans', sans-serif; font-size: 13px; font-weight: 600;
   padding: 9px 16px; border-radius: 8px;
   box-shadow: 0 6px 20px rgba(26, 58, 42, 0.25);
   opacity: 0; visibility: hidden; transform: translateY(6px);
@@ -347,7 +347,7 @@ body { background: var(--cream); font-family: 'DM Sans', sans-serif; color: var(
 @media (max-width: 768px) { .suggest-grid { grid-template-columns: 1fr; } }
 /* RATING CONFIDENCE TOOLTIP (see partials.js) */
 [data-conf-votes]{cursor:help}
-.conf-tip-bubble{position:fixed;z-index:10000;max-width:260px;padding:10px 14px;border-radius:10px;background:#1a3a2a;color:#f7f2e8;font-family:'DM Sans',sans-serif;font-size:12px;line-height:1.5;box-shadow:0 8px 24px rgba(26,58,42,0.25);pointer-events:none;opacity:0;transform:translateY(4px);transition:opacity .15s ease,transform .15s ease}
+.conf-tip-bubble{position:fixed;z-index:10000;max-width:260px;padding:10px 14px;border-radius:10px;background:#1a3a2a;color:#f7f2e8;font-family:'Albert Sans',sans-serif;font-size:12px;line-height:1.5;box-shadow:0 8px 24px rgba(26,58,42,0.25);pointer-events:none;opacity:0;transform:translateY(4px);transition:opacity .15s ease,transform .15s ease}
 .conf-tip-bubble.visible{opacity:1;transform:translateY(0)}
 .conf-tip-bubble strong{display:block;font-size:13px;color:#d4a847;margin-bottom:2px}
 .conf-tip-bubble span{display:block;opacity:.9}
