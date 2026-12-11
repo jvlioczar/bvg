@@ -611,7 +611,7 @@ body .page-header > .page-tagline { justify-self: start; }
 
 /* logo collapsed (BVG): pull the G a little closer to the V */
 .logo-word { transition: margin-left 0.8s cubic-bezier(0.4, 0, 0.2, 1); }
-.nav-logo:has(.logo-collapse.collapsed) .logo-word:nth-child(8) { margin-left: calc(-0.07em + 2px); }
+.nav-logo:has(.logo-collapse.collapsed) .logo-word:nth-child(8) { margin-left: calc(-0.07em + 1px); }
 
 /* top header: Contribute / About as flat buttons, same style as the site's other buttons */
 .nav-meta { gap: 10px; }
@@ -647,3 +647,8 @@ body .explore-card-cta, body .section-cta, body .back-link, body .filter-btn, bo
 body .filter-clear, body .content-filter select, body .cta-link, body .contact-btn, body .social-link,
 body .footer-nav a, body .nf-links a, body .card-btn, body .lang-btn, body .nav-tab,
 body .nav-search-input, body .social-btn, body .web-link { border-radius: 10px !important; }
+
+/* icons: slightly rounded corners (a thin round-joined stroke in the fill colour softens every sharp corner) */
+.ico { overflow: visible; }
+.ico .a { stroke: currentColor; stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+.ico .b { stroke: var(--ic-b, #fff); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
