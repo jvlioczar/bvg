@@ -47,7 +47,7 @@ body{overflow-x:hidden}
 .finder-filters{background:white;border-radius:14px;padding:24px 28px;border: none;margin-bottom:36px}
 .search-box{position:relative;margin-bottom:22px}
 .search-input{width:100%;padding:11px 16px 11px 40px;border: none;border-radius:10px;font-family:'Cabin',sans-serif;font-size:14px;background:white;color:var(--text);transition:border-color 0.25s,box-shadow 0.25s;outline:none}
-.search-input:focus{border-color:var(--leaf);box-shadow: 0 0 0 3px rgba(var(--accent-rgb),0.1);}
+.search-input:focus{box-shadow: 0 0 0 3px rgba(var(--accent-rgb),0.1);}
 .search-input::placeholder{color:var(--sage)}
 .search-icon{position:absolute;left:14px;top:50%;transform:translateY(-50%);width:16px;height:16px;color:var(--sage);pointer-events:none}
 .finder-filters-label{font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;font-size:12px;color:var(--forest);letter-spacing:1px;margin-bottom:16px}
@@ -56,8 +56,8 @@ body{overflow-x:hidden}
 .filter-group-label{font-size:10px;font-weight:600;color:var(--sage);letter-spacing:0.6px;text-transform:uppercase;margin-bottom:8px}
 .filter-chips{display:flex;flex-wrap:wrap;gap:8px}
 .filter-chip{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;background:rgba(var(--accent-rgb),0.04);border:1px solid rgba(var(--accent-rgb),0.12);border-radius:100px;font-size:13px;font-weight:500;color:var(--text);transition:all 0.2s ease;user-select:none}
-.filter-chip:hover{background:rgba(var(--accent-rgb),0.09);border-color:rgba(var(--accent-rgb),0.2)}
-.filter-chip.active{background:var(--forest);border-color:var(--forest);color:var(--cream)}
+.filter-chip:hover{background:rgba(var(--accent-rgb),0.09);}
+.filter-chip.active{background:var(--forest);color:var(--cream)}
 .filter-status{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:18px;padding-top:16px;border-top: none}
 .filter-count{font-size:13px;color:var(--sage)}
 .filter-count span{font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;font-weight:700;font-size:15px;color:var(--forest)}
