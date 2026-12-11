@@ -66,6 +66,8 @@ function siteThemeOf(file) {
     theme: hit ? hit.theme : (brandPages.indexOf(file) !== -1 ? 'brand' : 'food'),
     // pages outside the seven sections (home, About, Contribute, Privacy, Site map): the tab row hides once the page is scrolled (see common.css)
     tabsAutohide: ['index.html', 'about.html', 'contribute.html', 'privacy.html', 'site-map.html'].indexOf(file) !== -1,
+    // the home page has the sections in its hero, so on computers it has no tab row at all (see common.css)
+    home: file === 'index.html',
   };
 }
 (function applySiteTheme() {
@@ -74,6 +76,7 @@ function siteThemeOf(file) {
   const page = siteThemeOf(file);
   document.documentElement.setAttribute('data-theme', page.theme);
   if (page.tabsAutohide) document.documentElement.setAttribute('data-tabs-autohide', '');
+  if (page.home) document.documentElement.setAttribute('data-home', '');
 })();
 
 // Portuguese labels for the header and footer, applied when the visitor switches language (see applySiteChromeLang).

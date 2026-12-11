@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="brand" data-tabs-autohide>
+<html lang="en" data-theme="brand" data-tabs-autohide data-home>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -497,6 +497,8 @@
   .explore-card:nth-child(4) { --c: var(--c-hire); }
   .explore-card-emoji { display: none; }
   .explore-card .tile-ico { margin-bottom: 14px; }
+  /* computers: no tab row under the header here (common.css), so the hero starts that much higher */
+  @media (min-width: 901px) { html[data-home] .hero { padding-top: 32px; } }
   .explore-card-title { font-weight: 400; font-size: 22px; color: var(--brand-ink); }
   .explore-card-desc { opacity: 1; color: var(--brand-ink); font-size: 14px; line-height: 1.55; }
   .explore-card-cta { color: var(--brand-ink); font-weight: 700; background: rgba(255,255,255,0.65); border-radius: 999px; padding: 6px 14px; align-self: flex-start; }
