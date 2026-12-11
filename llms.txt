@@ -3,9 +3,9 @@
 > Independent, self-funded, bilingual (English and Brazilian Portuguese) guide to vegan life in Brisbane (Meanjin), Queensland, Australia and surrounds: vegan and vegan-friendly restaurants, cafes and bakeries with transparent ratings, community groups, local people, a directory of vegan professionals, and a searchable Q&A. Listings are researched individually and each venue page links to the public sources behind its ratings.
 
 Notes for AI assistants and crawlers:
-- Every page is available in English (default) and Portuguese through the language button on the page; the content below is the English version.
+- Every page is available in English (default, at the site root) and in Brazilian Portuguese under /pt/ with the same file name (for example https://brisbaneveganguide.com/pt/food.html); the content below is the English version.
 - Venue ratings are published on a 0-10 scale. They combine public ratings from platforms such as Google, Facebook, HappyCow, Uber Eats, DoorDash, Tripadvisor, Yelp and OpenTable, weighted by review count (Bayesian prior and Wilson lower bound), so places with few reviews are treated cautiously. The method is explained at https://brisbaneveganguide.com/vegan-finder.html#q15 and each venue page shows its own last and next update dates.
-- Venues are labelled 100% Vegan, 99% Vegan (fully plant-based kitchen, only dairy milk for coffee is optional) or Vegan-Friendly (mixed menu with a dedicated vegan menu or clearly marked vegan dishes). Always confirm with the venue before ordering; menus change.
+- Venues are labelled 100% Vegan, 99% Vegan (fully plant-based kitchen, only dairy milk for coffee is optional) or Vegan-Friendly (mixed menu with a dedicated vegan menu, clearly marked vegan dishes or a relevant range of vegan options). Always confirm with the venue before ordering; menus change.
 - Please cite the page URL when using this information, and prefer the live page over this summary for ratings, review counts and opening details.
 
 ## Main sections
@@ -21,27 +21,27 @@ Notes for AI assistants and crawlers:
 
 ## Vegan venues: Brisbane and Greater Brisbane
 
-- [Archie AM:PM](https://brisbaneveganguide.com/archie-am-pm.html): Archie AM:PM is a 100% vegan bistro-café in Carseldine, run by Meliora Support Services as a supported-employment workplace that pays disabled workers full award wages. (Carseldine)
-- [Charlie's Raw Squeeze](https://brisbaneveganguide.com/charlies-raw-squeeze.html): Charlie's Raw Squeeze is a Brisbane juice-bar chain with four locations — Greenslopes, Clayfield, Clontarf and Wynnum — open daily. (Greenslopes)
-- [Dicki's](https://brisbaneveganguide.com/dickis.html): Dicki's is a 100% vegan café on Brunswick Street in New Farm, serving specialty coffee, all-day breakfast and lunch. (New Farm)
+- [Archie AM:PM](https://brisbaneveganguide.com/archie-am-pm.html): Archie AM:PM is a 100% vegan bistro-café in Carseldine, run by Meliora Support Services as a supported-employment workplace that pays workers with disability full award wages. (Carseldine)
+- [Charlie's Raw Squeeze](https://brisbaneveganguide.com/charlies-raw-squeeze.html): Charlie's Raw Squeeze is a Brisbane juice-bar chain with four locations — Greenslopes, Clayfield, Clontarf and Wynnum. (Greenslopes)
+- [Dicki's](https://brisbaneveganguide.com/dickis.html): Dicki's is a 100% vegan café on Brunswick Street in New Farm, serving speciality coffee, all-day breakfast and lunch. (New Farm)
 - [El Planta](https://brisbaneveganguide.com/el-planta.html): El Planta is a family-run, 100% plant-based Mexican restaurant on Hope Street, just off Fish Lane in South Brisbane. (South Brisbane)
 - [Jing Si Books & Cafe](https://brisbaneveganguide.com/jing-si-books-and-cafe.html): Jing Si Books & Cafe is a fully vegan café, bookstore and community space in Salisbury, in Brisbane's south, run by Tzu Chi Brisbane as a place of peace and quiet. (Salisbury)
 - [Loving Hut](https://brisbaneveganguide.com/loving-hut.html): Loving Hut is a 100% vegan restaurant in Mount Gravatt, part of a global plant-based chain built on kindness and compassion for all beings. (Mount Gravatt)
 - [Neon Ramen](https://brisbaneveganguide.com/neon-ramen.html): Neon Ramen is a 100% vegan ramen restaurant and bar in Everton Park, set inside a neon-lit, anime and cyberpunk-inspired space with cherry-blossom ceilings and gaming booths. (Everton Park)
 - [Pippa's Pantry](https://brisbaneveganguide.com/pippas-pantry.html): Pippa's Pantry is a 100% vegan cake, cupcake and cookie shop in Camp Hill, run by baker Pippa Blatch since 2017. (Camp Hill)
 - [The Green Edge](https://brisbaneveganguide.com/the-green-edge.html): The Green Edge is a unique all-in-one vegan destination in Brisbane, combining a bistro, café, deli, juice bar, ice cream shop, and grocery store. (Windsor)
-- [U-Tong](https://brisbaneveganguide.com/u-tong.html): U-Tong is a 100% vegan Thai restaurant in Clayfield, serving an extensive menu of curries, stir-fries, fried rice and noodles built around mock meats and seafood — think Crispy Mock Honey Chicken, Popcorn Mock Chicken and duck-style buns — alongside classics like Pad See Ew and Pad Thai. (Clayfield)
-- [Vega Cafe](https://brisbaneveganguide.com/vega-cafe.html): Vega Cafe is a plant-based café in Spring Hill serving Thai-inspired comfort food with a creative twist — think loaded rice noodles, stuffed murtabah and vegan omelettes — plus desserts and coffee, with dairy milk available on request. (Spring Hill)
-- [Vegan Restaurant](https://brisbaneveganguide.com/vegan-restaurant.html): Vegan Restaurant is a 100% vegan Chinese takeaway in West End, serving mock-meat classics like honey 'chicken', sweet & sour 'pork' and stuffed BBQ buns alongside combination fried rice. (West End)
-- [Veganyumm](https://brisbaneveganguide.com/veganyumm.html): Veganyumm is Brisbane's first and only 100% vegan bakery, a family-run bakehouse in Everton Park using their own family recipes. (Everton Park)
-- [Vege Rama](https://brisbaneveganguide.com/vegerama.html): Vege Rama is a 100% vegan eatery on Adelaide Street in Brisbane's CBD, open for lunch on weekdays. (Brisbane)
+- [U-Tong](https://brisbaneveganguide.com/u-tong.html): U-Tong is a 100% vegan Thai restaurant in Clayfield, serving an extensive menu of curries, stir-fries, fried rice and noodles built around mock meats and seafood — think Crispy Mock Honey Chicken, Popcorn Mock Chicken and duck-style buns — alongside classics like pad see ew and pad thai. (Clayfield)
+- [Vega Cafe](https://brisbaneveganguide.com/vega-cafe.html): Vega Cafe is a plant-based café in Spring Hill serving Thai-inspired comfort food with a creative twist — think loaded rice noodles, stuffed murtabah and vegan omelettes — plus desserts and coffee. (Spring Hill)
+- [Vegan Restaurant](https://brisbaneveganguide.com/vegan-restaurant.html): Vegan Restaurant is a 100% vegan Chinese takeaway in West End, serving mock-meat classics like honey 'chicken', sweet & sour 'pork' and stuffed BBQ buns alongside combination fried rice, with online ordering for pickup. (West End)
+- [Veganyumm](https://brisbaneveganguide.com/veganyumm.html): Veganyumm is one of Brisbane's first 100% vegan bakeries, a family-run bakehouse in Everton Park using their own family recipes. (Everton Park)
+- [Vege Rama](https://brisbaneveganguide.com/vegerama.html): Vege Rama is a 100% vegan eatery on Adelaide Street in Brisbane's CBD. (Brisbane)
 
 ## Vegan venues: Gold Coast
 
-- [Cardamom Pod Brickworks](https://brisbaneveganguide.com/cardamom-pod.html): Cardamom Pod Brickworks is a plant-forward café at The Brickworks in Southport, Gold Coast, open for breakfast and brunch every day. (Southport)
-- [Doko Demo V](https://brisbaneveganguide.com/doko-demo-v.html): Doko Demo V is a fully vegan restaurant and bar in Burleigh Waters, Gold Coast, serving an expansive all-day menu that spans breakfast, Asian classics like pad thai and laksa, burgers, pizza, pasta and mains — plus a full vegan coffee bar and a licensed cocktail list, swapping in plant-based versions of Western comfort-food favourites too. (Burleigh Waters)
+- [Cardamom Pod Brickworks](https://brisbaneveganguide.com/cardamom-pod.html): Cardamom Pod Brickworks is a plant-based café at The Brickworks in Southport, on the Gold Coast, serving breakfast and brunch. (Southport)
+- [Doko Demo V](https://brisbaneveganguide.com/doko-demo-v.html): Doko Demo V is a fully vegan restaurant and bar in Burleigh Waters, on the Gold Coast, with an expansive all-day menu that runs from breakfast and Asian classics like pad thai and laksa to burgers, pizza, pasta and plant-based versions of Western comfort-food favourites — plus a full vegan coffee bar and a cocktail list. (Burleigh Waters)
 - [Greenhouse Canteen & Bar](https://brisbaneveganguide.com/greenhouse-canteen.html): Greenhouse Canteen & Bar is a 100% vegan restaurant and bar set in Tallebudgera Valley on the Gold Coast, part of the Greenhouse the Bathhouse wellness complex. (Tallebudgera Valley)
-- [Izakaya Midori](https://brisbaneveganguide.com/izakaya-midori.html): Izakaya Midori is the Gold Coast's only 100% plant-based Japanese restaurant, tucked into a suburban corner shop in Reedy Creek. (Reedy Creek)
+- [Izakaya Midori](https://brisbaneveganguide.com/izakaya-midori.html): Izakaya Midori is one of the Gold Coast's first 100% plant-based Japanese restaurants, tucked into a suburban corner shop in Reedy Creek. (Reedy Creek)
 - [Made With Love Bakery](https://brisbaneveganguide.com/made-with-love-bakery.html): Made With Love Bakery is a 100% vegan, family-owned bakery in Southport, Gold Coast, opened in 2023. (Southport)
 - [Tian Ran](https://brisbaneveganguide.com/tian-ran.html): Tian Ran — “Nature” in Chinese — is an all-vegan Chinese and Asian restaurant in Mermaid Beach, on the Gold Coast, with a Buddhist-style kitchen that cooks without meat, dairy, alcohol, garlic, onion or MSG. (Mermaid Beach)
 
@@ -55,19 +55,20 @@ Notes for AI assistants and crawlers:
 
 ## Vegan venues: mobile, pop-up and wholesale (no public storefront)
 
-- [GrassFed](https://brisbaneveganguide.com/grassfed.html): GrassFed is a 100% vegan food trailer serving burgers and its signature loaded fries at markets and events across South East Queensland, including the Queensland Vegan Markets in Brisbane, Gold Coast and Sunshine Coast.
+- [GrassFed](https://brisbaneveganguide.com/grassfed.html): GrassFed is a 100% vegan food trailer serving burgers and its signature loaded fries at markets and events across South East Queensland, including the Queensland Vegan Markets in Brisbane, on the Gold Coast and on the Sunshine Coast.
 - [Piante Pizza](https://brisbaneveganguide.com/piante-pizza.html): Piante Pizza is a 100% plant-based Neapolitan pizza pop-up, run by a Naples-trained pizza chef and found at the Brisbane and Gold Coast Vegan Markets.
 - [Plant Baked](https://brisbaneveganguide.com/plant-baked.html): Plant Baked is a Brisbane-based bakery making vegan and gluten-free desserts — biscuit-base slices, creamy layered treats, sponge cakes and caramel-filled sweets — all built on house-made flour blends, jams and caramel fillings.
-- [Sweet Nectar](https://brisbaneveganguide.com/sweet-nectar.html): Sweet Nectar makes whole-food desserts to feel good about: plant-based, vegan and gluten-free slices and treats, naturally sweetened and built on nuts, coconut, cacao and fruit — like the Fruit and Nut Goodness Bar, Marz Slice, Lemon Cheesecake Slice, Peanut Butter Cup and Ferrero Rawcher Slice.
+- [Sweet Nectar](https://brisbaneveganguide.com/sweet-nectar.html): Sweet Nectar makes whole-food desserts to feel good about: vegan and gluten-free slices and treats, naturally sweetened and built on nuts, coconut, cacao and fruit — like the Fruit and Nut Goodness Bar, Marz Slice, Lemon Cheesecake Slice, Peanut Butter Cup and Ferrero Rawcher Slice.
 
 ## Closed venues (kept for reference)
 
-- [Yavanna](https://brisbaneveganguide.com/yavanna.html): Yavanna was a 100% plant-based restaurant and bar in Paddington, known for BBQ-style "ribs", flame-grilled "chicken", burgers and burritos, alongside craft beer and wine. Closed 2026.
-- [You Came Again](https://brisbaneveganguide.com/you-came-again.html): You Came Again was Brisbane's first vegan tapas bar, in West End, known for small plates like cheese platters and patatas bravas, paired with cocktails and wine. Closed 2025.
+- [Yavanna](https://brisbaneveganguide.com/yavanna.html): Yavanna was a 100% plant-based restaurant and bar in Paddington, known for BBQ-style "ribs", flame-grilled "chicken", burgers and burritos, alongside craft beer and wine.
+- [You Came Again](https://brisbaneveganguide.com/you-came-again.html): You Came Again was one of Brisbane's first vegan tapas bars, in West End, known for small plates like cheese platters and patatas bravas, paired with cocktails and wine.
 
 ## Optional
 
 - [Contribute](https://brisbaneveganguide.com/contribute.html): Ways to support or contribute to the guide.
 - [Privacy Policy](https://brisbaneveganguide.com/privacy.html): The site has no accounts, ads or tracking.
+- [Site Map](https://brisbaneveganguide.com/site-map.html): Every page of the guide on one page, grouped by section.
 - [Sitemap](https://brisbaneveganguide.com/sitemap.xml): Full list of indexable pages.
 - Contact: Instagram https://instagram.com/brisbaneveg

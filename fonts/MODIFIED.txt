@@ -1,0 +1,6 @@
+bbh-hegarty.woff2 is a modified version of BBH Hegarty (Copyright 2025 The BBH Project Authors, https://github.com/Studio-DRAMA/BBH),
+released under the SIL Open Font License 1.1 (see OFL-BBH-Hegarty.txt).
+
+Changes made for Brisbane Vegan Guide, December 2026: accented Latin letters were added (grave, acute, circumflex, tilde, dieresis
+and macron on the vowels, c-cedilla and n-tilde, upper and lower case), with kerning copied from the unaccented letters.
+The other three font files are unmodified subsets of Archivo Black and Cabin.

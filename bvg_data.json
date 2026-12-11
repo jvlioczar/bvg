@@ -11,16 +11,16 @@
     "extra_links": { "wanderlog": "https://wanderlog.com/place/details/12040593/archie-am-pm" },
     "tags": ["100% Vegan", "Bistro", "Café", "Burgers", "Desserts", "Coffee"],
     "desc": {
-      "en": "Archie AM:PM is a 100% vegan bistro-café in Carseldine, run by Meliora Support Services as a supported-employment workplace that pays disabled workers full award wages. Open Wednesday to Sunday under executive chef Kya Knights, it serves globally-inspired plant-based dishes — from smash burgers and loaded yiros to house-baked desserts and creative coffee.",
-      "pt": "O Archie AM:PM é um bistrô-café 100% vegano em Carseldine, administrado pela Meliora Support Services como um espaço de emprego apoiado que paga salário integral a trabalhadores com deficiência. Aberto de quarta a domingo sob o comando da chef executiva Kya Knights, serve pratos plant-based com influências de várias partes do mundo — de hambúrgueres smash a yiros recheados, além de sobremesas caseiras e cafés criativos."
+      "en": "Archie AM:PM is a 100% vegan bistro-café in Carseldine, run by Meliora Support Services as a supported-employment workplace that pays workers with disability full award wages. Under executive chef Kya Knights, it serves globally inspired plant-based dishes — from smash burgers and loaded yiros to house-baked desserts and creative coffee.",
+      "pt": "O Archie AM:PM é um bistrô-café 100% vegano em Carseldine, administrado pela Meliora Support Services como um espaço de emprego apoiado que paga salário integral a trabalhadores com deficiência. Sob o comando da chef executiva Kya Knights, serve pratos à base de plantas com influências de várias partes do mundo — de hambúrgueres smash a yiros recheados, além de sobremesas caseiras e cafés criativos."
     },
     "instagram_reel": "https://www.instagram.com/reel/DdZ6HsaTQZC/embed/",
     "web": { "site": "https://meliora.org.au/pages/archie-cafe", "instagram": "https://instagram.com/archieampm", "facebook": "https://facebook.com/archieampm/", "tiktok": "" },
     "address": "Shop 23, 735 Beams Rd, Carseldine, QLD 4034",
     "maps_url": "https://www.google.com/maps/search/Shop+23+735+Beams+Rd+Carseldine+QLD+4034",
     "why": {
-      "en": "A social-enterprise café that pays disabled workers full award wages, serving bold, globally-inspired plant-based food Wednesday to Sunday.",
-      "pt": "Um café de empreendimento social que paga salário integral a trabalhadores com deficiência, servindo comida plant-based e criativa de quarta a domingo."
+      "en": "A social-enterprise café that pays workers with disability full award wages, serving bold, globally inspired plant-based food.",
+      "pt": "Um café de empreendimento social que paga salário integral a trabalhadores com deficiência, com comida à base de plantas, ousada e de inspiração global."
     },
     "what_to_order": {
       "en": "Korean Fried 'Chicken' Burger, Cheesy Smash Burger, Gado Gado and a Peanut Brownie for dessert.",
@@ -32,7 +32,7 @@
     },
     "words_from_owner": {
       "en": "The owner of this venue will leave a personal message here soon — stay tuned!",
-      "pt": "O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique ligado!"
+      "pt": "O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique de olho!"
     },
     "last_updated": "23/09/2026",
     "next_update": "23/09/2027",
@@ -63,16 +63,16 @@
     "extra_links": { "wanderlog": "https://wanderlog.com/place/details/1420149/cardamom-pod-25-years" },
     "tags": ["99% Vegan", "Café", "Indian", "Brunch", "Gluten-Free", "Coffee"],
     "desc": {
-      "en": "Cardamom Pod Brickworks is a plant-forward café at The Brickworks in Southport, Gold Coast, open for breakfast and brunch every day. Its Indian-inspired menu spans loaded açaí bowls, specialty pancakes and French toast, curries and bowls, alongside gourmet coffee and cold-pressed juices — the kitchen is 100% plant-based, and the only non-vegan item is cow's milk as an option for coffee.",
-      "pt": "O Cardamom Pod Brickworks é um café plant-forward no The Brickworks, em Southport, Gold Coast, aberto para café da manhã e brunch todos os dias. Seu cardápio de inspiração indiana traz açaí bowls recheados, panquecas e rabanadas especiais, curries e bowls, além de café gourmet e sucos prensados a frio — a cozinha é 100% plant-based, e o único item não vegano é o leite de vaca como opção para o café."
+      "en": "Cardamom Pod Brickworks is a plant-based café at The Brickworks in Southport, on the Gold Coast, serving breakfast and brunch. Its Indian-inspired menu spans loaded açaí bowls, speciality pancakes and French toast, curries and bowls, alongside gourmet coffee and cold-pressed juices — the whole menu is vegan, and the only non-vegan item is cow's milk, available on request for coffee.",
+      "pt": "O Cardamom Pod Brickworks é um café à base de plantas no The Brickworks, em Southport, na Gold Coast, que serve café da manhã e brunch. Seu cardápio de inspiração indiana traz açaí bowls recheados, panquecas e rabanadas especiais, curries e bowls, além de café gourmet e sucos prensados a frio — todo o cardápio é vegano, e o único item não vegano é o leite de vaca, disponível a pedido para o café."
     },
     "instagram_reel": "https://www.instagram.com/reel/DZ7J0_OyeYx/embed/",
     "web": { "site": "https://cardamompodbrickworks.com/", "instagram": "https://instagram.com/cardamompodbrickworks", "facebook": "https://facebook.com/p/Cardamom-Pod-Brickworks-Ferry-Rd-Southport-100063559841571", "tiktok": "" },
     "address": "3/3 Brolga Avenue, Southport, QLD 4215",
     "maps_url": "https://www.google.com/maps/search/3+3+Brolga+Avenue+Southport+QLD+4215",
     "why": {
-      "en": "A colourful, mostly-vegan brunch spot at The Brickworks, blending Indian-inspired flavours with açaí bowls, coffee and fresh juices.",
-      "pt": "Um brunch colorido e majoritariamente vegano no The Brickworks, misturando sabores de inspiração indiana com açaí bowls, café e sucos frescos."
+      "en": "A colourful brunch spot at The Brickworks with a vegan menu (cow's milk on request for coffee), blending Indian-inspired flavours with açaí bowls, coffee and fresh juices.",
+      "pt": "Um brunch colorido no The Brickworks, com cardápio vegano (leite de vaca a pedido para o café), que mistura sabores de inspiração indiana com açaí bowls, café e sucos frescos."
     },
     "what_to_order": {
       "en": "Pod Special Açaí, the Bollywood Burger, Pumpkin Pie Pancakes and a Pistachio Latte.",
@@ -80,11 +80,11 @@
     },
     "when": {
       "en": "Founded in 2016 by Manju Pinnell, Sean Pinnell and Mamta Pinnell at The Brickworks in Southport, on the Gold Coast, serving an Indian-inspired, plant-based menu ever since.",
-      "pt": "Fundado em 2016 por Manju Pinnell, Sean Pinnell e Mamta Pinnell no The Brickworks, em Southport, na Gold Coast, com um cardápio de inspiração indiana e plant-based desde então."
+      "pt": "Fundado em 2016 por Manju Pinnell, Sean Pinnell e Mamta Pinnell no The Brickworks, em Southport, na Gold Coast, com um cardápio de inspiração indiana e à base de plantas desde então."
     },
     "words_from_owner": {
       "en": "The owner of this venue will leave a personal message here soon — stay tuned!",
-      "pt": "O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique ligado!"
+      "pt": "O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique de olho!"
     },
     "last_updated": "23/09/2026",
     "next_update": "23/09/2027",
@@ -115,16 +115,16 @@
     "extra_links": { "wanderlog": "https://wanderlog.com/place/details/1490347/charlies-raw-squeeze-greenslopes" },
     "tags": ["100% Vegan", "Juice Bar", "Café", "Burgers", "Brunch", "Coffee"],
     "desc": {
-      "en": "Charlie's Raw Squeeze is a Brisbane juice-bar chain with four locations — Greenslopes, Clayfield, Clontarf and Wynnum — open daily. The Greenslopes store serves açaí bowls, fresh juices and smoothies alongside smashed avo toast, falafel wraps and burgers, plus moofins and coffee for an easy, everyday menu.",
-      "pt": "O Charlie's Raw Squeeze é uma rede de sucos de Brisbane com quatro unidades — Greenslopes, Clayfield, Clontarf e Wynnum — abertas todos os dias. A loja de Greenslopes serve açaí bowls, sucos frescos e smoothies, além de torradas com abacate, wraps de falafel e hambúrgueres, moofins e café, num cardápio simples para o dia a dia."
+      "en": "Charlie's Raw Squeeze is a Brisbane juice-bar chain with four locations — Greenslopes, Clayfield, Clontarf and Wynnum. The Greenslopes store serves açaí bowls, fresh juices and smoothies alongside smashed avo toast, falafel wraps and burgers, plus moofins and coffee for an easy, everyday menu.",
+      "pt": "O Charlie's Raw Squeeze é uma rede de sucos de Brisbane com quatro unidades — Greenslopes, Clayfield, Clontarf e Wynnum. A loja de Greenslopes serve açaí bowls, sucos frescos e smoothies, além de torradas com abacate, wraps de falafel e hambúrgueres, moofins e café, num cardápio simples para o dia a dia."
     },
     "instagram_reel": "https://www.instagram.com/reel/DcVsaQiSBNm/embed/",
     "web": { "site": "https://rawsqueeze.com.au/", "instagram": "https://instagram.com/rawsqueeze", "facebook": "https://facebook.com/rawsqueeze/", "tiktok": "" },
     "address": "51 Old Cleveland Road, Greenslopes, QLD 4120",
     "maps_url": "https://www.google.com/maps/search/51+Old+Cleveland+Road+Greenslopes+QLD+4120",
     "why": {
-      "en": "A laid-back juice bar chain serving açaí bowls, fresh juices and smoothies alongside easy breakfast and lunch bites, open daily.",
-      "pt": "Uma rede de sucos descontraída, com açaí bowls, sucos frescos e smoothies, além de opções fáceis de café da manhã e almoço, aberta todos os dias."
+      "en": "A laid-back juice bar chain serving açaí bowls, fresh juices and smoothies alongside easy breakfast and lunch bites.",
+      "pt": "Uma rede de sucos descontraída, com açaí bowls, sucos frescos e smoothies, além de opções fáceis de café da manhã e almoço."
     },
     "what_to_order": {
       "en": "Peanut Butter Açaí Bowl, a Falafel Wrap, Smashed Avo Toast and a fresh juice.",
@@ -136,7 +136,7 @@
     },
     "words_from_owner": {
       "en": "The owner of this venue will leave a personal message here soon — stay tuned!",
-      "pt": "O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique ligado!"
+      "pt": "O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique de olho!"
     },
     "last_updated": "23/09/2026",
     "next_update": "23/09/2027",
@@ -167,16 +167,16 @@
     "extra_links": { "wanderlog": "https://wanderlog.com/place/details/1490345/dickis-new-farm", "opentable": "https://opentable.com.au/r/dickis-brisbane" },
     "tags": ["100% Vegan", "Café", "Brunch", "Burgers", "Desserts", "Coffee"],
     "desc": {
-      "en": "Dicki's is a 100% vegan café on Brunswick Street in New Farm, serving specialty coffee, all-day breakfast and lunch. Its comfort-food menu leans on mock-meat classics — Breaky Burritos, 'Duck' Toasties, satay wraps and smash burgers — alongside custom cakes, smoothies and a relaxed, dog-friendly balcony.",
-      "pt": "O Dicki's é um café 100% vegano na Brunswick Street, em New Farm, com café especial, café da manhã e almoço o dia todo. Seu cardápio de comfort food aposta em clássicos à base de \"carnes\" vegetais — Breaky Burrito, \"Duck\" Toastie, wraps de satay e smash burgers — além de bolos personalizados, smoothies e uma varanda descontraída e pet-friendly."
+      "en": "Dicki's is a 100% vegan café on Brunswick Street in New Farm, serving speciality coffee, all-day breakfast and lunch. Its comfort-food menu leans on mock-meat classics — Breaky Burritos, 'Duck' Toasties, satay wraps and smash burgers — alongside custom cakes, smoothies and a relaxed, dog-friendly balcony.",
+      "pt": "O Dicki's é um café 100% vegano na Brunswick Street, em New Farm, com café especial, café da manhã e almoço o dia todo. Seu cardápio de comfort food aposta em clássicos à base de \"carnes\" vegetais — Breaky Burrito, \"Duck\" Toastie, wraps de satay e smash burgers — além de bolos personalizados, smoothies e uma varanda descontraída, onde cães são bem-vindos."
     },
     "instagram_reel": "https://www.instagram.com/reel/DdVEIRoTxh9/embed/",
     "web": { "site": "https://dickis.com.au", "instagram": "https://instagram.com/dickis.newfarm", "facebook": "https://facebook.com/dickis.newfarm", "tiktok": "" },
     "address": "893 Brunswick Street, New Farm, QLD 4005",
     "maps_url": "https://www.google.com/maps/search/893+Brunswick+Street+New+Farm+QLD+4005",
     "why": {
-      "en": "A dog-friendly neighbourhood café serving 100% vegan comfort food and specialty coffee.",
-      "pt": "Um café de bairro pet-friendly, com comfort food 100% vegana e café especial."
+      "en": "A dog-friendly neighbourhood café serving 100% vegan comfort food and speciality coffee.",
+      "pt": "Um café de bairro onde cães são bem-vindos, com comfort food 100% vegana e café especial."
     },
     "what_to_order": {
       "en": "The Breaky Burrito, a \"Duck\" Toastie, Dicki's Classic Burger and an Almond Croissant.",
@@ -188,7 +188,7 @@
     },
     "words_from_owner": {
       "en": "The owner of this venue will leave a personal message here soon — stay tuned!",
-      "pt": "O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique ligado!"
+      "pt": "O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique de olho!"
     },
     "last_updated": "23/09/2026",
     "next_update": "23/09/2027",
@@ -219,15 +219,15 @@
     "extra_links": { "wanderlog": "https://wanderlog.com/place/details/1490357/doko-demo-v-vegan-restaurant" },
     "tags": ["100% Vegan", "Asian", "Dinner", "Burgers", "Pizza", "Coffee"],
     "desc": {
-      "en": "Doko Demo V is a fully vegan restaurant and bar in Burleigh Waters, Gold Coast, serving an expansive all-day menu that spans breakfast, Asian classics like pad thai and laksa, burgers, pizza, pasta and mains — plus a full vegan coffee bar and a licensed cocktail list, swapping in plant-based versions of Western comfort-food favourites too.",
-      "pt": "O Doko Demo V é um restaurante e bar totalmente vegano em Burleigh Waters, Gold Coast, com um cardápio amplo o dia todo que vai de café da manhã a clássicos asiáticos como pad thai e laksa, hambúrgueres, pizza, massas e pratos principais — além de um bar de café 100% vegano e uma carta de coquetéis com licença para álcool, incluindo versões plant-based de clássicos ocidentais também."
+      "en": "Doko Demo V is a fully vegan restaurant and bar in Burleigh Waters, on the Gold Coast, with an expansive all-day menu that runs from breakfast and Asian classics like pad thai and laksa to burgers, pizza, pasta and plant-based versions of Western comfort-food favourites — plus a full vegan coffee bar and a cocktail list.",
+      "pt": "O Doko Demo V é um restaurante e bar totalmente vegano em Burleigh Waters, na Gold Coast, com um cardápio amplo, servido o dia todo, que vai do café da manhã e de clássicos asiáticos como pad thai e laksa a hambúrgueres, pizza, massas e versões à base de plantas de clássicos ocidentais — além de um bar de cafés 100% vegano e uma carta de coquetéis."
     },
     "instagram_reel": "https://www.instagram.com/reel/DCniiysT0fn/embed/",
     "web": { "site": "https://doko-demo-v.yumbojumbo.com.au", "instagram": "https://instagram.com/dokodemov", "facebook": "https://facebook.com/DokoDemoV", "tiktok": "" },
     "address": "2/2 Sunlight Drive, Burleigh Waters, QLD 4220",
     "maps_url": "https://www.google.com/maps/search/2+2+Sunlight+Drive+Burleigh+Waters+QLD+4220",
     "why": {
-      "en": "A fully vegan restaurant and bar with an unusually huge menu — Asian dishes, burgers, pizza and pasta all in one place, plus cocktails and vegan coffee.",
+      "en": "A fully vegan restaurant and bar with an exceptionally large menu — Asian dishes, burgers, pizza and pasta all in one place, plus cocktails and vegan coffee.",
       "pt": "Um restaurante e bar totalmente vegano com um cardápio enorme — pratos asiáticos, hambúrgueres, pizza e massas em um só lugar, além de coquetéis e café vegano."
     },
     "what_to_order": {
@@ -240,7 +240,7 @@
     },
     "words_from_owner": {
       "en": "The owner of this venue will leave a personal message here soon — stay tuned!",
-      "pt": "O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique ligado!"
+      "pt": "O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique de olho!"
     },
     "last_updated": "23/09/2026",
     "next_update": "23/09/2027",
@@ -271,8 +271,8 @@
     "extra_links": {  },
     "tags": ["100% Vegan", "Mexican", "Street Food", "Dinner", "Bar", "Gluten-Free"],
     "desc": {
-      "en": "El Planta is a family-run, 100% plant-based Mexican restaurant on Hope Street, just off Fish Lane in South Brisbane. Everything is made from scratch, including hand-pressed tortillas cooked to order, on a share-style menu that changes with the seasons — paired with Brisbane's margaritas, natural wines and tequila. Open Tuesday to Saturday evenings only.",
-      "pt": "O El Planta é um restaurante mexicano 100% plant-based e administrado pela própria família, na Hope Street, saindo da Fish Lane, em South Brisbane. Tudo é feito do zero, incluindo tortillas prensadas à mão e preparadas na hora, num cardápio para compartilhar que muda com as estações — acompanhado de margaritas, vinhos naturais e tequila. Aberto apenas à noite, de terça a sábado."
+      "en": "El Planta is a family-run, 100% plant-based Mexican restaurant on Hope Street, just off Fish Lane in South Brisbane. Everything is made from scratch, including hand-pressed tortillas cooked to order, on a share-style menu that changes with the seasons — paired with margaritas, natural wines and tequila.",
+      "pt": "O El Planta é um restaurante mexicano 100% à base de plantas, administrado pela própria família, na Hope Street, bem ao lado da Fish Lane, em South Brisbane. Tudo é feito do zero, incluindo tortillas prensadas à mão e preparadas na hora, num cardápio para compartilhar que muda com as estações — acompanhado de margaritas, vinhos naturais e tequila."
     },
     "instagram_reel": "https://www.instagram.com/reel/CsaZWu8sose/embed/",
     "web": { "site": "https://elplanta.com", "instagram": "https://instagram.com/elplantamexican", "facebook": "https://facebook.com/elplantamexican", "tiktok": "" },
@@ -283,8 +283,8 @@
       "pt": "Um restaurante mexicano 100% vegano e familiar, construído em torno de tortillas prensadas à mão, um cardápio sazonal para compartilhar e algumas das melhores margaritas de Brisbane."
     },
     "what_to_order": {
-      "en": "Hand-pressed tacos, the Corn & Brussels Sprouts side, a margarita to share, and the Taco Tuesday specials.",
-      "pt": "Tacos prensados à mão, o acompanhamento Corn & Brussels Sprouts, uma margarita para compartilhar e os especiais da Taco Tuesday."
+      "en": "Hand-pressed tacos, the Corn & Brussels Sprouts side, and a margarita to share.",
+      "pt": "Tacos prensados à mão, o acompanhamento Corn & Brussels Sprouts e uma margarita para compartilhar."
     },
     "when": {
       "en": "Founded in 2019 by Adrienne Jory and Rick Gibson and family-run ever since, El Planta has built a loyal following in South Brisbane for its scratch-made, share-style Mexican menu.",
@@ -292,7 +292,7 @@
     },
     "words_from_owner": {
       "en": "The owner of this venue will leave a personal message here soon — stay tuned!",
-      "pt": "O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique ligado!"
+      "pt": "O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique de olho!"
     },
     "last_updated": "23/09/2026",
     "next_update": "23/09/2027",
@@ -323,28 +323,28 @@
     "extra_links": {  },
     "tags": ["100% Vegan", "Food Truck", "Burgers", "Street Food", "Comfort Food", "Takeaway"],
     "desc": {
-      "en": "GrassFed is a 100% vegan food trailer serving burgers and its signature loaded fries at markets and events across South East Queensland, including the Queensland Vegan Markets in Brisbane, Gold Coast and Sunshine Coast. After closing its original bricks-and-mortar restaurant, the team now brings the same burger menu on the road — and is available for private catering at parties, weddings and corporate events.",
-      "pt": "O GrassFed é um trailer de comida 100% vegano que serve hambúrgueres e sua fritas recheadas (loaded fries) de assinatura em feiras e eventos por todo o Sudeste de Queensland, incluindo as Queensland Vegan Markets em Brisbane, Gold Coast e Sunshine Coast. Depois de fechar seu restaurante físico original, a equipe agora leva o mesmo cardápio de hambúrgueres pelas estradas — e está disponível para catering privado em festas, casamentos e eventos corporativos."
+      "en": "GrassFed is a 100% vegan food trailer serving burgers and its signature loaded fries at markets and events across South East Queensland, including the Queensland Vegan Markets in Brisbane, on the Gold Coast and on the Sunshine Coast. Its original restaurant on Fish Lane, in South Brisbane, opened in 2019 and closed in September 2023; the team now takes the same burger menu on the road as the GrassFed Trailer — and is available for private catering at parties, weddings and corporate events.",
+      "pt": "O GrassFed é um trailer de comida 100% vegano que serve hambúrgueres e suas fritas recheadas (loaded fries), a marca da casa, em feiras e eventos por todo o Sudeste de Queensland, incluindo as Queensland Vegan Markets em Brisbane, na Gold Coast e na Sunshine Coast. O restaurante original, na Fish Lane, em South Brisbane, abriu em 2019 e fechou em setembro de 2023; hoje a equipe leva o mesmo cardápio de hambúrgueres para a estrada como GrassFed Trailer — e está disponível para catering privado em festas, casamentos e eventos corporativos."
     },
     "instagram_reel": "https://www.instagram.com/reel/DIQiBdKxSlZ/embed/",
     "web": { "site": "https://grassfedvegan.com.au", "instagram": "https://instagram.com/grassfedplantbased", "facebook": "https://facebook.com/Grassfedplantbased", "tiktok": "" },
     "address": "Pop-up trailer — QLD Vegan Markets (Brisbane, Gold Coast, Sunshine Coast)",
     "maps_url": "https://instagram.com/grassfedplantbased",
     "why": {
-      "en": "A mobile vegan burger trailer serving loaded fries and up to six burger options at Queensland Vegan Markets across Brisbane, Gold Coast and Sunshine Coast.",
-      "pt": "Um trailer móvel de hambúrgueres veganos, com fritas recheadas e até seis opções de hambúrguer, presente nas Queensland Vegan Markets de Brisbane, Gold Coast e Sunshine Coast."
+      "en": "A mobile vegan burger trailer serving loaded fries and up to six burger options at Queensland Vegan Markets across Brisbane, the Gold Coast and the Sunshine Coast.",
+      "pt": "Um trailer móvel de hambúrgueres veganos, com fritas recheadas e até seis opções de hambúrguer, presente nas Queensland Vegan Markets de Brisbane, da Gold Coast e da Sunshine Coast."
     },
     "what_to_order": {
       "en": "A vegan burger from the rotating menu, paired with the signature Loaded Fries.",
-      "pt": "Um hambúrguer vegano do cardápio rotativo, acompanhado das Loaded Fries de assinatura."
+      "pt": "Um hambúrguer vegano do cardápio rotativo, acompanhado das Loaded Fries, a marca da casa."
     },
     "when": {
-      "en": "Founded in 2018 by Alejandro Cancino and Jonny Garrison as Brisbane's first all-vegan burger restaurant. GrassFed later closed its physical location and now operates as a food trailer, serving the same burger menu at SEQ markets and private events.",
-      "pt": "Fundado em 2018 por Alejandro Cancino e Jonny Garrison como o primeiro restaurante de hambúrgueres 100% veganos de Brisbane. O GrassFed depois fechou a loja física e hoje funciona como um trailer de comida, servindo o mesmo cardápio de hambúrgueres em feiras da SEQ e eventos privados."
+      "en": "Founded in 2018 by Alejandro Cancino and Jonny Garrison. Its Fish Lane restaurant in South Brisbane — one of Brisbane's first all-vegan burger restaurants — opened in 2019 and closed on 24 September 2023. GrassFed now trades as the GrassFed Trailer, serving the same burger menu at markets across South East Queensland and at private events.",
+      "pt": "Fundado em 2018 por Alejandro Cancino e Jonny Garrison. O restaurante da Fish Lane, em South Brisbane — um dos primeiros restaurantes de hambúrgueres 100% veganos de Brisbane —, abriu em 2019 e fechou em 24 de setembro de 2023. Hoje o GrassFed funciona como GrassFed Trailer, servindo o mesmo cardápio de hambúrgueres em feiras do Sudeste de Queensland e em eventos privados."
     },
     "words_from_owner": {
       "en": "The owner of this venue will leave a personal message here soon — stay tuned!",
-      "pt": "O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique ligado!"
+      "pt": "O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique de olho!"
     },
     "last_updated": "23/09/2026",
     "next_update": "23/09/2027",
@@ -375,8 +375,8 @@
     "extra_links": { "wanderlog": "https://wanderlog.com/place/details/1490340/greenhouse-canteen--bar" },
     "tags": ["100% Vegan", "Bar", "Dinner", "Lunch", "Gluten-Free", "Comfort Food"],
     "desc": {
-      "en": "Greenhouse Canteen & Bar is a 100% vegan restaurant and bar set in Tallebudgera Valley on the Gold Coast, part of the Greenhouse the Bathhouse wellness complex. Its plant-based whole-food menu spans mushroom burgers, cauliflower wings and arancini alongside a full bar of cocktails and wine, served across a relaxed indoor dining room and garden patio for lunch and dinner.",
-      "pt": "O Greenhouse Canteen & Bar é um restaurante e bar 100% vegano em Tallebudgera Valley, na Gold Coast, parte do complexo de bem-estar Greenhouse the Bathhouse. Seu cardápio plant-based e whole-food traz hambúrgueres de cogumelo, asinhas de couve-flor e arancini, além de um bar completo de coquetéis e vinhos, servidos entre uma sala interna aconchegante e um deque com jardim, para almoço e jantar."
+      "en": "Greenhouse Canteen & Bar is a 100% vegan restaurant and bar set in Tallebudgera Valley on the Gold Coast, part of the Greenhouse the Bathhouse wellness complex. Its plant-based whole-food menu spans mushroom burgers, cauliflower wings and arancini alongside a full bar of cocktails and wine, served across a relaxed indoor dining room and garden patio.",
+      "pt": "O Greenhouse Canteen & Bar é um restaurante e bar 100% vegano em Tallebudgera Valley, na Gold Coast, parte do complexo de bem-estar Greenhouse the Bathhouse. Seu cardápio à base de plantas e de alimentos integrais traz hambúrgueres de cogumelo, asinhas de couve-flor e arancini, além de um bar completo de coquetéis e vinhos, servidos entre uma sala interna aconchegante e um deque com jardim."
     },
     "instagram_reel": "https://www.instagram.com/reel/DZwUM6txjv9/embed/",
     "web": { "site": "https://greenhousecanteen.com", "instagram": "https://instagram.com/greenhouse_canteen", "facebook": "https://facebook.com/greenhousecanteentandbar", "tiktok": "" },
@@ -396,7 +396,7 @@
     },
     "words_from_owner": {
       "en": "The owner of this venue will leave a personal message here soon — stay tuned!",
-      "pt": "O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique ligado!"
+      "pt": "O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique de olho!"
     },
     "last_updated": "23/09/2026",
     "next_update": "23/09/2027",
@@ -427,28 +427,28 @@
     "extra_links": { "wanderlog": "https://wanderlog.com/id/place/details/1235728/izakaya-midori" },
     "tags": ["100% Vegan", "Japanese", "Dinner", "Lunch", "Gluten-Free", "Bar"],
     "desc": {
-      "en": "Izakaya Midori is the Gold Coast's only 100% plant-based Japanese restaurant, tucked into a suburban corner shop in Reedy Creek. Its izakaya-style menu spans sushi, ramen, gyoza and rice dishes built around plant-based takes on classic Japanese flavours, served in a calm, minimalist dining room with undercover outdoor seating — plus a full bar, including its signature Midori Illusion cocktail.",
-      "pt": "O Izakaya Midori é o único restaurante japonês 100% plant-based da Gold Coast, instalado numa esquina de bairro em Reedy Creek. Seu cardápio estilo izakaya traz sushi, ramen, gyoza e pratos de arroz, construídos em torno de versões plant-based de sabores clássicos japoneses, servidos numa sala minimalista e tranquila, com área externa coberta — além de um bar completo, incluindo o coquetel-assinatura Midori Illusion."
+      "en": "Izakaya Midori is one of the Gold Coast's first 100% plant-based Japanese restaurants, tucked into a suburban corner shop in Reedy Creek. Its izakaya-style menu spans sushi, ramen, gyoza and rice dishes built around plant-based takes on classic Japanese flavours, served in a calm, minimalist dining room with undercover outdoor seating — plus a full bar, including its signature Midori Illusion cocktail.",
+      "pt": "O Izakaya Midori é um dos primeiros restaurantes japoneses 100% à base de plantas da Gold Coast, instalado numa esquina de bairro em Reedy Creek. Seu cardápio estilo izakaya traz sushi, ramen, gyoza e pratos de arroz, construídos em torno de versões à base de plantas de sabores clássicos japoneses, servidos numa sala minimalista e tranquila, com área externa coberta — além de um bar completo, incluindo o Midori Illusion, coquetel exclusivo da casa."
     },
     "instagram_reel": "https://www.instagram.com/reel/DCagIZpz265/embed/",
     "web": { "site": "https://izakayamidori.com.au", "instagram": "https://instagram.com/izakaya_midori", "facebook": "https://facebook.com/people/Izakaya-Midori/100063837811559", "tiktok": "" },
     "address": "Shop 7/50 Woodland Drive, Reedy Creek, QLD 4227",
     "maps_url": "https://www.google.com/maps/search/Shop+7+50+Woodland+Drive+Reedy+Creek+QLD+4227",
     "why": {
-      "en": "Gold Coast's only 100% plant-based Japanese restaurant, built around izakaya-style small plates and a calm, minimalist dining room.",
-      "pt": "O único restaurante japonês 100% plant-based da Gold Coast, construído em torno de petiscos estilo izakaya e uma sala minimalista e tranquila."
+      "en": "One of the Gold Coast's first 100% plant-based Japanese restaurants, built around izakaya-style small plates and a calm, minimalist dining room.",
+      "pt": "Um dos primeiros restaurantes japoneses 100% à base de plantas da Gold Coast, com petiscos estilo izakaya e uma sala minimalista e tranquila."
     },
     "what_to_order": {
       "en": "The Nigiri Omakase, Gyozaholic dumplings, Aka Ramen and a Midori Illusion cocktail.",
       "pt": "O Nigiri Omakase, os dumplings Gyozaholic, o Aka Ramen e um coquetel Midori Illusion."
     },
     "when": {
-      "en": "Founded in 2019 by Fumiyoshi Iwasaki and Yuka Otani as the Gold Coast's first plant-based Japanese restaurant and first vegan izakaya. It has since won OpenTable's Diners' Choice Award and a 5-star rating on Eat Safe Gold Coast.",
-      "pt": "Fundado em 2019 por Fumiyoshi Iwasaki e Yuka Otani como o primeiro restaurante japonês plant-based e o primeiro izakaya vegano da Gold Coast. Desde então, ganhou o Diners' Choice Award do OpenTable e nota 5 estrelas no Eat Safe Gold Coast."
+      "en": "Founded in 2019 by Fumiyoshi Iwasaki and Yuka Otani as one of the Gold Coast's first plant-based Japanese restaurants and vegan izakayas. It has since won OpenTable's Diners' Choice Award and a 5-star rating on Eat Safe Gold Coast.",
+      "pt": "Fundado em 2019 por Fumiyoshi Iwasaki e Yuka Otani como um dos primeiros restaurantes japoneses à base de plantas e um dos primeiros izakayas veganos da Gold Coast. Desde então, ganhou o Diners' Choice Award do OpenTable e nota 5 estrelas no Eat Safe Gold Coast."
     },
     "words_from_owner": {
       "en": "The owner of this venue will leave a personal message here soon — stay tuned!",
-      "pt": "O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique ligado!"
+      "pt": "O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique de olho!"
     },
     "last_updated": "23/09/2026",
     "next_update": "23/09/2027",
@@ -480,7 +480,7 @@
     "tags": ["100% Vegan", "Fusion", "Budget-Friendly", "Chinese", "Takeaway", "Lunch"],
     "desc": {
       "en": "Loving Hut is a 100% vegan restaurant in Mount Gravatt, part of a global plant-based chain built on kindness and compassion for all beings. The menu fuses Western and Eastern cuisine — think laksa, fried rice and spaghetti bolognese — served dine-in or takeaway, with catering and frozen vegan foods also available.",
-      "pt": "O Loving Hut é um restaurante 100% vegano em Mount Gravatt, parte de uma rede global plant-based construída sobre bondade e compaixão por todos os seres. O cardápio mistura cozinha ocidental e oriental — laksa, arroz frito e espaguete à bolonhesa — servidos para comer no local ou levar, com catering e comidas veganas congeladas também disponíveis."
+      "pt": "O Loving Hut é um restaurante 100% vegano em Mount Gravatt, parte de uma rede global de comida à base de plantas, construída sobre bondade e compaixão por todos os seres. O cardápio mistura cozinha ocidental e oriental — laksa, arroz frito e espaguete à bolonhesa — servidos para comer no local ou levar, com catering e comidas veganas congeladas também disponíveis."
     },
     "instagram_reel": "https://www.instagram.com/reel/CzNe2EiRzwF/embed/",
     "web": { "site": "https://lovinghutbrisbane.com.au", "instagram": "https://instagram.com/lovinghutbrisbane", "facebook": "https://facebook.com/loving.hut.brisbane", "tiktok": "" },
@@ -500,7 +500,7 @@
     },
     "words_from_owner": {
       "en": "The owner of this venue will leave a personal message here soon — stay tuned!",
-      "pt": "O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique ligado!"
+      "pt": "O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique de olho!"
     },
     "last_updated": "23/09/2026",
     "next_update": "23/09/2027",
@@ -548,11 +548,11 @@
     },
     "when": {
       "en": "Founded in 2023 by Alana Borg and Brady Borg, this family-run bakery has built a loyal following stretching from the Northern Rivers of NSW to the Sunshine Coast, and now supplies other businesses through wholesale.",
-      "pt": "Fundado em 2023 por Alana Borg e Brady Borg, esta padaria familiar conquistou um público fiel que vai do Northern Rivers, em NSW, até a Sunshine Coast, e hoje também abastece outros negócios por atacado."
+      "pt": "Fundada em 2023 por Alana Borg e Brady Borg, esta padaria familiar conquistou um público fiel que vai da região de Northern Rivers, em Nova Gales do Sul, até a Sunshine Coast, e hoje também abastece outros negócios por atacado."
     },
     "words_from_owner": {
       "en": "The owner of this venue will leave a personal message here soon — stay tuned!",
-      "pt": "O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique ligado!"
+      "pt": "O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique de olho!"
     },
     "last_updated": "23/09/2026",
     "next_update": "23/09/2027",
@@ -584,7 +584,7 @@
     "tags": ["100% Vegan", "Ramen", "Japanese", "Dinner", "Lunch", "Bar"],
     "desc": {
       "en": "Neon Ramen is a 100% vegan ramen restaurant and bar in Everton Park, set inside a neon-lit, anime and cyberpunk-inspired space with cherry-blossom ceilings and gaming booths. Its plant-based menu spans rich miso and spicy tantanmen ramen with house-made noodles, \"make-your-own\" bowls, and thick shakes, served alongside a full bar.",
-      "pt": "O Neon Ramen é um restaurante e bar de ramen 100% vegano em Everton Park, num espaço com luzes neon e inspiração anime/cyberpunk, teto com cerejeiras e mesas de jogos. Seu cardápio plant-based traz ramen de missô rico e tantanmen picante com macarrão caseiro, bowls \"monte o seu\" e milk-shakes, além de um bar completo."
+      "pt": "O Neon Ramen é um restaurante e bar de ramen 100% vegano em Everton Park, num espaço com luzes neon e inspiração anime/cyberpunk, teto com cerejeiras e mesas de jogos. Seu cardápio à base de plantas traz ramen de missô encorpado e tantanmen picante com macarrão caseiro, bowls \"monte o seu\" e milk-shakes, além de um bar completo."
     },
     "instagram_reel": "https://www.instagram.com/reel/C1BbE61xU1P/embed/",
     "web": { "site": "https://neonramen.com.au", "instagram": "https://instagram.com/neonramen_restaurantandbar", "facebook": "https://facebook.com/neonramenrestaurant", "tiktok": "" },
@@ -604,7 +604,7 @@
     },
     "words_from_owner": {
       "en": "The owner of this venue will leave a personal message here soon — stay tuned!",
-      "pt": "O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique ligado!"
+      "pt": "O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique de olho!"
     },
     "last_updated": "23/09/2026",
     "next_update": "23/09/2027",
@@ -636,7 +636,7 @@
     "tags": ["100% Vegan", "Pizza", "Food Truck", "Street Food", "Takeaway", "Nut-Free"],
     "desc": {
       "en": "Piante Pizza is a 100% plant-based Neapolitan pizza pop-up, run by a Naples-trained pizza chef and found at the Brisbane and Gold Coast Vegan Markets. Every base is hand-stretched and proofed for 24–48 hours before a 90-second blast at 450°C, topped with quality Italian tomatoes, local Queensland produce and nut-free vegan cheese — plus mobile catering for private events.",
-      "pt": "O Piante Pizza é um pop-up de pizza napolitana 100% plant-based, comandado por um pizzaiolo treinado em Nápoles, presente nas Vegan Markets de Brisbane e Gold Coast. Cada massa é esticada à mão e fermentada por 24 a 48 horas antes de assar por 90 segundos a 450°C, coberta com tomates italianos de qualidade, produtos locais de Queensland e queijo vegano sem nozes — além de catering móvel para eventos privados."
+      "pt": "O Piante Pizza é um pop-up de pizza napolitana 100% à base de plantas, comandado por um pizzaiolo treinado em Nápoles, presente nas Vegan Markets de Brisbane e Gold Coast. Cada massa é esticada à mão e fermentada por 24 a 48 horas antes de assar por 90 segundos a 450°C, coberta com tomates italianos de qualidade, produtos locais de Queensland e queijo vegano sem castanhas — além de catering móvel para eventos privados."
     },
     "instagram_reel": "https://www.instagram.com/reel/DEPUfTPPndc/embed/",
     "web": { "site": "https://piantepizza.com.au", "instagram": "https://instagram.com/piantepizza", "facebook": "https://facebook.com/piantepizza", "tiktok": "" },
@@ -656,7 +656,7 @@
     },
     "words_from_owner": {
       "en": "The owner of this venue will leave a personal message here soon — stay tuned!",
-      "pt": "O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique ligado!"
+      "pt": "O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique de olho!"
     },
     "last_updated": "23/09/2026",
     "next_update": "23/09/2027",
@@ -687,8 +687,8 @@
     "extra_links": { "wanderlog": "https://wanderlog.com/place/details/14541053/pippas-pantry" },
     "tags": ["100% Vegan", "Cakes", "Bakery", "Desserts", "Pastries", "Takeaway"],
     "desc": {
-      "en": "Pippa's Pantry is a 100% vegan cake, cupcake and cookie shop in Camp Hill, run by baker Pippa Blatch since 2017. Every cake, cupcake and treat is baked fresh daily — dairy, egg and gelatine-free — with custom celebration cakes made to order, available for pickup or delivery from the shop's pink storefront on Fridays and Saturday mornings.",
-      "pt": "O Pippa's Pantry é uma loja de bolos, cupcakes e cookies 100% vegana em Camp Hill, comandada pela confeiteira Pippa Blatch desde 2017. Todo bolo, cupcake e docinho é assado fresco todos os dias — sem laticínios, ovos ou gelatina — com bolos personalizados para celebrações feitos sob encomenda, disponíveis para retirada ou entrega na lojinha rosa, às sextas e sábados de manhã."
+      "en": "Pippa's Pantry is a 100% vegan cake, cupcake and cookie shop in Camp Hill, run by baker Pippa Blatch since 2017. Every cake, cupcake and treat is baked fresh daily — dairy, egg and gelatine-free — with custom celebration cakes made to order, available for pickup or delivery from the shop's pink storefront.",
+      "pt": "O Pippa's Pantry é uma loja de bolos, cupcakes e cookies 100% vegana em Camp Hill, comandada pela confeiteira Pippa Blatch desde 2017. Todo bolo, cupcake e docinho é assado fresco todos os dias — sem laticínios, ovos ou gelatina — com bolos personalizados para celebrações feitos sob encomenda, disponíveis para retirada na lojinha rosa ou para entrega."
     },
     "instagram_reel": "https://www.instagram.com/reel/Dc0FevVy_Vn/embed/",
     "web": { "site": "https://pippaspantryonline.com", "instagram": "https://instagram.com/pippas.pantry", "facebook": "https://facebook.com/pippaspantry1", "tiktok": "" },
@@ -699,8 +699,8 @@
       "pt": "Uma loja de bolos 100% vegana especializada em bolos personalizados para celebrações, feitos frescos todos os dias por uma confeiteira vegana há mais de 12 anos."
     },
     "what_to_order": {
-      "en": "A custom celebration cake, cupcakes, and a box of fresh cookies from the weekend bakery counter.",
-      "pt": "Um bolo personalizado de celebração, cupcakes e uma caixa de cookies fresquinhos do balcão de fim de semana."
+      "en": "A custom celebration cake, cupcakes, and a box of fresh cookies from the bakery counter.",
+      "pt": "Um bolo personalizado de celebração, cupcakes e uma caixa de cookies fresquinhos do balcão da loja."
     },
     "when": {
       "en": "Founded in 2017 by Pippa Blatch, who started baking at the end of that year and went full-time within months. Pippa's Pantry has grown into a dedicated vegan cake shop in Camp Hill.",
@@ -708,7 +708,7 @@
     },
     "words_from_owner": {
       "en": "The owner of this venue will leave a personal message here soon — stay tuned!",
-      "pt": "O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique ligado!"
+      "pt": "O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique de olho!"
     },
     "last_updated": "23/09/2026",
     "next_update": "23/09/2027",
@@ -733,22 +733,22 @@
     "vegan": "Yes",
     "badge": "Most Popular",
     "badge_pt": "Mais Popular",
-    "founders": ["Amanda Jane Benham"],
+    "founders": ["Amanda Benham"],
     "founded": 2008,
     "contact": { "emails": ["admin@thegreenedge.com.au"] },
     "delivery": { "ubereats": "https://ubereats.com/au/store/the-green-edge/49AbTURFQxagpEZS5ICoJg", "doordash": "https://doordash.com/store/the-green-edge-100%25-vegan!-windsor-31283133/44947978/" },
     "extra_links": { "wanderlog": "https://wanderlog.com/place/details/1490341/the-green-edge" },
     "tags": ["100% Vegan", "Bistro", "Café", "Deli", "Ice Cream", "Groceries"],
     "desc": {
-      "en": "The Green Edge is a unique all-in-one vegan destination in Brisbane, combining a bistro, café, deli, juice bar, ice cream shop, and grocery store. It offers a fully plant-based experience—from casual dining and specialty coffee to fresh juices, desserts, and a wide range of vegan products—making it a go-to spot for both eating and shopping in one place.",
-      "pt": "O The Green Edge é um destino vegano único e completo em Brisbane, combinando bistrô, café, deli, bar de sucos, sorveteria e mercearia. Oferece uma experiência totalmente plant-based — desde refeições casuais e café especial até sucos frescos, sobremesas e uma ampla variedade de produtos veganos — tornando-se o lugar ideal para comer e comprar em um só espaço."
+      "en": "The Green Edge is a unique all-in-one vegan destination in Brisbane, combining a bistro, café, deli, juice bar, ice cream shop, and grocery store. It offers a fully plant-based experience — from casual dining and speciality coffee to fresh juices, desserts, and a wide range of vegan products — making it a go-to spot for both eating and shopping in one place.",
+      "pt": "O The Green Edge é um destino vegano único e completo em Brisbane, combinando bistrô, café, deli, bar de sucos, sorveteria e mercearia. Oferece uma experiência totalmente à base de plantas — desde refeições casuais e café especial até sucos frescos, sobremesas e uma ampla variedade de produtos veganos — tornando-se o lugar ideal para comer e comprar em um só espaço."
     },
     "instagram_reel": "https://www.instagram.com/reel/DXN8dC-gKbO/embed/",
     "web": { "site": "https://greenedgeonline.com.au", "instagram": "https://instagram.com/thegreenedge", "facebook": "https://facebook.com/thegreenedgevegancafe", "tiktok": "https://www.tiktok.com/@the.green.edge" },
     "address": "Shop 2B, 229 Lutwyche Road, Windsor, QLD 4030",
     "maps_url": "https://www.google.com/maps/search/Shop+2B+229+Lutwyche+Road+Windsor+QLD+4030",
     "why": {
-      "en": "A whole vegan world in this place (food plus groceries).",
+      "en": "A whole vegan world in one place (food plus groceries).",
       "pt": "Um mundo vegano completo em um só lugar (comida e mercearia)."
     },
     "what_to_order": {
@@ -761,7 +761,7 @@
     },
     "words_from_owner": {
       "en": "\"The owner of this venue will leave a personal message here soon — stay tuned!\"",
-      "pt": "\"O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique ligado!\""
+      "pt": "\"O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique de olho!\""
     },
     "last_updated": "23/09/2026",
     "next_update": "23/09/2027",
@@ -792,8 +792,8 @@
     "extra_links": { "wanderlog": "https://wanderlog.com/place/details/1490348/u-tong-thai-vegan-restaurant" },
     "tags": ["100% Vegan", "Thai", "Lunch", "Dinner", "Asian", "Comfort Food"],
     "desc": {
-      "en": "U-Tong is a 100% vegan Thai restaurant in Clayfield, serving an extensive menu of curries, stir-fries, fried rice and noodles built around mock meats and seafood — think Crispy Mock Honey Chicken, Popcorn Mock Chicken and duck-style buns — alongside classics like Pad See Ew and Pad Thai.",
-      "pt": "O U-Tong é um restaurante tailandês 100% vegano em Clayfield, com um cardápio extenso de curries, salteados, arroz frito e macarrão construídos em torno de substitutos de carne e frutos do mar — como o Crispy Mock Honey Chicken, o Popcorn Mock Chicken e buns estilo pato — além de clássicos como Pad See Ew e Pad Thai."
+      "en": "U-Tong is a 100% vegan Thai restaurant in Clayfield, serving an extensive menu of curries, stir-fries, fried rice and noodles built around mock meats and seafood — think Crispy Mock Honey Chicken, Popcorn Mock Chicken and duck-style buns — alongside classics like pad see ew and pad thai.",
+      "pt": "O U-Tong é um restaurante tailandês 100% vegano em Clayfield, com um cardápio extenso de curries, salteados, arroz frito e macarrão construídos em torno de substitutos de carne e frutos do mar — como o Crispy Mock Honey Chicken, o Popcorn Mock Chicken e buns estilo pato — além de clássicos como pad see ew e pad thai."
     },
     "instagram_reel": "https://www.instagram.com/reel/CeXWlEJIjcg/embed/",
     "web": { "site": "https://utongthairestaurant.com.au", "instagram": "https://instagram.com/utong.thaivegan", "facebook": "https://facebook.com/UTongThaiVegan", "tiktok": "" },
@@ -813,7 +813,7 @@
     },
     "words_from_owner": {
       "en": "The owner of this venue will leave a personal message here soon — stay tuned!",
-      "pt": "O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique ligado!"
+      "pt": "O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique de olho!"
     },
     "last_updated": "23/09/2026",
     "next_update": "23/09/2027",
@@ -844,8 +844,8 @@
     "extra_links": { "wanderlog": "https://wanderlog.com/place/details/9257960/vega-cafe" },
     "tags": ["99% Vegan", "Café", "Thai", "Brunch", "Gluten-Free", "Dinner"],
     "desc": {
-      "en": "Vega Cafe is a plant-based café in Spring Hill serving Thai-inspired comfort food with a creative twist — think loaded rice noodles, stuffed murtabah and vegan omelettes — plus desserts and coffee, with dairy milk available on request. Open daily for breakfast and lunch, and Wednesday to Friday for dinner.",
-      "pt": "O Vega Cafe é um café plant-based em Spring Hill com comida reconfortante de inspiração tailandesa e um toque criativo — pense em macarrão de arroz recheado, murtabah recheado e omeletes veganas — além de sobremesas e café, com opção de leite de vaca sob pedido. Aberto todos os dias para café da manhã e almoço, e de quarta a sexta para jantar."
+      "en": "Vega Cafe is a plant-based café in Spring Hill serving Thai-inspired comfort food with a creative twist — think loaded rice noodles, stuffed murtabah and vegan omelettes — plus desserts and coffee. The whole menu is vegan, with cow's milk available on request.",
+      "pt": "O Vega Cafe é um café à base de plantas em Spring Hill com comida reconfortante de inspiração tailandesa e um toque criativo — pense em macarrão de arroz caprichado, murtabah recheado e omeletes veganas — além de sobremesas e café. Todo o cardápio é vegano, com leite de vaca disponível a pedido."
     },
     "instagram_reel": "https://www.instagram.com/reel/DcBilf1OUcQ/embed/",
     "web": { "site": "https://vegacafe.com.au/", "instagram": "https://instagram.com/vega_cafe_", "facebook": "https://facebook.com/vegacafebrisbane", "tiktok": "" },
@@ -853,19 +853,19 @@
     "maps_url": "https://www.google.com/maps/search/1+448+Boundary+Street+Spring+Hill+QLD+4000",
     "why": {
       "en": "A plant-based café in Spring Hill blending Thai flavours with creative brunch and dinner dishes, with plenty of gluten-free options too.",
-      "pt": "Um café plant-based em Spring Hill que mistura sabores tailandeses com pratos criativos de brunch e jantar, com bastante opções sem glúten também."
+      "pt": "Um café à base de plantas em Spring Hill que mistura sabores tailandeses com pratos criativos de brunch e jantar, com bastantes opções sem glúten também."
     },
     "what_to_order": {
       "en": "The First-Kiss rice noodles, a Croffle Stack, Murtabah, and the Vega Wonder for dessert.",
       "pt": "O macarrão First-Kiss, um Croffle Stack, o Murtabah e o Vega Wonder de sobremesa."
     },
     "when": {
-      "en": "Founded in 2021 by Pratana Langkapinth and Prince Khamkaew, Vega Cafe also hosts monthly board game nights and weekday lunch specials for its Spring Hill regulars.",
-      "pt": "Fundado em 2021 por Pratana Langkapinth e Prince Khamkaew, o Vega Cafe também promove noites mensais de jogos de tabuleiro e pratos do dia no almoço, durante a semana, para seus clientes fiéis de Spring Hill."
+      "en": "Founded in 2021 by Pratana Langkapinth and Prince Khamkaew, Vega Cafe also hosts monthly board game nights and lunch specials for its Spring Hill regulars.",
+      "pt": "Fundado em 2021 por Pratana Langkapinth e Prince Khamkaew, o Vega Cafe também promove noites mensais de jogos de tabuleiro e pratos do dia no almoço para seus clientes fiéis de Spring Hill."
     },
     "words_from_owner": {
       "en": "The owner of this venue will leave a personal message here soon — stay tuned!",
-      "pt": "O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique ligado!"
+      "pt": "O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique de olho!"
     },
     "last_updated": "23/09/2026",
     "next_update": "23/09/2027",
@@ -896,8 +896,8 @@
     "extra_links": { "wanderlog": "https://wanderlog.com/place/details/1695402/vegan-restaurant-west-end" },
     "tags": ["100% Vegan", "Chinese", "Takeaway", "Dinner", "Lunch", "Comfort Food"],
     "desc": {
-      "en": "Vegan Restaurant is a 100% vegan Chinese takeaway in West End, serving mock-meat classics like honey 'chicken', sweet & sour 'pork' and stuffed BBQ buns alongside combination fried rice. Open Wednesday to Sunday for lunch and dinner, with online ordering for pickup.",
-      "pt": "O Vegan Restaurant é um restaurante chinês 100% vegano para levar, em West End, com clássicos à base de substitutos de carne como \"frango\" ao mel, \"porco\" agridoce e pães BBQ recheados, além de arroz combinado. Aberto de quarta a domingo para almoço e jantar, com pedidos online para retirada."
+      "en": "Vegan Restaurant is a 100% vegan Chinese takeaway in West End, serving mock-meat classics like honey 'chicken', sweet & sour 'pork' and stuffed BBQ buns alongside combination fried rice, with online ordering for pickup.",
+      "pt": "O Vegan Restaurant é um restaurante chinês 100% vegano para levar, em West End, com clássicos à base de substitutos de carne como \"frango\" ao mel, \"porco\" agridoce e pães BBQ recheados, além de arroz combinado, com pedidos online para retirada."
     },
     "instagram_reel": "https://www.instagram.com/p/DGAawlNREGL/embed/",
     "web": { "site": "https://veganrestaurant-online.com.au", "instagram": "https://instagram.com/veganrestaurantwestend", "facebook": "https://facebook.com/westendveganrestaurant", "tiktok": "" },
@@ -917,7 +917,7 @@
     },
     "words_from_owner": {
       "en": "The owner of this venue will leave a personal message here soon — stay tuned!",
-      "pt": "O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique ligado!"
+      "pt": "O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique de olho!"
     },
     "last_updated": "23/09/2026",
     "next_update": "23/09/2027",
@@ -948,28 +948,28 @@
     "extra_links": { "wanderlog": "https://wanderlog.com/place/details/1431234/veganyumm" },
     "tags": ["100% Vegan", "Bakery", "Cakes", "Desserts", "Gluten-Free", "Takeaway"],
     "desc": {
-      "en": "Veganyumm is Brisbane's first and only 100% vegan bakery, a family-run bakehouse in Everton Park using their own family recipes. The menu spans custom celebration and wedding cakes, cupcakes, brownies, cookies, pies and sausage rolls, with gluten-free, dairy-free and allergy-friendly options — order online for pickup or delivery.",
-      "pt": "O Veganyumm é a primeira e única padaria 100% vegana de Brisbane, uma padaria familiar em Everton Park que usa receitas da própria família. O cardápio traz bolos personalizados para celebrações e casamentos, cupcakes, brownies, cookies, tortas salgadas e sausage rolls, com opções sem glúten, sem laticínios e amigáveis a alergias — peça online para retirada ou entrega."
+      "en": "Veganyumm is one of Brisbane's first 100% vegan bakeries, a family-run bakehouse in Everton Park using their own family recipes. The menu spans custom celebration and wedding cakes, cupcakes, brownies, cookies, pies and sausage rolls, with gluten-free, dairy-free and allergy-friendly options — order online for pickup or delivery.",
+      "pt": "O Veganyumm é uma das primeiras padarias 100% veganas de Brisbane, uma padaria familiar em Everton Park que usa receitas da própria família. O cardápio traz bolos personalizados para celebrações e casamentos, cupcakes, brownies, cookies, tortas salgadas e sausage rolls, com opções sem glúten, sem laticínios e pensadas para quem tem alergias — peça online para retirada ou entrega."
     },
     "instagram_reel": "https://www.instagram.com/reel/DFFHCQgRKub/embed/",
     "web": { "site": "https://veganyummbakehouse.com.au", "instagram": "https://instagram.com/veganyumm", "facebook": "https://facebook.com/Veganyumm", "tiktok": "" },
     "address": "Shop 3, 487 South Pine Road, Everton Park, QLD 4053",
     "maps_url": "https://www.google.com/maps/search/Shop+3+487+South+Pine+Road+Everton+Park+QLD+4053",
     "why": {
-      "en": "Brisbane's first and only 100% vegan bakery, family-run and known for custom cakes and gluten-free treats.",
-      "pt": "A primeira e única padaria 100% vegana de Brisbane, familiar e conhecida por bolos personalizados e opções sem glúten."
+      "en": "One of Brisbane's first 100% vegan bakeries, family-run and known for custom cakes and gluten-free treats.",
+      "pt": "Uma das primeiras padarias 100% veganas de Brisbane, familiar e conhecida por bolos personalizados e opções sem glúten."
     },
     "what_to_order": {
       "en": "A custom celebration cake, the Cherry Ripe brownie, a sausage roll, and a box of cookies.",
       "pt": "Um bolo personalizado de celebração, o brownie Cherry Ripe, um sausage roll e uma caixa de cookies."
     },
     "when": {
-      "en": "Founded in 2016 by Shairie Bhim, Veganyumm grew from her egg- and dairy-free cinnamon buns (Cinnayumm), first sold at Charlie's Fruit Market, into Brisbane's first 100% vegan dessert bakehouse in Everton Park — built on family recipes, all made from scratch.",
-      "pt": "Fundado em 2016 por Shairie Bhim, o Veganyumm nasceu dos rolinhos de canela sem ovos e laticínios (Cinnayumm), vendidos primeiro no Charlie's Fruit Market, e virou a primeira confeitaria 100% vegana de Brisbane, em Everton Park — com receitas de família, tudo feito do zero."
+      "en": "Founded in 2016 by Shairie Bhim, Veganyumm grew from her egg- and dairy-free cinnamon buns (Cinnayumm), first sold at Charlie's Fruit Market, into one of Brisbane's first 100% vegan dessert bakehouses, in Everton Park — built on family recipes, all made from scratch.",
+      "pt": "Fundado em 2016 por Shairie Bhim, o Veganyumm nasceu dos rolinhos de canela sem ovos e laticínios (Cinnayumm), vendidos primeiro no Charlie's Fruit Market, e virou uma das primeiras confeitarias 100% veganas de Brisbane, em Everton Park — com receitas de família, tudo feito do zero."
     },
     "words_from_owner": {
       "en": "The owner of this venue will leave a personal message here soon — stay tuned!",
-      "pt": "O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique ligado!"
+      "pt": "O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique de olho!"
     },
     "last_updated": "23/09/2026",
     "next_update": "23/09/2027",
@@ -998,18 +998,18 @@
     "contact": { "emails": ["admin@vegerama.com.au"] },
     "delivery": { "ubereats": "https://ubereats.com/au/store/vege-rama/01bXdKMsT6GXi9ohaTQF4Q", "doordash": "" },
     "extra_links": { "wanderlog": "https://wanderlog.com/place/details/1338484/vege-rama-adelaide-st" },
-    "tags": ["100% Vegan", "Buffet", "Multi-Cuisine", "Indian", "Gluten-Free", "Lunch"],
+    "tags": ["100% Vegan", "Counter Service", "Multi-Cuisine", "Indian", "Gluten-Free", "Lunch"],
     "desc": {
-      "en": "Vege Rama is a 100% vegan eatery on Adelaide Street in Brisbane's CBD, open for lunch on weekdays. Since opening as a fully vegan store in 2012, it has built its menu around family recipes reinterpreted as rotating Indian-inspired specialties, gourmet salads, warm bakes, plant-based burgers and dosas — plus a full dessert case of raw tarts, cheesecakes and cold-pressed juice.",
-      "pt": "O Vege Rama é um estabelecimento 100% vegano na Adelaide Street, no centro de Brisbane, aberto para almoço nos dias de semana. Desde que se tornou uma loja totalmente vegana em 2012, monta seu cardápio a partir de receitas de família reinterpretadas em especialidades de inspiração indiana em rodízio, saladas gourmet, assados quentes, hambúrgueres plant-based e dosas — além de uma vitrine completa de tortas cruas, cheesecakes e suco prensado a frio."
+      "en": "Vege Rama is a 100% vegan eatery on Adelaide Street in Brisbane's CBD. Fully vegan since it opened in November 2012, the store builds its menu around family recipes reinterpreted as Indian-inspired specialities, gourmet salads, warm bakes, plant-based burgers and dosas — chosen at the counter from a hot selection that changes daily — plus a full dessert case of raw tarts, cheesecakes and cold-pressed juice.",
+      "pt": "O Vege Rama é um restaurante 100% vegano na Adelaide Street, no centro de Brisbane. Totalmente vegana desde a abertura, em novembro de 2012, a loja monta seu cardápio a partir de receitas de família reinterpretadas em especialidades de inspiração indiana, saladas gourmet, assados quentes, hambúrgueres à base de plantas e dosas — escolhidos no balcão, de uma seleção de pratos quentes que muda a cada dia — além de uma vitrine completa de tortas cruas, cheesecakes e suco prensado a frio."
     },
     "instagram_reel": "https://www.instagram.com/reel/DAXtuxdPd7M/embed/",
     "web": { "site": "https://vegerama.com.au", "instagram": "https://instagram.com/vegerama_brisbane", "facebook": "https://facebook.com/VegeRama", "tiktok": "" },
     "address": "241 Adelaide Street, Brisbane, QLD 4000",
     "maps_url": "https://www.google.com/maps/search/241+Adelaide+Street+Brisbane+QLD+4000",
     "why": {
-      "en": "A 100% vegan lunch counter in the CBD, open on weekdays, with a different menu rotation every day.",
-      "pt": "Um balcão 100% vegano no centro, aberto nos dias de semana, com um cardápio diferente a cada dia."
+      "en": "A 100% vegan counter in the CBD, with a hot selection that changes every day.",
+      "pt": "Um balcão 100% vegano no centro, com uma seleção de pratos quentes que muda a cada dia."
     },
     "what_to_order": {
       "en": "Masala Dosa, a Moroccan Lentil or Satay burger, Sambar Dahl and a raw tart for dessert.",
@@ -1021,7 +1021,7 @@
     },
     "words_from_owner": {
       "en": "The owner of this venue will leave a personal message here soon — stay tuned!",
-      "pt": "O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique ligado!"
+      "pt": "O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique de olho!"
     },
     "last_updated": "23/09/2026",
     "next_update": "23/09/2027",
@@ -1054,15 +1054,15 @@
     "tags": ["100% Vegan", "Bar", "Dinner", "Burgers", "Comfort Food", "Takeaway"],
     "desc": {
       "en": "Yavanna was a 100% plant-based restaurant and bar in Paddington, known for BBQ-style \"ribs\", flame-grilled \"chicken\", burgers and burritos, alongside craft beer and wine. The venue has since closed.",
-      "pt": "O Yavanna foi um restaurante e bar 100% plant-based em Paddington, conhecido por \"costelinha\" estilo BBQ, \"frango\" grelhado na chama, hambúrgueres e burritos, além de cervejas artesanais e vinhos. O local encerrou as atividades."
+      "pt": "O Yavanna foi um restaurante e bar 100% à base de plantas em Paddington, conhecido por \"costelinha\" estilo BBQ, \"frango\" grelhado na chama, hambúrgueres e burritos, além de cervejas artesanais e vinhos. O local encerrou as atividades."
     },
     "instagram_reel": "https://www.instagram.com/reel/C5jyjyaSflx/embed/",
-    "web": { "site": "https://yavanna.com.au", "instagram": "https://instagram.com/yavannavbrisbane", "facebook": "https://facebook.com/yavannaeat", "tiktok": "" },
+    "web": { "site": "", "instagram": "https://instagram.com/yavannavbrisbane", "facebook": "https://facebook.com/yavannaeat", "tiktok": "" },
     "address": "9/2 Latrobe Terrace, Paddington, QLD 4064",
     "maps_url": "https://www.google.com/maps/search/9+2+Latrobe+Terrace+Paddington+QLD+4064",
     "why": {
       "en": "A much-loved 100% plant-based restaurant and bar in Paddington — now closed, but remembered for its BBQ-style comfort food.",
-      "pt": "Um restaurante e bar 100% plant-based muito querido em Paddington — hoje encerrado, mas lembrado por sua comfort food estilo BBQ."
+      "pt": "Um restaurante e bar 100% à base de plantas muito querido em Paddington — hoje encerrado, mas lembrado por sua comfort food estilo BBQ."
     },
     "what_to_order": {
       "en": "When it was open, regulars loved the BBQ \"ribs\", a flame-grilled \"chicken\" burger, and a burrito, paired with a craft beer.",
@@ -1070,11 +1070,11 @@
     },
     "when": {
       "en": "Founded in 2018 by Cale Drouin, Yavanna operated in Paddington as one of Brisbane's plant-based dining destinations before permanently closing its doors in 2026.",
-      "pt": "Fundado em 2018 por Cale Drouin, o Yavanna funcionou em Paddington como um dos destinos de gastronomia plant-based de Brisbane, até fechar definitivamente as portas em 2026."
+      "pt": "Fundado em 2018 por Cale Drouin, o Yavanna funcionou em Paddington como um dos destinos de gastronomia à base de plantas de Brisbane, até fechar definitivamente as portas em 2026."
     },
     "words_from_owner": {
       "en": "The owner of this venue will leave a personal message here soon — stay tuned!",
-      "pt": "O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique ligado!"
+      "pt": "O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique de olho!"
     },
     "last_updated": "23/09/2026",
     "next_update": "23/09/2027",
@@ -1106,28 +1106,28 @@
     "extra_links": { "wanderlog": "https://wanderlog.com/place/details/1490334/you-came-again", "opentable": "https://opentable.com.au/r/you-came-again-south-brisbane" },
     "tags": ["100% Vegan", "Tapas", "Bar", "Dinner", "Comfort Food", "Brunch"],
     "desc": {
-      "en": "You Came Again was Brisbane's first vegan tapas bar, in West End, known for small plates like cheese platters and patatas bravas, paired with cocktails and wine. The venue has since permanently closed.",
-      "pt": "O You Came Again foi o primeiro bar de tapas vegano de Brisbane, em West End, conhecido por porções pequenas como tábuas de queijo e patatas bravas, com coquetéis e vinhos. O local encerrou as atividades de forma permanente."
+      "en": "You Came Again was one of Brisbane's first vegan tapas bars, in West End, known for small plates like cheese platters and patatas bravas, paired with cocktails and wine. The venue has since permanently closed.",
+      "pt": "O You Came Again foi um dos primeiros bares de tapas veganos de Brisbane, em West End, conhecido por porções pequenas como tábuas de queijo e patatas bravas, com coquetéis e vinhos. O local encerrou as atividades de forma permanente."
     },
     "instagram_reel": "https://www.instagram.com/reel/COuRxOIAzvu/embed/",
     "web": { "site": "https://youcameagain.com.au", "instagram": "https://instagram.com/youcameagain", "facebook": "https://facebook.com/youcameagain", "tiktok": "" },
     "address": "245 Boundary Street, South Brisbane (West End), QLD 4101",
     "maps_url": "https://www.google.com/maps/search/245+Boundary+Street+South+Brisbane+QLD+4101",
     "why": {
-      "en": "Brisbane's first vegan tapas bar, in West End — now permanently closed, but remembered for its cheese platters and patatas bravas.",
-      "pt": "O primeiro bar de tapas vegano de Brisbane, em West End — hoje encerrado de forma permanente, mas lembrado por suas tábuas de queijo e patatas bravas."
+      "en": "One of Brisbane's first vegan tapas bars, in West End — now permanently closed, but remembered for its cheese platters and patatas bravas.",
+      "pt": "Um dos primeiros bares de tapas veganos de Brisbane, em West End — hoje encerrado de forma permanente, mas lembrado por suas tábuas de queijo e patatas bravas."
     },
     "what_to_order": {
       "en": "When it was open, regulars loved the cheese platter, patatas bravas, and a glass of wine or a cocktail.",
       "pt": "Quando estava aberto, os frequentadores adoravam a tábua de queijo, as patatas bravas e uma taça de vinho ou coquetel."
     },
     "when": {
-      "en": "Founded in 2019 by Nicola Stone, You Came Again operated in West End as Brisbane's first vegan tapas bar before permanently closing its doors in 2025.",
-      "pt": "Fundado em 2019 por Nicola Stone, o You Came Again funcionou em West End como o primeiro bar de tapas vegano de Brisbane, até fechar definitivamente as portas em 2025."
+      "en": "Founded in 2019 by Nicola Stone, You Came Again operated in West End as one of Brisbane's first vegan tapas bars before permanently closing its doors in 2025.",
+      "pt": "Fundado em 2019 por Nicola Stone, o You Came Again funcionou em West End como um dos primeiros bares de tapas veganos de Brisbane, até fechar definitivamente as portas em 2025."
     },
     "words_from_owner": {
       "en": "The owner of this venue will leave a personal message here soon — stay tuned!",
-      "pt": "O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique ligado!"
+      "pt": "O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique de olho!"
     },
     "last_updated": "23/09/2026",
     "next_update": "23/09/2027",
@@ -1159,7 +1159,7 @@
     "tags": ["100% Vegan", "Café", "Brunch", "Groceries", "Pizza", "Gluten-Free"],
     "desc": {
       "en": "Nurcha is a plant-based hub in Birtinya, on the Sunshine Coast, pairing a fully vegan café with a lifestyle store of vegan groceries, eco-friendly products and giftware. The café serves a changing menu — breakfast and brunch plates like bagels, avocado dishes and açaí bowls, plus all-day curries, dahl, pizzas, nachos and burgers — with gluten-free options, a kids' menu and outdoor seating.",
-      "pt": "O Nurcha é um centro plant-based em Birtinya, na Sunshine Coast, que reúne um café totalmente vegano e uma loja de estilo de vida com mercearia vegana, produtos ecológicos e presentes. O café serve um cardápio que muda — pratos de café da manhã e brunch como bagels, pratos com abacate e açaí bowls, além de curries, dahl, pizzas, nachos e hambúrgueres o dia todo — com opções sem glúten, cardápio infantil e área externa."
+      "pt": "O Nurcha é um espaço dedicado ao estilo de vida à base de plantas em Birtinya, na Sunshine Coast, que reúne um café totalmente vegano e uma loja de estilo de vida com mercearia vegana, produtos ecológicos e presentes. O café serve um cardápio que muda — pratos de café da manhã e brunch como bagels, pratos com abacate e açaí bowls, além de curries, dahl, pizzas, nachos e hambúrgueres o dia todo — com opções sem glúten, cardápio infantil e área externa."
     },
     "instagram_reel": "",
     "web": { "site": "https://nurcha.com.au", "instagram": "https://instagram.com/nurcha_bodymindearth", "facebook": "https://facebook.com/nurchabodymindearth", "tiktok": "" },
@@ -1167,7 +1167,7 @@
     "maps_url": "https://www.google.com/maps/search/Shop+3B+566+Kawana+Way+Birtinya+QLD+4575",
     "why": {
       "en": "A fully vegan café with a vegan grocery and eco-friendly store attached — a one-stop plant-based hub on the Sunshine Coast.",
-      "pt": "Um café totalmente vegano com mercearia vegana e loja ecológica no mesmo espaço — um centro plant-based completo na Sunshine Coast."
+      "pt": "Um café totalmente vegano com mercearia vegana e loja ecológica no mesmo espaço — tudo à base de plantas em um só lugar, na Sunshine Coast."
     },
     "what_to_order": {
       "en": "A pizza, a curry or dahl, or a bagel breakfast from the changing menu — then browse the vegan groceries on your way out.",
@@ -1179,7 +1179,7 @@
     },
     "words_from_owner": {
       "en": "The owner of this venue will leave a personal message here soon — stay tuned!",
-      "pt": "O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique ligado!"
+      "pt": "O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique de olho!"
     },
     "last_updated": "23/09/2026",
     "next_update": "23/09/2027",
@@ -1210,8 +1210,8 @@
     "extra_links": {  },
     "tags": ["100% Vegan", "Thai", "Dinner", "Asian", "Budget-Friendly"],
     "desc": {
-      "en": "JR Vegan Thai is a small, fully vegan Thai kitchen at 25 Howard Street in Nambour, on the Sunshine Coast, serving stir-fries, curries and noodle dishes cooked without garlic or onion. Open since early 2024, it trades for dinner on Tuesdays and from Thursday to Saturday. Payment is cash only, and since the owner mainly works at local markets and uses the space as a kitchen, it is best to call ahead.",
-      "pt": "O JR Vegan Thai é uma pequena cozinha tailandesa totalmente vegana na 25 Howard Street, em Nambour, na Sunshine Coast, com salteados, curries e macarrões preparados sem alho nem cebola. Funciona desde o início de 2024 e abre para o jantar às terças e de quinta a sábado. O pagamento é somente em dinheiro e, como o(a) dono(a) trabalha principalmente em feiras locais e usa o espaço como cozinha, é melhor ligar antes."
+      "en": "JR Vegan Thai is a small, fully vegan Thai kitchen at 25 Howard Street in Nambour, on the Sunshine Coast, serving stir-fries, curries and noodle dishes cooked without garlic or onion. It has been open since early 2024. Payment is cash only, and since the owner mainly works at local markets and uses the space as a kitchen, it is best to call ahead.",
+      "pt": "O JR Vegan Thai é uma pequena cozinha tailandesa totalmente vegana na 25 Howard Street, em Nambour, na Sunshine Coast, com salteados, curries e macarrões preparados sem alho nem cebola. Funciona desde o início de 2024. O pagamento é somente em dinheiro e, como o(a) dono(a) trabalha principalmente em feiras locais e usa o espaço como cozinha, é melhor ligar antes."
     },
     "instagram_reel": "",
     "web": { "site": "", "instagram": "", "facebook": "", "tiktok": "" },
@@ -1231,7 +1231,7 @@
     },
     "words_from_owner": {
       "en": "The owner of this venue will leave a personal message here soon — stay tuned!",
-      "pt": "O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique ligado!"
+      "pt": "O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique de olho!"
     },
     "last_updated": "23/09/2026",
     "next_update": "23/09/2027",
@@ -1262,8 +1262,8 @@
     "extra_links": {  },
     "tags": ["100% Vegan", "Bakery", "Cakes", "Desserts", "Gluten-Free", "Takeaway"],
     "desc": {
-      "en": "Kindest Cakery — listed as Kynd Cakery on some platforms — is a fully plant-based and gluten-free bakery in Kunda Park, on the Sunshine Coast, made in a coeliac-safe kitchen. It makes custom cakes, cupcakes and holiday treat boxes, and stocks a daily rotating treat cabinet for walk-in customers. Open to the public Monday to Saturday.",
-      "pt": "O Kindest Cakery — listado como Kynd Cakery em algumas plataformas — é uma padaria totalmente plant-based e sem glúten em Kunda Park, na Sunshine Coast, feita em uma cozinha segura para celíacos. Faz bolos personalizados, cupcakes e caixas de doces sazonais e mantém uma vitrine de doces que muda todos os dias para quem passa por lá. Aberto ao público de segunda a sábado."
+      "en": "Kindest Cakery — listed as Kynd Cakery on some platforms — is a fully plant-based and gluten-free bakery in Kunda Park, on the Sunshine Coast, made in a coeliac-safe kitchen. It makes custom cakes, cupcakes and holiday treat boxes, and stocks a daily rotating treat cabinet for walk-in customers.",
+      "pt": "O Kindest Cakery — listado como Kynd Cakery em algumas plataformas — é uma padaria totalmente à base de plantas e sem glúten em Kunda Park, na Sunshine Coast, feita em uma cozinha segura para celíacos. Faz bolos personalizados, cupcakes e caixas de doces sazonais e mantém uma vitrine de doces que muda todos os dias para quem passa por lá."
     },
     "instagram_reel": "https://www.instagram.com/reel/DVCllFXEu-v/embed/",
     "web": { "site": "https://kindestcakery.com", "instagram": "https://www.instagram.com/kindest_cakery", "facebook": "https://facebook.com/KindestCakery/", "tiktok": "" },
@@ -1283,7 +1283,7 @@
     },
     "words_from_owner": {
       "en": "The owner of this venue will leave a personal message here soon — stay tuned!",
-      "pt": "O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique ligado!"
+      "pt": "O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique de olho!"
     },
     "last_updated": "23/09/2026",
     "next_update": "23/09/2027",
@@ -1336,7 +1336,7 @@
     },
     "words_from_owner": {
       "en": "The owner of this venue will leave a personal message here soon — stay tuned!",
-      "pt": "O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique ligado!"
+      "pt": "O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique de olho!"
     },
     "last_updated": "23/09/2026",
     "next_update": "23/09/2027",
@@ -1368,8 +1368,8 @@
     "extra_links": {  },
     "tags": ["100% Vegan", "Wholesale", "Gluten-Free", "Desserts", "Bakery"],
     "desc": {
-      "en": "Sweet Nectar makes whole-food desserts to feel good about: plant-based, vegan and gluten-free slices and treats, naturally sweetened and built on nuts, coconut, cacao and fruit — like the Fruit and Nut Goodness Bar, Marz Slice, Lemon Cheesecake Slice, Peanut Butter Cup and Ferrero Rawcher Slice. It has no public storefront: it is made to order for cafés and health-food retailers across Australia, with stockists including Merlo Coffee Roasters, Go Vita, Flannery's and QPAC, and new stockists can apply on its website.",
-      "pt": "A Sweet Nectar faz sobremesas de comida de verdade para fazer bem: fatias e doces plant-based, veganos e sem glúten, adoçados naturalmente e feitos com nozes, coco, cacau e frutas — como a Fruit and Nut Goodness Bar, a Marz Slice, a Lemon Cheesecake Slice, a Peanut Butter Cup e a Ferrero Rawcher Slice. Não tem loja física: é feita sob encomenda para cafés e lojas de alimentos saudáveis em toda a Austrália, com revendedores como Merlo Coffee Roasters, Go Vita, Flannery's e QPAC, e novos revendedores podem se candidatar pelo site."
+      "en": "Sweet Nectar makes whole-food desserts to feel good about: vegan and gluten-free slices and treats, naturally sweetened and built on nuts, coconut, cacao and fruit — like the Fruit and Nut Goodness Bar, Marz Slice, Lemon Cheesecake Slice, Peanut Butter Cup and Ferrero Rawcher Slice. It has no public storefront: it is made to order for cafés and health-food retailers across Australia, with stockists including Merlo Coffee Roasters, Go Vita, Flannery's and QPAC, and new stockists can apply on its website.",
+      "pt": "A Sweet Nectar faz sobremesas de comida de verdade para fazer bem: fatias e doces veganos e sem glúten, adoçados naturalmente e feitos com castanhas, coco, cacau e frutas — como a Fruit and Nut Goodness Bar, a Marz Slice, a Lemon Cheesecake Slice, a Peanut Butter Cup e a Ferrero Rawcher Slice. Não tem loja física: é feita sob encomenda para cafés e lojas de alimentos saudáveis em toda a Austrália, com revendedores como Merlo Coffee Roasters, Go Vita, Flannery's e QPAC, e novos revendedores podem se candidatar pelo site."
     },
     "instagram_reel": "",
     "web": { "site": "https://sweetnectar.com.au", "instagram": "https://www.instagram.com/sweetnectar", "facebook": "https://www.facebook.com/sweetnectardesserts", "tiktok": "" },
@@ -1389,7 +1389,7 @@
     },
     "words_from_owner": {
       "en": "The owner of this venue will leave a personal message here soon — stay tuned!",
-      "pt": "O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique ligado!"
+      "pt": "O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique de olho!"
     },
     "last_updated": "23/09/2026",
     "next_update": "23/09/2027",
@@ -1421,7 +1421,7 @@
     "tags": ["100% Vegan", "Frozen Meals", "Gluten-Free", "Takeaway", "Delivery"],
     "desc": {
       "en": "Kindest Kitchen makes plant-based, gluten-free frozen meals in a coeliac-safe kitchen in Kunda Park, on the Sunshine Coast. Each week it curates a new menu of small-batch meals built around plant-based proteins and vegetables, ready to take home from the in-store freezer or to pick up on a pre-order, with delivery to the Sunshine Coast, Brisbane and Gympie. It shares its Kunda Park base with its sister brand, Kindest Cakery.",
-      "pt": "O Kindest Kitchen faz refeições congeladas plant-based e sem glúten em uma cozinha segura para celíacos em Kunda Park, na Sunshine Coast. A cada semana, monta um novo cardápio de refeições em pequenos lotes, com proteínas vegetais e legumes, prontas para levar do freezer da loja ou retirar por encomenda, com entrega na Sunshine Coast, em Brisbane e em Gympie. Divide a base de Kunda Park com a marca irmã, o Kindest Cakery."
+      "pt": "O Kindest Kitchen faz refeições congeladas à base de plantas e sem glúten em uma cozinha segura para celíacos em Kunda Park, na Sunshine Coast. A cada semana, monta um novo cardápio de refeições em pequenos lotes, com proteínas vegetais e legumes, prontas para levar do freezer da loja ou retirar por encomenda, com entrega na Sunshine Coast, em Brisbane e em Gympie. Divide a base de Kunda Park com a marca irmã, o Kindest Cakery."
     },
     "instagram_reel": "",
     "web": { "site": "https://www.kindestkitchen.com", "instagram": "https://www.instagram.com/kindest_kitchen", "facebook": "https://www.facebook.com/KindestKitchen", "tiktok": "" },
@@ -1429,7 +1429,7 @@
     "maps_url": "https://www.google.com/maps/search/Unit+1+13+Endeavour+Drive+Kunda+Park+QLD+4556",
     "why": {
       "en": "Plant-based, gluten-free and coeliac-safe frozen meals, with a new small-batch menu every week.",
-      "pt": "Refeições congeladas plant-based, sem glúten e seguras para celíacos, com um novo cardápio em pequenos lotes toda semana."
+      "pt": "Refeições congeladas à base de plantas, sem glúten e seguras para celíacos, com um novo cardápio em pequenos lotes toda semana."
     },
     "what_to_order": {
       "en": "A few meals from the in-store freezer — or pre-order your favourites from the week's menu for pickup or delivery.",
@@ -1441,7 +1441,7 @@
     },
     "words_from_owner": {
       "en": "The owner of this venue will leave a personal message here soon — stay tuned!",
-      "pt": "O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique ligado!"
+      "pt": "O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique de olho!"
     },
     "last_updated": "23/09/2026",
     "next_update": "23/09/2027",
@@ -1473,7 +1473,7 @@
     "tags": ["100% Vegan", "Café", "Bakery", "Desserts", "Gluten-Free", "Raw"],
     "desc": {
       "en": "Rosebed & Finch is a raw, vegan, gluten-free catering and baking business in Eudlo, on the Sunshine Coast, run from a garden studio beside the family home. It makes ready-made plant-based meals, coffees, grab-and-go desserts and a small savoury range — all coeliac-safe, free from refined sugar and seed oils, and made from scratch with local and seasonal produce — plus custom cakes, workshops and a self-serve garden pantry.",
-      "pt": "A Rosebed & Finch é um negócio de catering e confeitaria crua, vegana e sem glúten em Eudlo, na Sunshine Coast, que funciona em um estúdio no jardim, ao lado da casa da família. Faz refeições plant-based prontas, cafés, sobremesas para levar e uma pequena linha de salgados — tudo seguro para celíacos, sem açúcar refinado nem óleos de sementes, feito do zero com ingredientes locais e sazonais — além de bolos personalizados, oficinas e uma despensa de autoatendimento no jardim."
+      "pt": "A Rosebed & Finch é um negócio de catering e confeitaria crua, vegana e sem glúten em Eudlo, na Sunshine Coast, que funciona em um estúdio no jardim, ao lado da casa da família. Faz refeições à base de plantas prontas, cafés, sobremesas para levar e uma pequena linha de salgados — tudo seguro para celíacos, sem açúcar refinado nem óleos de sementes, feito do zero com ingredientes locais e sazonais — além de bolos personalizados, oficinas e uma despensa de autoatendimento no jardim."
     },
     "instagram_reel": "",
     "web": { "site": "https://www.rosebedandfinch.com.au", "instagram": "https://www.instagram.com/rosebedandfinch", "facebook": "", "tiktok": "" },
@@ -1481,19 +1481,19 @@
     "maps_url": "https://www.google.com/maps/search/15+Rosebed+Street+Eudlo+QLD+4554",
     "why": {
       "en": "A garden studio where everything is raw or plant-based, gluten-free and made from scratch — with a self-serve garden pantry and workshops on the side.",
-      "pt": "Um estúdio no jardim onde tudo é cru ou plant-based, sem glúten e feito do zero — com despensa de autoatendimento e oficinas."
+      "pt": "Um estúdio no jardim onde tudo é cru ou à base de plantas, sem glúten e feito do zero — com despensa de autoatendimento e oficinas."
     },
     "what_to_order": {
       "en": "A coffee with a grab-and-go dessert, a ready-made plant-based meal to take home, or a custom cake for the next celebration.",
-      "pt": "Um café com uma sobremesa para levar, uma refeição plant-based pronta para levar para casa ou um bolo personalizado para a próxima comemoração."
+      "pt": "Um café com uma sobremesa para levar, uma refeição à base de plantas pronta para levar para casa ou um bolo personalizado para a próxima comemoração."
     },
     "when": {
       "en": "Founded in 2016 by Cheryse Healy and Rhys Williams. It started in rented commercial kitchens, with a few boxes of treats sold each week, and grew into a home-based business and, in 2020, a purpose-built garden café beside the house. The name comes from Rosebed Street, where the family lives.",
-      "pt": "Fundado em 2016 por Cheryse Healy e Rhys Williams. Começou em cozinhas comerciais alugadas, com algumas caixas de doces vendidas por semana, e cresceu até virar um negócio caseiro e, em 2020, um café-jardim construído para esse fim ao lado da casa. O nome vem da Rosebed Street, onde a família mora."
+      "pt": "Fundada em 2016 por Cheryse Healy e Rhys Williams. Começou em cozinhas comerciais alugadas, com algumas caixas de doces vendidas por semana, e cresceu até virar um negócio caseiro e, em 2020, um café-jardim construído para esse fim ao lado da casa. O nome vem da Rosebed Street, onde a família mora."
     },
     "words_from_owner": {
       "en": "The owner of this venue will leave a personal message here soon — stay tuned!",
-      "pt": "O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique ligado!"
+      "pt": "O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique de olho!"
     },
     "last_updated": "23/09/2026",
     "next_update": "23/09/2027",
@@ -1525,7 +1525,7 @@
     "tags": ["100% Vegan", "Chinese", "Asian", "Dinner", "Gluten-Free", "Takeaway"],
     "desc": {
       "en": "Tian Ran — “Nature” in Chinese — is an all-vegan Chinese and Asian restaurant in Mermaid Beach, on the Gold Coast, with a Buddhist-style kitchen that cooks without meat, dairy, alcohol, garlic, onion or MSG. Its plant-based “meats” are made from soy, wheat, yam, seaweed and mushroom, and the menu runs from set menus, tofu and bean curd to vegan meat and seafood dishes, curries, hot pots, noodles and rice, with gluten-free options, for dine-in or takeaway.",
-      "pt": "O Tian Ran — “Natureza” em chinês — é um restaurante chinês e asiático totalmente vegano em Mermaid Beach, na Gold Coast, com uma cozinha de estilo budista que não usa carne, laticínios, álcool, alho, cebola nem glutamato. As “carnes” plant-based são feitas de soja, trigo, inhame, algas e cogumelos, e o cardápio vai de menus completos, tofu e bean curd a pratos de carne e frutos do mar veganos, curries, hot pots, macarrões e arroz, com opções sem glúten, para comer no local ou levar."
+      "pt": "O Tian Ran — “Natureza” em chinês — é um restaurante chinês e asiático totalmente vegano em Mermaid Beach, na Gold Coast, com uma cozinha de estilo budista que não usa carne, laticínios, álcool, alho, cebola nem glutamato. As “carnes” de origem vegetal são feitas de soja, trigo, inhame, algas e cogumelos, e o cardápio vai de menus completos, tofu e bean curd a pratos de carne e frutos do mar veganos, curries, hot pots, macarrões e arroz, com opções sem glúten, para comer no local ou levar."
     },
     "instagram_reel": "",
     "web": { "site": "https://tianranvegetarian.com.au", "instagram": "https://www.instagram.com/tianranvegetarian", "facebook": "https://www.facebook.com/tianranvegetariangc/", "tiktok": "" },
@@ -1533,19 +1533,19 @@
     "maps_url": "https://www.google.com/maps/search/Shop+8+2464+Gold+Coast+Highway+Mermaid+Beach+QLD+4218",
     "why": {
       "en": "A long-running all-vegan Asian kitchen on the Gold Coast: a huge plant-based menu cooked without garlic, onion or MSG.",
-      "pt": "Uma cozinha asiática 100% vegana de longa data na Gold Coast: um enorme cardápio plant-based feito sem alho, cebola nem glutamato."
+      "pt": "Uma cozinha asiática 100% vegana de longa data na Gold Coast: um enorme cardápio à base de plantas feito sem alho, cebola nem glutamato."
     },
     "what_to_order": {
-      "en": "The vegan meat and seafood dishes, a hot pot or a set menu to share — and the tofu and bean curd specialties.",
+      "en": "The vegan meat and seafood dishes, a hot pot or a set menu to share — and the tofu and bean curd specialities.",
       "pt": "Os pratos de carne e frutos do mar veganos, um hot pot ou um menu completo para compartilhar — e as especialidades de tofu e bean curd."
     },
     "when": {
       "en": "Founded in 2000 by Irene Chiew Kait Yeo, Tian Ran has been serving Gold Coast diners plant-based Chinese and Asian food ever since.",
-      "pt": "Fundado em 2000 por Irene Chiew Kait Yeo, o Tian Ran serve comida chinesa e asiática plant-based aos moradores e visitantes da Gold Coast desde então."
+      "pt": "Fundado em 2000 por Irene Chiew Kait Yeo, o Tian Ran serve comida chinesa e asiática à base de plantas aos moradores e visitantes da Gold Coast desde então."
     },
     "words_from_owner": {
       "en": "The owner of this venue will leave a personal message here soon — stay tuned!",
-      "pt": "O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique ligado!"
+      "pt": "O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique de olho!"
     },
     "last_updated": "23/09/2026",
     "next_update": "23/09/2027",
@@ -1577,7 +1577,7 @@
     "tags": ["100% Vegan", "Café", "Books", "Lunch", "Desserts", "Coffee"],
     "desc": {
       "en": "Jing Si Books & Cafe is a fully vegan café, bookstore and community space in Salisbury, in Brisbane's south, run by Tzu Chi Brisbane as a place of peace and quiet. The café serves light meals like rice bowls, dumplings, soups and salads, pastries and desserts — mud cakes, Danish pastries and vegan croissants — plus smoothies and a signature range of teas and lattes, including turmeric, black sesame, multi-grain, black rice and hojicha.",
-      "pt": "O Jing Si Books & Cafe é um café, livraria e espaço comunitário totalmente vegano em Salisbury, no sul de Brisbane, mantido pelo Tzu Chi Brisbane como um lugar de paz e silêncio. O café serve refeições leves como rice bowls, dumplings, sopas e saladas, além de doces e salgados — mud cakes, danishes e croissants veganos — e ainda smoothies e uma linha própria de chás e lattes, como cúrcuma, gergelim preto, multigrãos, arroz preto e hojicha."
+      "pt": "O Jing Si Books & Cafe é um café, livraria e espaço comunitário totalmente vegano em Salisbury, no sul de Brisbane, mantido pela fundação Tzu Chi em Brisbane como um lugar de paz e silêncio. O café serve refeições leves como rice bowls, dumplings, sopas e saladas, além de doces e salgados — mud cakes, danishes e croissants veganos — e ainda smoothies e uma linha própria de chás e lattes, como cúrcuma, gergelim preto, multigrãos, arroz preto e hojicha."
     },
     "instagram_reel": "",
     "web": { "site": "https://brisbanetzuchi.org.au", "instagram": "https://www.instagram.com/jingsibookscafe_au", "facebook": "https://www.facebook.com/jingsi.bne", "tiktok": "" },
@@ -1593,11 +1593,11 @@
     },
     "when": {
       "en": "Opened in 2022 by Tzu Chi Brisbane, the Brisbane branch of the Buddhist Tzu Chi Foundation founded by Dharma Master Cheng Yen, as a space of peace and quiet for the community.",
-      "pt": "Aberto em 2022 pelo Tzu Chi Brisbane, filial de Brisbane da Fundação budista Tzu Chi, fundada por Dharma Master Cheng Yen, como um espaço de paz e silêncio para a comunidade."
+      "pt": "Aberto em 2022 pela Tzu Chi Brisbane, filial em Brisbane da fundação budista Tzu Chi, criada pela Mestra do Dharma Cheng Yen, como um espaço de paz e silêncio para a comunidade."
     },
     "words_from_owner": {
       "en": "The owner of this venue will leave a personal message here soon — stay tuned!",
-      "pt": "O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique ligado!"
+      "pt": "O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique de olho!"
     },
     "last_updated": "23/09/2026",
     "next_update": "23/09/2027",

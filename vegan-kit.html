@@ -1,49 +1,44 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="kit">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Vegan Kit: Veganism Explained Simply | Brisbane Vegan Guide</title>
-<meta name="description" content="Essential questions and answers about veganism - ethics, health, and getting started - plus documentaries, thinkers, and resources.">
+<meta name="description" content="Essential questions and answers about veganism — ethics, health, and getting started — plus documentaries, thinkers, and resources.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Brisbane Vegan Guide">
 <meta property="og:title" content="Vegan Kit: Veganism Explained Simply | Brisbane Vegan Guide">
-<meta property="og:description" content="Essential questions and answers about veganism - ethics, health, and getting started - plus documentaries, thinkers, and resources.">
+<meta property="og:description" content="Essential questions and answers about veganism — ethics, health, and getting started — plus documentaries, thinkers, and resources.">
 <meta property="og:url" content="https://brisbaneveganguide.com/vegan-kit.html">
 <meta property="og:image" content="https://brisbaneveganguide.com/images/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Brisbane Vegan Guide - illustrated map of Brisbane">
 <meta property="og:locale" content="en_AU">
+<meta property="og:locale:alternate" content="pt_BR">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Vegan Kit: Veganism Explained Simply | Brisbane Vegan Guide">
-<meta name="twitter:description" content="Essential questions and answers about veganism - ethics, health, and getting started - plus documentaries, thinkers, and resources.">
+<meta name="twitter:description" content="Essential questions and answers about veganism — ethics, health, and getting started — plus documentaries, thinkers, and resources.">
 <meta name="twitter:image" content="https://brisbaneveganguide.com/images/og-image.png">
 <link rel="canonical" href="https://brisbaneveganguide.com/vegan-kit.html">
+<link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/vegan-kit.html">
+<link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/vegan-kit.html">
+<link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/vegan-kit.html">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="theme-color" content="#1f2d1a">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=BBH+Hegarty&family=Archivo+Black&family=Cabin:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/bbh-hegarty.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/cabin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="common.css">
 <link rel="icon" type="image/svg+xml" href="icon-bvg.svg">
 <script src="partials.js"></script>
 <style>
-a,.resource-link,.challenge-link,.thinker-card,.accordion-toggle,.doc-watch{cursor:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'><g transform='translate(4,2) rotate(45 12 14)'><path d='M12 0C6.5 0 2 4.5 2 10c0 7.5 10 18 10 18s10-10.5 10-18C22 4.5 17.5 0 12 0z' fill='%23ff5e4a'/></g></svg>") 6 26,pointer}
+a,.resource-link,.challenge-link,.thinker-card,.accordion-toggle,.doc-watch{cursor: var(--cur-link);}
 body{overflow-x:hidden}
 
 /* PAGE HEADER */
 .page-header{max-width:1100px;margin:0 auto;padding:90px 40px 0}
-.page-num{font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;font-size:64px;font-weight:700;color:rgba(var(--ink-rgb), 0.06);line-height:1;margin-bottom:-10px}
-.page-title{font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;font-size:clamp(32px,5vw,48px);font-weight:700;color:var(--forest);letter-spacing:-1.5px;margin-bottom:4px}
-.page-tagline{font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;font-size:14px;font-weight:400;color:var(--sage);letter-spacing:0.5px;margin-bottom:8px}
-.page-desc{font-size:15px;line-height:1.7;color:var(--text-light);max-width:600px}
-.page-count{margin-top:10px;font-size:13px;color:var(--sage);font-weight:500}
 .page-count span{font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;font-weight:700;font-size:15px;color:var(--forest)}
-
-/* CONTENT */
-.kit-content{max-width:1100px;margin:16px auto 0;padding:0 40px 60px}
 
 /* TOC */
 .toc{background:white;border-radius:14px;padding:24px 28px;border: none;margin-bottom:36px}
@@ -59,31 +54,12 @@ body{overflow-x:hidden}
 
 /* SECTION TITLE */
 .section-title{font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;font-size:13px;color:var(--forest);letter-spacing:1px;margin-bottom:16px;display:flex;align-items:center;gap:10px;margin-top:36px;scroll-margin-top:172px}
-.section-title::after{content:'';flex:1;height:1px;background:rgba(var(--ink-rgb), 0.08)}
 .section-desc{font-size:14px;color:var(--text-light);margin-bottom:16px;line-height:1.7}
 
 /* ACCORDION */
-.accordion{margin-bottom:12px;border-radius:14px;overflow:hidden;border: none;background:white;transition:box-shadow 0.3s ease;scroll-margin-top:172px;max-width:100%}
-.accordion:hover{box-shadow: 4px 4px 0 var(--ink);}
-.accordion-toggle{width:100%;display:flex;align-items:center;gap:14px;padding:20px 24px;background:none;border:none;text-align:left;font-family:'Cabin',sans-serif;transition:background 0.2s}
-.accordion-toggle:hover{background:rgba(var(--accent-rgb),0.02)}
-.accordion-emoji{font-size:26px;flex-shrink:0}
-.accordion-header{flex-grow:1}
-.accordion-type{font-size:10px;font-weight:600;color:var(--terracotta);letter-spacing:0.6px;text-transform:uppercase;margin-bottom:2px}
-.accordion-title{font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;font-size:18px;font-weight:700;color:var(--forest);line-height:1.3}
-.accordion-arrow{width:20px;height:20px;flex-shrink:0;color:var(--sage);transition:transform 0.3s ease}
-.accordion.open .accordion-arrow{transform:rotate(180deg);color:var(--forest)}
-.accordion-body{max-height:0;overflow:hidden;transition:max-height 0.4s ease}
-.accordion.open .accordion-body{max-height:2000px}
-.accordion-inner{padding:0 24px 24px;border-top: none}
-.accordion-text{font-size:14px;line-height:1.75;color:var(--text-light);padding-top:18px}
-.accordion-text p{margin-bottom:12px}
-.accordion-text p:last-child{margin-bottom:0}
 .funfact{margin-top:16px;padding:14px 16px;background:rgba(var(--accent-rgb),0.04);border:1px solid rgba(var(--accent-rgb),0.06);border-radius:10px}
 .funfact-label{font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;font-size:10px;color:var(--leaf);letter-spacing:0.6px;margin-bottom:4px}
 .funfact-text{font-size:13px;line-height:1.6;color:var(--text-light)}
-
-/* REF BANNER */
 
 /* CHALLENGES */
 .challenges-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;margin-bottom:36px}
@@ -147,13 +123,68 @@ body{overflow-x:hidden}
   .thinkers-grid{grid-template-columns:1fr}
 }
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://brisbaneveganguide.com/vegan-kit.html#webpage","url":"https://brisbaneveganguide.com/vegan-kit.html","name":"Vegan Kit: Veganism Explained Simply | Brisbane Vegan Guide","description":"Essential questions and answers about veganism - ethics, health, and getting started - plus documentaries, thinkers, and resources.","inLanguage":["en","pt"],"isPartOf":{"@id":"https://brisbaneveganguide.com/#website"},"publisher":{"@type":"Organization","@id":"https://brisbaneveganguide.com/#organization","name":"Brisbane Vegan Guide","url":"https://brisbaneveganguide.com/"},"breadcrumb":{"@id":"https://brisbaneveganguide.com/vegan-kit.html#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://brisbaneveganguide.com/vegan-kit.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://brisbaneveganguide.com/"},{"@type":"ListItem","position":2,"name":"Vegan Kit","item":"https://brisbaneveganguide.com/vegan-kit.html"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://brisbaneveganguide.com/vegan-kit.html#webpage","url":"https://brisbaneveganguide.com/vegan-kit.html","name":"Vegan Kit: Veganism Explained Simply | Brisbane Vegan Guide","description":"Essential questions and answers about veganism — ethics, health, and getting started — plus documentaries, thinkers, and resources.","inLanguage":"en","isPartOf":{"@id":"https://brisbaneveganguide.com/#website"},"publisher":{"@type":"Organization","@id":"https://brisbaneveganguide.com/#organization","name":"Brisbane Vegan Guide","url":"https://brisbaneveganguide.com/"},"breadcrumb":{"@id":"https://brisbaneveganguide.com/vegan-kit.html#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://brisbaneveganguide.com/vegan-kit.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://brisbaneveganguide.com/"},{"@type":"ListItem","position":2,"name":"Vegan Kit","item":"https://brisbaneveganguide.com/vegan-kit.html"}]}]}</script>
 </head>
 <body>
 
 <!-- NAV (shared header, see partials.js) -->
-  <div id="site-header"></div>
-  <script>document.getElementById('site-header').outerHTML = renderSiteHeader('vegan-kit.html');</script>
+  <!-- site-header:vegan-kit.html -->
+  <a href="#main-content" class="skip-link" id="skipLink">Skip to content</a>
+  <header class="nav" id="navbar">
+    <div class="nav-top">
+      <a href="/" class="nav-logo" aria-label="Brisbane Vegan Guide, home">
+        <img class="logo-pin" src="icon-bvg.svg" width="20" height="28" alt="">
+        <span class="logo-word">B</span><span class="logo-collapse">risbane</span><span class="logo-space"> </span><span class="logo-word">V</span><span class="logo-collapse">egan</span><span class="logo-space"> </span><span class="logo-word">G</span><span class="logo-collapse">uide</span>
+      </a>
+      <div class="nav-search" role="search">
+        <svg class="nav-search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg>
+        <input class="nav-search-input" id="siteSearch" type="search" autocomplete="off" spellcheck="false" placeholder="Search venues, people, answers…" aria-label="Search the site" role="combobox" aria-autocomplete="list" aria-controls="siteSearchPanel" aria-expanded="false">
+        <span class="nav-search-key" aria-hidden="true">/</span>
+        <button type="button" class="nav-search-clear" aria-label="Clear search"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13"/></svg></button>
+        <div class="search-panel" id="siteSearchPanel" role="listbox"></div>
+      </div>
+      <div class="nav-right">
+        <div class="nav-meta">
+          <a href="contribute.html" data-nav="contribute.html">Contribute</a>
+          <a href="about.html" data-nav="about.html">About</a>
+          <a href="https://instagram.com/brisbaneveg" target="_blank" rel="noopener" title="Instagram" aria-label="Instagram" style="display:inline-flex;align-items:center;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a>
+        </div>
+        <button class="lang-btn" id="langBtn" onclick="bvgSwitchLang()" aria-label="Switch language (EN/PT)">PT</button>
+        <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Menu" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+    <nav class="nav-tabs" aria-label="Sections">
+      <a href="food.html" class="nav-tab" data-nav="food.html" title="Eat &amp; Drink" aria-label="Eat &amp; Drink" style="--c:#ff6b57"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><path class="a" d="M5 24h38c0 10.5-8.5 18-19 18S5 34.5 5 24z"/><path class="a" d="M24 21C16 21 12 15 12 7c8 0 12 6 12 14z"/><path class="b" d="M25 21c0-8 4-14 12-14 0 8-4 14-12 14z"/></svg><span class="nav-tab-label">Eat &amp; Drink</span></a>
+      <a href="community.html" class="nav-tab" data-nav="community.html" title="Community" aria-label="Community" style="--c:#8aa6f0"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><circle class="b" cx="9.5" cy="19" r="5.5"/><path class="b" d="M0 38c0-6 4.4-10 9.5-10S19 32 19 38z"/><circle class="b" cx="38.5" cy="19" r="5.5"/><path class="b" d="M29 38c0-6 4.4-10 9.5-10S48 32 48 38z"/><circle class="a" cx="24" cy="15" r="7.5"/><path class="a" d="M10 42c0-9 6-15 14-15s14 6 14 15z"/></svg><span class="nav-tab-label">Community</span></a>
+      <a href="people.html" class="nav-tab" data-nav="people.html" title="People" aria-label="People" style="--c:#f4a8d0"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><circle class="a" cx="19" cy="21" r="8"/><path class="a" d="M3 45c0-10 7-17 16-17s16 7 16 17z"/><path class="b" d="M32 3h12a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3h-3l-4 4v-4h-5a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3z"/></svg><span class="nav-tab-label">People</span></a>
+      <a href="vegan-kit.html" class="nav-tab active" data-nav="vegan-kit.html" title="Vegan Kit" aria-label="Vegan Kit" style="--c:#4fd68f" aria-current="page"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><path d="M16 18v-5a8 8 0 0 1 16 0v5" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><path class="a" d="M8 18h32l3 25H5z"/><path class="b" d="M24 33c-5 0-8-3-8-8 5 0 8 3 8 8z"/><path class="b" d="M24 33c0-5 3-8 8-8 0 5-3 8-8 8z"/><rect class="b" x="23" y="31" width="2" height="8" rx="1"/></svg><span class="nav-tab-label">Vegan Kit</span></a>
+      <a href="vegan-map.html" class="nav-tab" data-nav="vegan-map.html" title="Vegan Map" aria-label="Vegan Map" style="--c:#6fd6e4"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><path class="a" d="M3 11l14-5 14 5 14-5v31l-14 5-14-5-14 5z"/><path class="b" d="M24 12a7 7 0 0 1 7 7c0 5-7 13-7 13s-7-8-7-13a7 7 0 0 1 7-7z"/><circle class="a" cx="24" cy="19" r="2.6"/></svg><span class="nav-tab-label">Vegan Map</span></a>
+      <a href="vegan-finder.html" class="nav-tab" data-nav="vegan-finder.html" title="Vegan Finder" aria-label="Vegan Finder" style="--c:#ffe04d"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><circle cx="20" cy="20" r="13" fill="none" stroke="currentColor" stroke-width="6"/><path d="M30.5 30.5L43 43" stroke="currentColor" stroke-width="7" stroke-linecap="round"/><path class="b" d="M13 27c0-8 5-13 14-13 0 8-5 13-14 13z"/></svg><span class="nav-tab-label">Vegan Finder</span></a>
+      <a href="hire-a-vegan.html" class="nav-tab" data-nav="hire-a-vegan.html" title="Hire a Vegan" aria-label="Hire a Vegan" style="--c:#a98ff2"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><path d="M17 14v-3a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v3" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><rect class="a" x="4" y="14" width="40" height="28" rx="5"/><path class="b" d="M4 26h40v3H4z"/><rect class="a" x="19.5" y="22.5" width="9" height="9" rx="2.5"/><rect class="b" x="22" y="25" width="4" height="4" rx="1"/></svg><span class="nav-tab-label">Hire a Vegan</span></a>
+    </nav>
+  </header>
+  <div class="nav-overlay" id="navOverlay" onclick="toggleMenu()"></div>
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="nav-search" role="search">
+        <svg class="nav-search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg>
+        <input class="nav-search-input" id="siteSearchMobile" type="search" autocomplete="off" spellcheck="false" placeholder="Search venues, people, answers…" aria-label="Search the site" role="combobox" aria-autocomplete="list" aria-controls="siteSearchMobilePanel" aria-expanded="false">
+        <span class="nav-search-key" aria-hidden="true">/</span>
+        <button type="button" class="nav-search-clear" aria-label="Clear search"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13"/></svg></button>
+        <div class="search-panel" id="siteSearchMobilePanel" role="listbox"></div>
+      </div>
+    <a href="food.html" class="mm-tab" data-nav="food.html" style="--c:#ff6b57"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><path class="a" d="M5 24h38c0 10.5-8.5 18-19 18S5 34.5 5 24z"/><path class="a" d="M24 21C16 21 12 15 12 7c8 0 12 6 12 14z"/><path class="b" d="M25 21c0-8 4-14 12-14 0 8-4 14-12 14z"/></svg><span class="nav-tab-label">Eat &amp; Drink</span></a>
+    <a href="community.html" class="mm-tab" data-nav="community.html" style="--c:#8aa6f0"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><circle class="b" cx="9.5" cy="19" r="5.5"/><path class="b" d="M0 38c0-6 4.4-10 9.5-10S19 32 19 38z"/><circle class="b" cx="38.5" cy="19" r="5.5"/><path class="b" d="M29 38c0-6 4.4-10 9.5-10S48 32 48 38z"/><circle class="a" cx="24" cy="15" r="7.5"/><path class="a" d="M10 42c0-9 6-15 14-15s14 6 14 15z"/></svg><span class="nav-tab-label">Community</span></a>
+    <a href="people.html" class="mm-tab" data-nav="people.html" style="--c:#f4a8d0"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><circle class="a" cx="19" cy="21" r="8"/><path class="a" d="M3 45c0-10 7-17 16-17s16 7 16 17z"/><path class="b" d="M32 3h12a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3h-3l-4 4v-4h-5a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3z"/></svg><span class="nav-tab-label">People</span></a>
+    <a href="vegan-kit.html" class="mm-tab active" data-nav="vegan-kit.html" style="--c:#4fd68f"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><path d="M16 18v-5a8 8 0 0 1 16 0v5" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><path class="a" d="M8 18h32l3 25H5z"/><path class="b" d="M24 33c-5 0-8-3-8-8 5 0 8 3 8 8z"/><path class="b" d="M24 33c0-5 3-8 8-8 0 5-3 8-8 8z"/><rect class="b" x="23" y="31" width="2" height="8" rx="1"/></svg><span class="nav-tab-label">Vegan Kit</span></a>
+    <a href="vegan-map.html" class="mm-tab" data-nav="vegan-map.html" style="--c:#6fd6e4"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><path class="a" d="M3 11l14-5 14 5 14-5v31l-14 5-14-5-14 5z"/><path class="b" d="M24 12a7 7 0 0 1 7 7c0 5-7 13-7 13s-7-8-7-13a7 7 0 0 1 7-7z"/><circle class="a" cx="24" cy="19" r="2.6"/></svg><span class="nav-tab-label">Vegan Map</span></a>
+    <a href="vegan-finder.html" class="mm-tab" data-nav="vegan-finder.html" style="--c:#ffe04d"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><circle cx="20" cy="20" r="13" fill="none" stroke="currentColor" stroke-width="6"/><path d="M30.5 30.5L43 43" stroke="currentColor" stroke-width="7" stroke-linecap="round"/><path class="b" d="M13 27c0-8 5-13 14-13 0 8-5 13-14 13z"/></svg><span class="nav-tab-label">Vegan Finder</span></a>
+    <a href="hire-a-vegan.html" class="mm-tab" data-nav="hire-a-vegan.html" style="--c:#a98ff2"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><path d="M17 14v-3a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v3" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><rect class="a" x="4" y="14" width="40" height="28" rx="5"/><path class="b" d="M4 26h40v3H4z"/><rect class="a" x="19.5" y="22.5" width="9" height="9" rx="2.5"/><rect class="b" x="22" y="25" width="4" height="4" rx="1"/></svg><span class="nav-tab-label">Hire a Vegan</span></a>
+    <div class="mobile-menu-sep"></div>
+    <a href="contribute.html" data-nav="contribute.html">Contribute</a>
+    <a href="about.html" data-nav="about.html">About</a>
+    <a href="https://instagram.com/brisbaneveg" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg> Instagram</a>
+  </div>
+  <!-- /site-header -->
 <main id="main-content">
 
   <!-- PAGE HEADER -->
@@ -185,7 +216,6 @@ body{overflow-x:hidden}
   <!-- Q1 -->
   <div class="accordion open anim" id="q1">
     <button class="accordion-toggle" onclick="toggleAccordion(this)">
-      <span class="accordion-emoji">🌱</span>
       <div class="accordion-header">
         <div class="accordion-type" data-i18n="c1.type">The big one</div>
         <div class="accordion-title" data-i18n="c1.title">What is veganism?</div>
@@ -202,7 +232,6 @@ body{overflow-x:hidden}
   <!-- Q2 -->
   <div class="accordion anim" id="q2">
     <button class="accordion-toggle" onclick="toggleAccordion(this)">
-      <span class="accordion-emoji">🤔</span>
       <div class="accordion-header">
         <div class="accordion-type" data-i18n="c2.type">The practical question</div>
         <div class="accordion-title" data-i18n="c2.title">Is it necessary to exploit animals to survive?</div>
@@ -211,7 +240,7 @@ body{overflow-x:hidden}
     </button>
     <div class="accordion-body"><div class="accordion-inner"><div class="accordion-text">
       <p data-i18n="c2.p1">Short answer: no. Long answer: absolutely not.</p>
-      <p data-i18n="c2.p2">Every major dietetics organisation in the world has confirmed that well-planned plant-based diets are nutritionally adequate for all stages of life.</p>
+      <p data-i18n="c2.p2">The Australian Dietary Guidelines (NHMRC, 2013) state that appropriately planned vegetarian diets, including vegan diets, are healthy and nutritionally adequate at all stages of life.</p>
       <p data-i18n="c2.p2b">And it isn't only about food: entertainment and sports involving animals, as well as animal testing, aren't necessary either — there are alternatives that cost no one their suffering.</p>
       <p data-i18n="c2.p3">We need to stop pretending that habit equals necessity. Our ancestors did many things we no longer need to do. That's called progress.</p>
       <p data-i18n="c2.p4">The real question isn't "can we live without exploiting animals?" — it's "knowing that we can, why wouldn't we?"</p>
@@ -221,7 +250,6 @@ body{overflow-x:hidden}
   <!-- Q3 -->
   <div class="accordion anim" id="q3">
     <button class="accordion-toggle" onclick="toggleAccordion(this)">
-      <span class="accordion-emoji">🥦</span>
       <div class="accordion-header">
         <div class="accordion-type" data-i18n="c3.type">Health & Nutrition</div>
         <div class="accordion-title" data-i18n="c3.title">Are plant-based diets healthy?</div>
@@ -229,15 +257,15 @@ body{overflow-x:hidden}
       <svg class="accordion-arrow" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
     </button>
     <div class="accordion-body"><div class="accordion-inner"><div class="accordion-text">
-      <p data-i18n="c3.p1">Yes — and the science is clear. Well-planned plant-based diets are associated with lower risks of heart disease, type 2 diabetes, hypertension, and certain cancers.</p>
-      <p data-i18n="c3.p2">The key word is "well-planned" — just like any diet. Eating chips and soda all day isn't healthy whether you're vegan or not.</p>
-    </div><div class="funfact"><div class="funfact-label" data-i18n="dyk">Did you know?</div><div class="funfact-text" data-i18n="c3.fun">B12 is produced by bacteria, not animals. Livestock are supplemented with B12 too. You're just cutting out the middleman (or middle-cow).</div></div></div></div>
+      <p data-i18n="c3.p1">They can be, when they're well planned. The Australian Dietary Guidelines (NHMRC, 2013) state that appropriately planned vegetarian diets, including vegan diets, are healthy and nutritionally adequate at all stages of life. Research has also associated well-planned plant-based diets with lower risks of heart disease, type 2 diabetes and hypertension — an association, not a guarantee. And the WHO's cancer agency (IARC) classifies processed meat as carcinogenic to humans (Group 1) and red meat as probably carcinogenic (Group 2A).</p>
+      <p data-i18n="c3.p2">The key word is "well-planned" — just like any diet. Eating chips and soft drinks all day isn't healthy whether you're vegan or not.</p>
+      <p data-i18n="c3.p3">One thing is not optional: vitamin B12. It is the only nutrient not found in a strictly plant-based diet, so vegans need to supplement it.</p>
+    </div><div class="funfact"><div class="funfact-label" data-i18n="dyk">Did you know?</div><div class="funfact-text" data-i18n="c3.fun">B12 is made by bacteria, not by animals — and farmed animals are often given supplements too. By taking your own B12 supplement, you're just cutting out the middleman (or middle-cow).</div></div></div></div>
   </div>
 
   <!-- Q4 -->
   <div class="accordion anim" id="q4">
     <button class="accordion-toggle" onclick="toggleAccordion(this)">
-      <span class="accordion-emoji">⚖️</span>
       <div class="accordion-header">
         <div class="accordion-type" data-i18n="c4.type">The uncomfortable truth</div>
         <div class="accordion-title" data-i18n="c4.title">What is speciesism? Is it wrong?</div>
@@ -254,7 +282,6 @@ body{overflow-x:hidden}
   <!-- Q5 -->
   <div class="accordion anim" id="q5">
     <button class="accordion-toggle" onclick="toggleAccordion(this)">
-      <span class="accordion-emoji">💡</span>
       <div class="accordion-header">
         <div class="accordion-type" data-i18n="c5.type">Science & Ethics</div>
         <div class="accordion-title" data-i18n="c5.title">What is sentience?</div>
@@ -270,7 +297,6 @@ body{overflow-x:hidden}
   <!-- Q6 -->
   <div class="accordion anim" id="q6">
     <button class="accordion-toggle" onclick="toggleAccordion(this)">
-      <span class="accordion-emoji">🌍</span>
       <div class="accordion-header">
         <div class="accordion-type" data-i18n="c6.type">The lens we forget we're wearing</div>
         <div class="accordion-title" data-i18n="c6.title">What is anthropocentrism?</div>
@@ -286,7 +312,6 @@ body{overflow-x:hidden}
   <!-- Q7 -->
   <div class="accordion anim" id="q7">
     <button class="accordion-toggle" onclick="toggleAccordion(this)">
-      <span class="accordion-emoji">🔗</span>
       <div class="accordion-header">
         <div class="accordion-type" data-i18n="c7.type">The system</div>
         <div class="accordion-title" data-i18n="c7.title">What is animal exploitation?</div>
@@ -303,7 +328,6 @@ body{overflow-x:hidden}
   <!-- Q8 -->
   <div class="accordion anim" id="q8">
     <button class="accordion-toggle" onclick="toggleAccordion(this)">
-      <span class="accordion-emoji">🧪</span>
       <div class="accordion-header">
         <div class="accordion-type" data-i18n="c8.type">The moral toolkit</div>
         <div class="accordion-title" data-i18n="c8.title">How to know if something is wrong?</div>
@@ -320,7 +344,6 @@ body{overflow-x:hidden}
   <!-- Q9 -->
   <div class="accordion anim" id="q9">
     <button class="accordion-toggle" onclick="toggleAccordion(this)">
-      <span class="accordion-emoji">🧠</span>
       <div class="accordion-header">
         <div class="accordion-type" data-i18n="c9.type">The spicy one</div>
         <div class="accordion-title" data-i18n="c9.title">Is veganism brainwashing?</div>
@@ -336,7 +359,6 @@ body{overflow-x:hidden}
   <!-- Q10 -->
   <div class="accordion anim" id="q10">
     <button class="accordion-toggle" onclick="toggleAccordion(this)">
-      <span class="accordion-emoji">⚠️</span>
       <div class="accordion-header">
         <div class="accordion-type" data-i18n="c10.type">Self-criticism matters</div>
         <div class="accordion-title" data-i18n="c10.title">Common misconceptions in the movement</div>
@@ -353,28 +375,28 @@ body{overflow-x:hidden}
 
   <!-- TRY VEGAN -->
   <div class="section-title anim" data-i18n="s.try" id="try">Try Going Vegan</div>
-  <p class="section-desc anim" data-i18n="try.desc">Not sure where to start? These free programmes offer tips, recipes, mentorship, and community support. No pressure — just good food and good vibes.</p>
-  <div class="challenges-grid anim" id="challengesGrid"></div>
+  <p class="section-desc anim" data-i18n="try.desc">Not sure where to start? These free programs offer tips, recipes, mentorship, and community support. No pressure — just good food and good vibes.</p>
+  <div class="challenges-grid anim" id="challengesGrid"><!-- built --><a href="https://veganoutreach.org/10-weeks-to-vegan" target="_blank" rel="noopener" class="challenge-link"><span class="challenge-emoji">🌿</span><span class="challenge-name">10 Weeks to Vegan</span><span class="challenge-arrow"><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M6 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a href="https://veganeasy.org/30-day-challenge/30-day-challenge-signup" target="_blank" rel="noopener" class="challenge-link"><span class="challenge-emoji">🟢</span><span class="challenge-name">30 Day Easy Vegan</span><span class="challenge-arrow"><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M6 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a href="https://vegansociety.com/go-vegan/take-vegan-pledge" target="_blank" rel="noopener" class="challenge-link"><span class="challenge-emoji">✅</span><span class="challenge-name">30 Day Vegan Pledge</span><span class="challenge-arrow"><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M6 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a href="https://sites.svb.org.br/abrilvegano" target="_blank" rel="noopener" class="challenge-link"><span class="challenge-emoji">🇧🇷</span><span class="challenge-name">Abril Vegano</span><span class="challenge-arrow"><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M6 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a href="https://challenge22.com" target="_blank" rel="noopener" class="challenge-link"><span class="challenge-emoji">🔢</span><span class="challenge-name">Challenge 22</span><span class="challenge-arrow"><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M6 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a href="https://veganadvocacy.org/communication-hacks" target="_blank" rel="noopener" class="challenge-link"><span class="challenge-emoji">💬</span><span class="challenge-name">Communication Hacks</span><span class="challenge-arrow"><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M6 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a href="https://challengevegan4life.org.au" target="_blank" rel="noopener" class="challenge-link"><span class="challenge-emoji">🦘</span><span class="challenge-name">Vegan4Life</span><span class="challenge-arrow"><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M6 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a href="https://veganbootcamp.org/courses" target="_blank" rel="noopener" class="challenge-link"><span class="challenge-emoji">🎓</span><span class="challenge-name">Vegan Bootcamp</span><span class="challenge-arrow"><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M6 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a href="https://secure.peta.org.au/page/72542/data/1" target="_blank" rel="noopener" class="challenge-link"><span class="challenge-emoji">💪</span><span class="challenge-name">Vegan Challenge</span><span class="challenge-arrow"><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M6 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a href="https://pcrm.org/vegankickstart" target="_blank" rel="noopener" class="challenge-link"><span class="challenge-emoji">🚀</span><span class="challenge-name">Vegan Kickstart</span><span class="challenge-arrow"><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M6 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a href="https://veganuary.com" target="_blank" rel="noopener" class="challenge-link"><span class="challenge-emoji">📅</span><span class="challenge-name">Veganuary</span><span class="challenge-arrow"><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M6 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><!-- /built --></div>
 
   <!-- DOCUMENTARIES -->
   <div class="section-title anim" data-i18n="s.docs" id="docs">Documentaries</div>
   <p class="section-desc anim" data-i18n="docs.desc">Sometimes the most powerful thing you can do is simply watch. These documentaries expose the reality of animal exploitation — they're not easy to watch, but they might be the most important films you'll ever see.</p>
-  <div class="docs-grid anim" id="docsGrid"></div>
+  <div class="docs-grid anim" id="docsGrid"><!-- built --><div class="doc-link"><div class="doc-icon">🤖</div><div class="doc-info"><div class="doc-name">AI & Animals</div><div class="doc-year">2026</div></div><a href="https://www.youtube.com/watch?v=7pFge0CTXRo" target="_blank" rel="noopener" class="doc-watch"><svg width="12" height="12" viewBox="0 0 16 16" fill="currentColor"><path d="M4 2l10 6-10 6V2z"/></svg>Watch</a></div><div class="doc-link"><div class="doc-icon">🎬</div><div class="doc-info"><div class="doc-name">Dominion</div><div class="doc-year">2018</div></div><a href="https://www.youtube.com/watch?v=LQRAfJyEsko" target="_blank" rel="noopener" class="doc-watch"><svg width="12" height="12" viewBox="0 0 16 16" fill="currentColor"><path d="M4 2l10 6-10 6V2z"/></svg>Watch</a></div><div class="doc-link"><div class="doc-icon">🌍</div><div class="doc-info"><div class="doc-name">Earthlings</div><div class="doc-year">2005</div></div><a href="https://www.youtube.com/watch?v=8gqwpfEcBjI" target="_blank" rel="noopener" class="doc-watch"><svg width="12" height="12" viewBox="0 0 16 16" fill="currentColor"><path d="M4 2l10 6-10 6V2z"/></svg>Watch</a></div><div class="doc-link"><div class="doc-icon">🌿</div><div class="doc-info"><div class="doc-name">La otra cara de la naturaleza (ES)</div><div class="doc-year">2026</div></div><a href="https://www.youtube.com/watch?v=-T7mGWSzlYY" target="_blank" rel="noopener" class="doc-watch"><svg width="12" height="12" viewBox="0 0 16 16" fill="currentColor"><path d="M4 2l10 6-10 6V2z"/></svg>Watch</a></div><div class="doc-link"><div class="doc-icon">🐷</div><div class="doc-info"><div class="doc-name">Lucent</div><div class="doc-year">2014</div></div><a href="https://www.youtube.com/watch?v=KArL5YjaL5U" target="_blank" rel="noopener" class="doc-watch"><svg width="12" height="12" viewBox="0 0 16 16" fill="currentColor"><path d="M4 2l10 6-10 6V2z"/></svg>Watch</a></div><div class="doc-link"><div class="doc-icon">🦇</div><div class="doc-info"><div class="doc-name">Nightmares of Nature</div><div class="doc-year">2024</div></div><a href="https://www.youtube.com/watch?v=Vped7Y8Caa8" target="_blank" rel="noopener" class="doc-watch"><svg width="12" height="12" viewBox="0 0 16 16" fill="currentColor"><path d="M4 2l10 6-10 6V2z"/></svg>Watch</a></div><div class="doc-link"><div class="doc-icon">🔍</div><div class="doc-info"><div class="doc-name">Pignorant</div><div class="doc-year">2022</div></div><a href="https://www.youtube.com/watch?v=VI9xxu17pM8" target="_blank" rel="noopener" class="doc-watch"><svg width="12" height="12" viewBox="0 0 16 16" fill="currentColor"><path d="M4 2l10 6-10 6V2z"/></svg>Watch</a></div><div class="doc-link"><div class="doc-icon">🐟</div><div class="doc-info"><div class="doc-name">Seantience</div><div class="doc-year">2025</div></div><a href="https://www.youtube.com/watch?v=DfpuhKMN9Vs" target="_blank" rel="noopener" class="doc-watch"><svg width="12" height="12" viewBox="0 0 16 16" fill="currentColor"><path d="M4 2l10 6-10 6V2z"/></svg>Watch</a></div><div class="doc-link"><div class="doc-icon">🌊</div><div class="doc-info"><div class="doc-name">Seaspiracy</div><div class="doc-year">2021</div></div><a href="https://www.youtube.com/watch?v=1Q5CXN7soQg" target="_blank" rel="noopener" class="doc-watch"><svg width="12" height="12" viewBox="0 0 16 16" fill="currentColor"><path d="M4 2l10 6-10 6V2z"/></svg>Watch</a></div><!-- /built --></div>
 
   <!-- THINKERS -->
   <div class="section-title anim" data-i18n="s.thinkers" id="thinkers">Thinkers You Should Know</div>
   <p class="section-desc anim" data-i18n="thinkers.desc">The philosophers who built the intellectual foundations of the animal movement. Agree or disagree — you need to read them to understand the different ethical positions.</p>
-  <div class="thinkers-grid anim" id="thinkersGrid"></div>
+  <div class="thinkers-grid anim" id="thinkersGrid"><!-- built --><a href="https://en.wikipedia.org/wiki/Alasdair_Cochrane" target="_blank" rel="noopener" class="thinker-card"><div class="thinker-avatar">AC</div><div class="thinker-info"><div class="thinker-name">Alasdair Cochrane</div><div class="thinker-field">Political theory · Animal rights</div></div><span class="thinker-arrow"><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M6 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a href="https://en.wikipedia.org/wiki/Christine_Korsgaard" target="_blank" rel="noopener" class="thinker-card"><div class="thinker-avatar">CK</div><div class="thinker-info"><div class="thinker-name">Christine Korsgaard</div><div class="thinker-field">Kantian ethics · Moral status</div></div><span class="thinker-arrow"><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M6 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a href="https://en.wikipedia.org/wiki/Gary_L._Francione" target="_blank" rel="noopener" class="thinker-card"><div class="thinker-avatar">GF</div><div class="thinker-info"><div class="thinker-name">Gary L. Francione</div><div class="thinker-field">Abolitionism · Moral personhood</div></div><span class="thinker-arrow"><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M6 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a href="https://en.wikipedia.org/wiki/James_Rachels" target="_blank" rel="noopener" class="thinker-card"><div class="thinker-avatar">JR</div><div class="thinker-info"><div class="thinker-name">James Rachels</div><div class="thinker-field">Moral individualism</div></div><span class="thinker-arrow"><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M6 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a href="https://pt.wikipedia.org/wiki/Luciano_Carlos_Cunha" target="_blank" rel="noopener" class="thinker-card"><div class="thinker-avatar">LC</div><div class="thinker-info"><div class="thinker-name">Luciano Carlos Cunha</div><div class="thinker-field">Ethics · Wild animal suffering</div></div><span class="thinker-arrow"><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M6 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a href="https://en.wikipedia.org/wiki/Mark_Rowlands" target="_blank" rel="noopener" class="thinker-card"><div class="thinker-avatar">MR</div><div class="thinker-info"><div class="thinker-name">Mark Rowlands</div><div class="thinker-field">Animal rights · Contractarianism</div></div><span class="thinker-arrow"><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M6 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a href="https://en.wikipedia.org/wiki/Martha_Nussbaum" target="_blank" rel="noopener" class="thinker-card"><div class="thinker-avatar">MN</div><div class="thinker-info"><div class="thinker-name">Martha Nussbaum</div><div class="thinker-field">Capabilities approach · Justice</div></div><span class="thinker-arrow"><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M6 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a href="https://en.wikipedia.org/wiki/Oscar_Horta" target="_blank" rel="noopener" class="thinker-card"><div class="thinker-avatar">OH</div><div class="thinker-info"><div class="thinker-name">Oscar Horta</div><div class="thinker-field">Anti-speciesism · Wild animal suffering</div></div><span class="thinker-arrow"><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M6 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a href="https://en.wikipedia.org/wiki/Peter_Singer" target="_blank" rel="noopener" class="thinker-card"><div class="thinker-avatar">PS</div><div class="thinker-info"><div class="thinker-name">Peter Singer</div><div class="thinker-field">Utilitarianism · Animal Liberation</div></div><span class="thinker-arrow"><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M6 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a href="https://en.wikipedia.org/wiki/Richard_D._Ryder" target="_blank" rel="noopener" class="thinker-card"><div class="thinker-avatar">RR</div><div class="thinker-info"><div class="thinker-name">Richard D. Ryder</div><div class="thinker-field">Coined 'speciesism' · Painism</div></div><span class="thinker-arrow"><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M6 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a href="https://en.wikipedia.org/wiki/Stephen_Clark_(philosopher)" target="_blank" rel="noopener" class="thinker-card"><div class="thinker-avatar">SC</div><div class="thinker-info"><div class="thinker-name">Stephen R. L. Clark</div><div class="thinker-field">Moral philosophy · Animal status</div></div><span class="thinker-arrow"><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M6 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a href="https://en.wikipedia.org/wiki/Zoopolis" target="_blank" rel="noopener" class="thinker-card"><div class="thinker-avatar">DK</div><div class="thinker-info"><div class="thinker-name">Sue Donaldson & Will Kymlicka</div><div class="thinker-field">Zoopolis · Political theory</div></div><span class="thinker-arrow"><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M6 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a href="https://en.wikipedia.org/wiki/Tom_Regan" target="_blank" rel="noopener" class="thinker-card"><div class="thinker-avatar">TR</div><div class="thinker-info"><div class="thinker-name">Tom Regan</div><div class="thinker-field">Animal rights · Inherent value</div></div><span class="thinker-arrow"><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M6 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a href="https://en.wikipedia.org/wiki/Yves_Bonnardel" target="_blank" rel="noopener" class="thinker-card"><div class="thinker-avatar">YB</div><div class="thinker-info"><div class="thinker-name">Yves Bonnardel</div><div class="thinker-field">Anti-speciesism · French antispeciesist movement</div></div><span class="thinker-arrow"><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M6 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><!-- /built --></div>
 
   <!-- ETHICS -->
   <div class="section-title anim" data-i18n="s.ethics" id="ethics">Animal Ethics &amp; Research</div>
   <p class="section-desc anim" data-i18n="ethics.desc">Want to go deeper into animal ethics and the philosophical foundations? These organisations are doing incredible work.</p>
-  <div class="resources-grid anim" id="ethicsGrid"></div>
+  <div class="resources-grid anim" id="ethicsGrid"><!-- built --><a href="https://www.animal-ethics.org" target="_blank" rel="noopener" class="resource-link"><div class="resource-icon ethics">📖</div><div><div class="resource-name">Animal Ethics</div><div class="resource-desc">Ethics beyond species boundaries</div></div><span class="resource-arrow"><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M6 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a href="https://centerforreducingsuffering.org" target="_blank" rel="noopener" class="resource-link"><div class="resource-icon ethics">💜</div><div><div class="resource-name">Center for Reducing Suffering</div><div class="resource-desc">Focused on reducing suffering</div></div><span class="resource-arrow"><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M6 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a href="https://longtermrisk.org" target="_blank" rel="noopener" class="resource-link"><div class="resource-icon ethics">🔮</div><div><div class="resource-name">Center on Long-Term Risk</div><div class="resource-desc">Long-term risk research</div></div><span class="resource-arrow"><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M6 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a href="https://fortheanimals.biblioverse.org" target="_blank" rel="noopener" class="resource-link"><div class="resource-icon ethics">💬</div><div><div class="resource-name">For the Animals</div><div class="resource-desc">Answers to 300+ objections to veganism</div></div><span class="resource-arrow"><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M6 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a href="https://rethinkpriorities.org" target="_blank" rel="noopener" class="resource-link"><div class="resource-icon ethics">🔬</div><div><div class="resource-name">Rethink Priorities</div><div class="resource-desc">Evidence-based research</div></div><span class="resource-arrow"><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M6 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a href="https://sentienceandethics.org" target="_blank" rel="noopener" class="resource-link"><div class="resource-icon ethics">🧠</div><div><div class="resource-name">Sentience and Ethics</div><div class="resource-desc">Animal ethics and sentience, from the basics to advanced</div></div><span class="resource-arrow"><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M6 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a href="https://www.sentienceinstitute.org" target="_blank" rel="noopener" class="resource-link"><div class="resource-icon ethics">🏛️</div><div><div class="resource-name">Sentience Institute</div><div class="resource-desc">Social change for animals</div></div><span class="resource-arrow"><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M6 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a href="https://www.sentientfutures.ai" target="_blank" rel="noopener" class="resource-link"><div class="resource-icon ethics">🤖</div><div><div class="resource-name">Sentient Futures</div><div class="resource-desc">AI & sentient wellbeing</div></div><span class="resource-arrow"><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M6 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a href="https://sentientism.info" target="_blank" rel="noopener" class="resource-link"><div class="resource-icon ethics">🌐</div><div><div class="resource-name">Sentientism</div><div class="resource-desc">Evidence, reason & compassion for all sentient beings</div></div><span class="resource-arrow"><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M6 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><!-- /built --></div>
 
   <!-- AUSTRALIA -->
   <div class="section-title anim" data-i18n="s.aus" id="aus">Veganism in Australia</div>
   <p class="section-desc anim" data-i18n="aus.desc">Key organisations and resources for veganism across Australia.</p>
-  <div class="resources-grid anim" id="ausGrid"></div>
+  <div class="resources-grid anim" id="ausGrid"><!-- built --><a href="https://animalkind.org.au" target="_blank" rel="noopener" class="resource-link"><div class="resource-icon aus">💚</div><div><div class="resource-name">AnimalKind</div><div class="resource-desc">Cruelty-free living in Australia</div></div><span class="resource-arrow"><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M6 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a href="https://animalsaustralia.org" target="_blank" rel="noopener" class="resource-link"><div class="resource-icon aus">🦘</div><div><div class="resource-name">Animals Australia</div><div class="resource-desc">Leading animal protection organisation</div></div><span class="resource-arrow"><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M6 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a href="https://vegansociety.org.au" target="_blank" rel="noopener" class="resource-link"><div class="resource-icon aus">🌿</div><div><div class="resource-name">Australian Vegan Society</div><div class="resource-desc">Official vegan society</div></div><span class="resource-arrow"><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M6 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a href="https://buyvegan.com.au" target="_blank" rel="noopener" class="resource-link"><div class="resource-icon aus">🛒</div><div><div class="resource-name">Buy Vegan</div><div class="resource-desc">Vegan products directory for Australia</div></div><span class="resource-arrow"><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M6 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a href="https://letsgovegan.com.au" target="_blank" rel="noopener" class="resource-link"><div class="resource-icon aus">🚀</div><div><div class="resource-name">Let's Go Vegan</div><div class="resource-desc">Practical transition guide</div></div><span class="resource-arrow"><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M6 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a href="https://www.peta.org.au" target="_blank" rel="noopener" class="resource-link"><div class="resource-icon aus">🐾</div><div><div class="resource-name">PETA Australia</div><div class="resource-desc">Animal rights advocacy & campaigns</div></div><span class="resource-arrow"><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M6 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a href="https://veganaustralia.org.au" target="_blank" rel="noopener" class="resource-link"><div class="resource-icon aus">🇦🇺</div><div><div class="resource-name">Vegan Australia</div><div class="resource-desc">Advocacy & community</div></div><span class="resource-arrow"><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M6 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a href="http://www.vnsw.org.au" target="_blank" rel="noopener" class="resource-link"><div class="resource-icon aus">🏙️</div><div><div class="resource-name">Vegan NSW</div><div class="resource-desc">Vegan community in New South Wales</div></div><span class="resource-arrow"><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M6 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a href="https://australia.veganonthemap.com" target="_blank" rel="noopener" class="resource-link"><div class="resource-icon aus">🗺️</div><div><div class="resource-name">Vegan On The Map</div><div class="resource-desc">Find vegan places in Australia</div></div><span class="resource-arrow"><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M6 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a href="https://veganperth.org.au" target="_blank" rel="noopener" class="resource-link"><div class="resource-icon aus">🌊</div><div><div class="resource-name">Vegan Perth</div><div class="resource-desc">Perth's vegan community hub</div></div><span class="resource-arrow"><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M6 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a href="https://www.vegansocietyqld.org" target="_blank" rel="noopener" class="resource-link"><div class="resource-icon aus">🌴</div><div><div class="resource-name">Vegan Society of Queensland</div><div class="resource-desc">Queensland's vegan community</div></div><span class="resource-arrow"><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M6 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a href="https://www.vegantoursaustralia.com.au" target="_blank" rel="noopener" class="resource-link"><div class="resource-icon aus">🧳</div><div><div class="resource-name">Vegan Tours Australia</div><div class="resource-desc">Vegan travel experiences across Australia</div></div><span class="resource-arrow"><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M6 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><!-- /built --></div>
 
   </div><!-- /kit-content -->
 
@@ -382,8 +404,34 @@ body{overflow-x:hidden}
 <!-- FOOTER (shared, see partials.js) -->
 </main>
 
-<div id="site-footer"></div>
-<script>document.getElementById('site-footer').outerHTML = renderSiteFooter();</script>
+<!-- site-footer: -->
+  <footer class="footer">
+    <div class="footer-nav">
+      <a href="food.html" data-foot="food.html" style="--c:#ff6b57"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><path class="a" d="M5 24h38c0 10.5-8.5 18-19 18S5 34.5 5 24z"/><path class="a" d="M24 21C16 21 12 15 12 7c8 0 12 6 12 14z"/><path class="b" d="M25 21c0-8 4-14 12-14 0 8-4 14-12 14z"/></svg><span class="footer-nav-label">Eat &amp; Drink</span></a>
+      <a href="community.html" data-foot="community.html" style="--c:#8aa6f0"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><circle class="b" cx="9.5" cy="19" r="5.5"/><path class="b" d="M0 38c0-6 4.4-10 9.5-10S19 32 19 38z"/><circle class="b" cx="38.5" cy="19" r="5.5"/><path class="b" d="M29 38c0-6 4.4-10 9.5-10S48 32 48 38z"/><circle class="a" cx="24" cy="15" r="7.5"/><path class="a" d="M10 42c0-9 6-15 14-15s14 6 14 15z"/></svg><span class="footer-nav-label">Community</span></a>
+      <a href="people.html" data-foot="people.html" style="--c:#f4a8d0"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><circle class="a" cx="19" cy="21" r="8"/><path class="a" d="M3 45c0-10 7-17 16-17s16 7 16 17z"/><path class="b" d="M32 3h12a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3h-3l-4 4v-4h-5a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3z"/></svg><span class="footer-nav-label">People</span></a>
+      <a href="vegan-kit.html" data-foot="vegan-kit.html" style="--c:#4fd68f"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><path d="M16 18v-5a8 8 0 0 1 16 0v5" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><path class="a" d="M8 18h32l3 25H5z"/><path class="b" d="M24 33c-5 0-8-3-8-8 5 0 8 3 8 8z"/><path class="b" d="M24 33c0-5 3-8 8-8 0 5-3 8-8 8z"/><rect class="b" x="23" y="31" width="2" height="8" rx="1"/></svg><span class="footer-nav-label">Vegan Kit</span></a>
+      <a href="vegan-map.html" data-foot="vegan-map.html" style="--c:#6fd6e4"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><path class="a" d="M3 11l14-5 14 5 14-5v31l-14 5-14-5-14 5z"/><path class="b" d="M24 12a7 7 0 0 1 7 7c0 5-7 13-7 13s-7-8-7-13a7 7 0 0 1 7-7z"/><circle class="a" cx="24" cy="19" r="2.6"/></svg><span class="footer-nav-label">Vegan Map</span></a>
+      <a href="vegan-finder.html" data-foot="vegan-finder.html" style="--c:#ffe04d"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><circle cx="20" cy="20" r="13" fill="none" stroke="currentColor" stroke-width="6"/><path d="M30.5 30.5L43 43" stroke="currentColor" stroke-width="7" stroke-linecap="round"/><path class="b" d="M13 27c0-8 5-13 14-13 0 8-5 13-14 13z"/></svg><span class="footer-nav-label">Vegan Finder</span></a>
+      <a href="hire-a-vegan.html" data-foot="hire-a-vegan.html" style="--c:#a98ff2"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><path d="M17 14v-3a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v3" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><rect class="a" x="4" y="14" width="40" height="28" rx="5"/><path class="b" d="M4 26h40v3H4z"/><rect class="a" x="19.5" y="22.5" width="9" height="9" rx="2.5"/><rect class="b" x="22" y="25" width="4" height="4" rx="1"/></svg><span class="footer-nav-label">Hire a Vegan</span></a>
+    </div>
+    <div class="footer-animals">
+      <span>🐄</span><span>🐖</span><span>🐔</span><span>🐑</span><span>🐇</span><span>🐟</span><span>🐝</span><span>🦐</span>
+    </div>
+    <div class="footer-tagline" data-i18n="footer.tagline">A better world for the animals</div>
+    <div class="footer-credit">
+      <span>© 2026 Brisbane Vegan Guide</span>
+      <span class="sep">|</span>
+      <a href="privacy.html" data-i18n="footer.privacy">Privacy Policy</a>
+      <span class="sep">|</span>
+      <a href="site-map.html" id="footerSiteMap">Site map</a>
+      <span class="sep">|</span>
+      <span id="footerVisits" style="display:none;">🐾 <span id="siteVisitCount">···</span> <span id="footerVisitsLabel">views</span></span>
+      <span class="sep" id="footerVisitsSep" style="display:none;">|</span>
+      <span><span data-i18n="footer.created">Created by</span> <a href="https://www.instagram.com/sencientista" target="_blank" rel="noopener">Julio Cesar Prava</a></span>
+    </div>
+  </footer>
+  <!-- /site-footer -->
 
 <script>
 // DATA
@@ -413,27 +461,28 @@ const docs=[
 ];
 const ethicsR=[
   {name:"Animal Ethics",desc:{en:"Ethics beyond species boundaries",pt:"Ética além das fronteiras de espécie"},url:"https://www.animal-ethics.org",emoji:"📖"},
-  {name:"Center For Reducing Suffering",desc:{en:"Focused on reducing suffering",pt:"Focado na redução do sofrimento"},url:"https://centerforreducingsuffering.org",emoji:"💜"},
-  {name:"Center on Long-Term Risk",desc:{en:"Long-term risk research",pt:"Riscos de longo prazo"},url:"https://longtermrisk.org",emoji:"🔮"},
+  {name:"Center for Reducing Suffering",desc:{en:"Focused on reducing suffering",pt:"Foco na redução do sofrimento"},url:"https://centerforreducingsuffering.org",emoji:"💜"},
+  {name:"Center on Long-Term Risk",desc:{en:"Long-term risk research",pt:"Pesquisa sobre riscos de longo prazo"},url:"https://longtermrisk.org",emoji:"🔮"},
   {only:"en",name:"For the Animals",desc:{en:"Answers to 300+ objections to veganism",pt:"Respostas a mais de 300 objeções ao veganismo"},url:"https://fortheanimals.biblioverse.org",emoji:"💬"},
   {only:"pt",name:"Pelos Animais",desc:{en:"Answers to 300+ objections to veganism",pt:"Respostas a mais de 300 objeções ao veganismo"},url:"https://pelosanimais.biblioverse.org",emoji:"💬"},
   {name:"Rethink Priorities",desc:{en:"Evidence-based research",pt:"Pesquisa baseada em evidências"},url:"https://rethinkpriorities.org",emoji:"🔬"},
-  {name:"Senciência e Ética",desc:{en:"Animal sentience research (PT)",pt:"Pesquisa sobre senciência animal"},url:"https://senciencia.org",emoji:"🧠"},
-  {name:"Sentience Institute",desc:{en:"Social change for animals",pt:"Mudança social para animais"},url:"https://www.sentienceinstitute.org",emoji:"🏛️"},
-  {name:"Sentient Futures",desc:{en:"AI & sentient wellbeing",pt:"IA e bem-estar senciente"},url:"https://www.sentientfutures.ai",emoji:"🤖"},
+  {only:"en",name:"Sentience and Ethics",desc:{en:"Animal ethics and sentience, from the basics to advanced",pt:"Ética animal e senciência, do básico ao avançado"},url:"https://sentienceandethics.org",emoji:"🧠"},
+  {only:"pt",name:"Senciência e Ética",desc:{en:"Animal ethics and sentience, from the basics to advanced",pt:"Ética animal e senciência, do básico ao avançado"},url:"https://sentienceandethics.org/pt",emoji:"🧠"},
+  {name:"Sentience Institute",desc:{en:"Social change for animals",pt:"Mudança social pelos animais"},url:"https://www.sentienceinstitute.org",emoji:"🏛️"},
+  {name:"Sentient Futures",desc:{en:"AI & sentient wellbeing",pt:"IA e bem-estar dos seres sencientes"},url:"https://www.sentientfutures.ai",emoji:"🤖"},
   {name:"Sentientism",desc:{en:"Evidence, reason & compassion for all sentient beings",pt:"Evidência, razão e compaixão por todos os seres sencientes"},url:"https://sentientism.info",emoji:"🌐"}
 ];
 const ausR=[
   {name:"AnimalKind",desc:{en:"Cruelty-free living in Australia",pt:"Vida livre de crueldade na Austrália"},url:"https://animalkind.org.au",emoji:"💚"},
-  {name:"Animals Australia",desc:{en:"Leading animal protection org",pt:"Principal org de proteção animal"},url:"https://animalsaustralia.org",emoji:"🦘"},
+  {name:"Animals Australia",desc:{en:"Leading animal protection organisation",pt:"Principal organização de proteção animal"},url:"https://animalsaustralia.org",emoji:"🦘"},
   {name:"Australian Vegan Society",desc:{en:"Official vegan society",pt:"Sociedade vegana oficial"},url:"https://vegansociety.org.au",emoji:"🌿"},
   {name:"Buy Vegan",desc:{en:"Vegan products directory for Australia",pt:"Diretório de produtos veganos na Austrália"},url:"https://buyvegan.com.au",emoji:"🛒"},
   {name:"Let's Go Vegan",desc:{en:"Practical transition guide",pt:"Guia prático de transição"},url:"https://letsgovegan.com.au",emoji:"🚀"},
-  {name:"PETA Australia",desc:{en:"Animal rights advocacy & campaigns",pt:"Defesa animal e campanhas por direitos animais"},url:"https://www.peta.org.au",emoji:"🐾"},
+  {name:"PETA Australia",desc:{en:"Animal rights advocacy & campaigns",pt:"Defesa dos direitos animais e campanhas"},url:"https://www.peta.org.au",emoji:"🐾"},
   {name:"Vegan Australia",desc:{en:"Advocacy & community",pt:"Defesa animal e comunidade"},url:"https://veganaustralia.org.au",emoji:"🇦🇺"},
   {name:"Vegan NSW",desc:{en:"Vegan community in New South Wales",pt:"Comunidade vegana em New South Wales"},url:"http://www.vnsw.org.au",emoji:"🏙️"},
-  {name:"Vegan On The Map",desc:{en:"Find vegan places in Australia",pt:"Encontre lugares veganos"},url:"https://australia.veganonthemap.com",emoji:"🗺️"},
-  {name:"Vegan Perth",desc:{en:"Perth's vegan community hub",pt:"Hub da comunidade vegana de Perth"},url:"https://veganperth.org.au",emoji:"🌊"},
+  {name:"Vegan On The Map",desc:{en:"Find vegan places in Australia",pt:"Encontre lugares veganos na Austrália"},url:"https://australia.veganonthemap.com",emoji:"🗺️"},
+  {name:"Vegan Perth",desc:{en:"Perth's vegan community hub",pt:"Centro da comunidade vegana de Perth"},url:"https://veganperth.org.au",emoji:"🌊"},
   {name:"Vegan Society of Queensland",desc:{en:"Queensland's vegan community",pt:"Comunidade vegana de Queensland"},url:"https://www.vegansocietyqld.org",emoji:"🌴"},
   {name:"Vegan Tours Australia",desc:{en:"Vegan travel experiences across Australia",pt:"Experiências de viagem vegana pela Austrália"},url:"https://www.vegantoursaustralia.com.au",emoji:"🧳"}
 ];
@@ -471,31 +520,33 @@ function renderAll(){
 
 // I18N (PT only — EN is default in HTML)
 const i18n={pt:{
+  "meta.desc":"Perguntas e respostas essenciais sobre veganismo — ética, saúde e como começar — além de documentários, pensadores e recursos.",
   "page.title":"Kit Vegano","page.tagline":"Conhecimento essencial para uma vida ética",
   "page.desc":"Tudo o que você precisa saber sobre veganismo — sem culpa, sem sermão, só os fatos com bom humor. Spoiler: é pelos animais.",
-  "toc.title":"Índice","s.fund":"O Fundamental","dyk":"Você sabia?",
+  "toc.title":"Índice","s.fund":"Os fundamentos","dyk":"Você sabia?",
   "c1.type":"O principal","c1.title":"O que é veganismo?",
-  "c1.p1":"Vamos deixar claro: veganismo não é dieta. Também não é postura ambientalista. É, acima de tudo, uma posição moral — um compromisso de respeitar os animais e rejeitar sua exploração, porque isso os prejudica.",
-  "c1.p2":"Abrange alimentação, vestuário, entretenimento, testes e qualquer prática que trate seres sencientes como recursos. Uma dieta plant-based é consequência do veganismo, mas o veganismo é o arcabouço ético.",
+  "c1.p1":"Vamos deixar claro: veganismo não é dieta. Também não é postura ambientalista. É, acima de tudo, uma posição moral — um compromisso de respeitar os animais e rejeitar sua exploração em todas as formas.",
+  "c1.p2":"Abrange alimentação, vestuário, entretenimento, testes e qualquer prática que trate seres sencientes como recursos. Uma dieta à base de plantas é uma consequência do veganismo, mas o veganismo em si é o arcabouço ético por trás dela.",
   "c1.p3":"Pense assim: você não chamaria o feminismo de \"escolha de moda\" só porque alguém se recusa a comprar de marcas exploradoras. Mesma energia.",
   "c1.fun":"A palavra \"vegan\" foi cunhada em 1944 por Donald Watson na Inglaterra. Ele pegou as primeiras e últimas letras de \"vegetarian\" porque o veganismo é \"o começo e o fim do vegetarianismo\".",
   "c2.type":"A pergunta prática","c2.title":"É necessário explorar animais para sobreviver?",
   "c2.p1":"Resposta curta: não. Resposta longa: absolutamente não.",
-  "c2.p2":"Todas as principais organizações de nutrição confirmaram que dietas plant-based bem planejadas são adequadas para todas as fases da vida.",
+  "c2.p2":"As Diretrizes Alimentares Australianas (NHMRC, 2013) afirmam que dietas vegetarianas adequadamente planejadas, incluindo as veganas, são saudáveis e nutricionalmente adequadas em todas as fases da vida.",
   "c2.p2b":"E não é só uma questão de comida: entretenimento e esportes com animais, assim como testes em animais, também não são necessários — existem alternativas que não custam o sofrimento de ninguém.",
   "c2.p3":"Precisamos parar de fingir que hábito é necessidade. Nossos ancestrais faziam coisas que não precisamos mais. Isso se chama progresso.",
   "c2.p4":"A verdadeira pergunta não é \"podemos viver sem explorar animais?\" — é \"sabendo que podemos, por que não?\"",
-  "c2.fun":"Aproximadamente 80 bilhões de animais terrestres são abatidos por ano — mais de 10x a população humana. Sem contar os peixes, medidos em trilhões.",
-  "c3.type":"Saúde & Nutrição","c3.title":"Dietas plant-based são saudáveis?",
-  "c3.p1":"Sim — e a ciência é clara. Dietas plant-based bem planejadas estão associadas a menores riscos de doenças cardíacas, diabetes tipo 2 e certos tipos de câncer.",
-  "c3.p2":"Palavra-chave: \"bem planejadas\" — como qualquer dieta. Comer salgadinho o dia todo não é saudável, sendo vegano ou não.",
-  "c3.fun":"A B12 é produzida por bactérias, não por animais. O gado também recebe suplementação. Você só está cortando a vaca intermediária.",
+  "c2.fun":"Aproximadamente 80 bilhões de animais terrestres são abatidos por ano para alimentação — mais de 10 vezes a população humana. Sem contar os peixes, medidos em trilhões.",
+  "c3.type":"Saúde e nutrição","c3.title":"Dietas à base de plantas são saudáveis?",
+  "c3.p1":"Podem ser, quando bem planejadas. As Diretrizes Alimentares Australianas (NHMRC, 2013) afirmam que dietas vegetarianas adequadamente planejadas, incluindo as veganas, são saudáveis e nutricionalmente adequadas em todas as fases da vida. Pesquisas também associam dietas à base de plantas bem planejadas a menores riscos de doenças cardíacas, diabetes tipo 2 e hipertensão — uma associação, não uma garantia. E a agência de pesquisa sobre câncer da OMS (IARC) classifica a carne processada como carcinogênica para humanos (Grupo 1) e a carne vermelha como provavelmente carcinogênica (Grupo 2A).",
+  "c3.p2":"A palavra-chave é \"bem planejadas\" — como em qualquer dieta. Comer salgadinho e tomar refrigerante o dia todo não é saudável, sendo vegano ou não.",
+  "c3.p3":"Uma coisa não é opcional: a vitamina B12. Ela é o único nutriente que não se encontra em uma dieta estritamente à base de plantas, por isso veganos precisam suplementá-la.",
+  "c3.fun":"A B12 é produzida por bactérias, não por animais — e os animais de criação muitas vezes também recebem suplementação. Ao tomar o seu próprio suplemento de B12, você só está cortando o intermediário (ou a vaca intermediária).",
   "c4.type":"A verdade incômoda","c4.title":"O que é especismo? Isso é errado?",
-  "c4.p1":"Especismo é a discriminação moral injustificada com base na espécie — tratar alguém pior por pertencer a outra espécie, independente da capacidade de sofrer.",
+  "c4.p1":"Especismo é a discriminação moral injustificada com base na espécie — tratar alguém pior por pertencer a outra espécie, independentemente da capacidade de sofrer.",
   "c4.p2":"Como argumenta Oscar Horta, assim como racismo e sexismo são rejeitados porque raça e sexo são moralmente irrelevantes, a espécie também é. O que importa é a capacidade de ser prejudicado.",
   "c4.p3":"Especismo não é ideia marginal. É o padrão — por isso é tão difícil enxergar.",
   "c4.fun":"O termo foi cunhado por Richard Ryder em 1970 — antes de Peter Singer popularizá-lo em \"Libertação Animal\" (1975).",
-  "c5.type":"Ciência & Ética","c5.title":"O que é senciência?",
+  "c5.type":"Ciência e ética","c5.title":"O que é senciência?",
   "c5.p1":"Senciência é a capacidade de ter experiências subjetivas — sentir dor, prazer, medo, alegria. É o que faz um ser importar moralmente.",
   "c5.p2":"A Declaração de Cambridge sobre a Consciência (2012) reconheceu que animais não humanos possuem os substratos neurológicos para experiência consciente.",
   "c5.fun":"Nem todos os animais são sencientes! Cnidários (águas-vivas, corais) não possuem sistema nervoso centralizado. A ética tem permissão para ser complicada.",
@@ -504,61 +555,39 @@ const i18n={pt:{
   "c6.p2":"É o irmão filosófico do especismo: a visão que coloca humanos no centro. O veganismo insiste que seres sencientes têm valor inerente, não instrumental.",
   "c6.fun":"A maioria dos movimentos ambientalistas protege a natureza \"para futuras gerações\", não para os animais que vivem lá. O veganismo pergunta: e o futuro deles?",
   "c7.type":"O sistema","c7.title":"O que é exploração animal?",
-  "c7.p1":"Exploração animal é o uso de animais como recursos — tratar seres sencientes como propriedade. Abrange alimentação, vestuário, entretenimento, testes e comércio de exóticos.",
+  "c7.p1":"Exploração animal é o uso de animais como recursos em benefício humano — tratar seres sencientes como propriedade. Abrange alimentação, vestuário, entretenimento, testes, trabalho e o comércio de animais exóticos como pets.",
   "c7.p2":"O que a torna exploração é desrespeitar os interesses do animal. O fato de ser legal ou lucrativo não muda o que é.",
-  "c7.p3":"Veganismo é a recusa prática de participar desse sistema onde possível.",
+  "c7.p3":"Veganismo é a recusa prática de participar desse sistema sempre que possível e praticável.",
   "c7.fun":"\"Livestock\" significa literalmente \"estoque vivo\". A própria linguagem revela quão normalizada é a mercantilização dos animais.",
   "c8.type":"Kit de ferramentas morais","c8.title":"Como saber se algo é errado?",
   "c8.p1":"Experimente estes exercícios mentais:",
-  "c8.p2":"<strong>Teste da substituição:</strong> substitua o animal por um humano. Se é horrível com humano, pergunte: qual diferença justifica fazer com o animal?",
+  "c8.p2":"<strong>Teste da substituição:</strong> substitua o animal por um humano. Se é horrível com um humano, pergunte: qual diferença moralmente relevante justifica fazer isso com o animal?",
   "c8.p3":"<strong>Teste da imparcialidade:</strong> imagine que não sabe em qual espécie vai nascer. Aceitaria a prática se pudesse ser o animal?",
-  "c8.fun":"Baseiam-se no Princípio da Igual Consideração de Interesses Semelhantes (Peter Singer): se dois seres têm o mesmo interesse, merece o mesmo peso moral — independente da espécie.",
+  "c8.fun":"Esses exercícios se baseiam no Princípio da Igual Consideração de Interesses Semelhantes (Peter Singer): se dois seres têm o mesmo interesse (por exemplo, evitar o sofrimento), esse interesse merece o mesmo peso moral — independentemente da espécie.",
   "c9.type":"O polêmico","c9.title":"Veganismo é lavagem cerebral?",
   "c9.p1":"Desde o nascimento somos ensinados que alguns animais são para carinho e outros para comer — sem base lógica. Esse condicionamento, reforçado por indústrias bilionárias, é mais próximo da lavagem cerebral real.",
   "c9.p2":"Veganismo é o oposto: questionar o que lhe disseram e fazer uma escolha consciente.",
-  "c9.fun":"\"Carnismo\" foi cunhado por Melanie Joy para descrever o sistema invisível que condiciona a comer certos animais. É a ideologia — o veganismo é o opt-out.",
+  "c9.fun":"\"Carnismo\" foi cunhado por Melanie Joy para descrever o sistema invisível que condiciona a comer certos animais. É a ideologia — o veganismo é a porta de saída.",
   "c10.type":"Autocrítica importa","c10.title":"Equívocos comuns no movimento vegano",
   "c10.p1":"O movimento vegano não é perfeito — e fingir que é não ajuda, muito menos os animais.",
   "c10.p2":"Misturar defesa animal com causas não relacionadas pode diluir a mensagem. O argumento central — que animais merecem consideração moral — se perde.",
   "c10.p3":"Tratar veganismo como identidade leva a tribalismo. O objetivo é menos sofrimento animal — não mais exclusão.",
   "c10.p4":"Ser vegano não faz ninguém especialista. Precisamos continuar pensando criticamente.",
   "c10.fun":"Para uma revisão baseada em evidências do que funciona em defesa animal, confira o <a href='https://www.sentienceinstitute.org/foundational-questions-summaries' target='_blank' rel='noopener' style='color:var(--leaf);font-weight:600;'>Resumo de Evidências para Questões Fundamentais em Defesa Animal Eficaz</a> de Jacy Reese Anthis (Sentience Institute) — uma das análises mais rigorosas disponíveis.",
-  "s.try":"Experimente Ser Vegano","try.desc":"Não sabe por onde começar? Esses programas gratuitos oferecem dicas, receitas, mentoria e apoio comunitário. Sem pressão — só boa comida e boas vibes.",
+  "s.try":"Experimente ser vegano","try.desc":"Não sabe por onde começar? Esses programas gratuitos oferecem dicas, receitas, mentoria e apoio comunitário. Sem pressão — só boa comida e boas vibes.",
   "s.docs":"Documentários","docs.desc":"Às vezes a coisa mais poderosa que você pode fazer é simplesmente assistir. Esses documentários expõem a realidade da exploração animal — não são fáceis de assistir, mas podem ser os filmes mais importantes que você verá.",
-  "s.ethics":"Ética Animal & Pesquisa","ethics.desc":"Quer ir mais fundo na ética animal e nas bases filosóficas? Essas organizações fazem um trabalho incrível.",
+  "s.ethics":"Ética animal e pesquisa","ethics.desc":"Quer ir mais fundo na ética animal e nas bases filosóficas? Essas organizações fazem um trabalho incrível.",
   "s.aus":"Veganismo na Austrália","aus.desc":"Organizações e recursos essenciais para o veganismo na Austrália.",
-  "s.thinkers":"Pensadores Que Você Precisa Conhecer","thinkers.desc":"Os filósofos que construíram as bases do movimento animal moderno. Concorde ou discorde — leia-os para entender as diferentes posturas éticas.",
+  "s.thinkers":"Pensadores que você precisa conhecer","thinkers.desc":"Os filósofos que construíram as bases do movimento animal moderno. Concorde ou discorde — leia-os para entender as diferentes posturas éticas.",
   "footer.privacy":"Política de Privacidade",
-  "footer.tagline":"Um mundo melhor para os animais.","footer.created":"Criado por"
+  "footer.tagline":"Um mundo melhor para os animais","footer.created":"Criado por"
 }};
 
 function toggleLang(){
-  currentLang=currentLang==='en'?'pt':'en';
-  document.getElementById('langBtn').textContent=currentLang==='en'?'PT':'EN';
-  document.querySelectorAll('[data-i18n]').forEach(el=>{
-    const k=el.getAttribute('data-i18n');
-    if(currentLang==='pt'&&i18n.pt[k]){
-      if(i18n.pt[k].includes('<'))el.innerHTML=i18n.pt[k];else el.textContent=i18n.pt[k];
-    }else if(currentLang==='en'){
-      const en=el.getAttribute('data-en');
-      if(en)el.innerHTML=en;
-    }
-  });
-  if(!window._enStored){
-    window._enStored=true;
-    document.querySelectorAll('[data-i18n]').forEach(el=>{
-      if(!el.getAttribute('data-en'))el.setAttribute('data-en',el.innerHTML);
-    });
-  }
+  currentLang = siteSwitchPageLang(i18n, currentLang);
   renderAll();
 }
-window.addEventListener('load',()=>{
-  document.querySelectorAll('[data-i18n]').forEach(el=>{
-    el.setAttribute('data-en',el.innerHTML);
-  });
-});
 
-// ACCORDION
 function toggleAccordion(btn){
   const acc=btn.closest('.accordion');
   const wasOpen=acc.classList.contains('open');
@@ -568,13 +597,8 @@ function toggleAccordion(btn){
   }
 }
 
-// SCROLL REVEAL
-const obs=new IntersectionObserver(entries=>{
-  entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible');});
-},{threshold:0.05});
-document.querySelectorAll('.anim').forEach(el=>obs.observe(el));
+siteRevealOnScroll('.anim', 0.05);
 
-// MOBILE MENU
 renderAll();
 </script>
 </body>

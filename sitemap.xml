@@ -1,171 +1,605 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://brisbaneveganguide.com/</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/"/>
+  </url>
+  <url>
+    <loc>https://brisbaneveganguide.com/pt/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/"/>
   </url>
   <url>
     <loc>https://brisbaneveganguide.com/food.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/food.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/food.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/food.html"/>
+  </url>
+  <url>
+    <loc>https://brisbaneveganguide.com/pt/food.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/food.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/food.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/food.html"/>
   </url>
   <url>
     <loc>https://brisbaneveganguide.com/community.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/community.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/community.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/community.html"/>
+  </url>
+  <url>
+    <loc>https://brisbaneveganguide.com/pt/community.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/community.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/community.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/community.html"/>
   </url>
   <url>
     <loc>https://brisbaneveganguide.com/people.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/people.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/people.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/people.html"/>
+  </url>
+  <url>
+    <loc>https://brisbaneveganguide.com/pt/people.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/people.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/people.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/people.html"/>
   </url>
   <url>
     <loc>https://brisbaneveganguide.com/vegan-kit.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/vegan-kit.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/vegan-kit.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/vegan-kit.html"/>
+  </url>
+  <url>
+    <loc>https://brisbaneveganguide.com/pt/vegan-kit.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/vegan-kit.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/vegan-kit.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/vegan-kit.html"/>
   </url>
   <url>
     <loc>https://brisbaneveganguide.com/vegan-map.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/vegan-map.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/vegan-map.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/vegan-map.html"/>
+  </url>
+  <url>
+    <loc>https://brisbaneveganguide.com/pt/vegan-map.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/vegan-map.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/vegan-map.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/vegan-map.html"/>
   </url>
   <url>
     <loc>https://brisbaneveganguide.com/vegan-finder.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/vegan-finder.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/vegan-finder.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/vegan-finder.html"/>
+  </url>
+  <url>
+    <loc>https://brisbaneveganguide.com/pt/vegan-finder.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/vegan-finder.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/vegan-finder.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/vegan-finder.html"/>
   </url>
   <url>
     <loc>https://brisbaneveganguide.com/hire-a-vegan.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/hire-a-vegan.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/hire-a-vegan.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/hire-a-vegan.html"/>
+  </url>
+  <url>
+    <loc>https://brisbaneveganguide.com/pt/hire-a-vegan.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/hire-a-vegan.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/hire-a-vegan.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/hire-a-vegan.html"/>
   </url>
   <url>
     <loc>https://brisbaneveganguide.com/contribute.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/contribute.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/contribute.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/contribute.html"/>
+  </url>
+  <url>
+    <loc>https://brisbaneveganguide.com/pt/contribute.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/contribute.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/contribute.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/contribute.html"/>
   </url>
   <url>
     <loc>https://brisbaneveganguide.com/about.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/about.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/about.html"/>
+  </url>
+  <url>
+    <loc>https://brisbaneveganguide.com/pt/about.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/about.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/about.html"/>
   </url>
   <url>
     <loc>https://brisbaneveganguide.com/privacy.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://brisbaneveganguide.com/pt/privacy.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/privacy.html"/>
   </url>
   <url>
     <loc>https://brisbaneveganguide.com/archie-am-pm.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/archie-am-pm.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/archie-am-pm.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/archie-am-pm.html"/>
+  </url>
+  <url>
+    <loc>https://brisbaneveganguide.com/pt/archie-am-pm.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/archie-am-pm.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/archie-am-pm.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/archie-am-pm.html"/>
   </url>
   <url>
     <loc>https://brisbaneveganguide.com/cardamom-pod.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/cardamom-pod.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/cardamom-pod.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/cardamom-pod.html"/>
+  </url>
+  <url>
+    <loc>https://brisbaneveganguide.com/pt/cardamom-pod.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/cardamom-pod.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/cardamom-pod.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/cardamom-pod.html"/>
   </url>
   <url>
     <loc>https://brisbaneveganguide.com/charlies-raw-squeeze.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/charlies-raw-squeeze.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/charlies-raw-squeeze.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/charlies-raw-squeeze.html"/>
+  </url>
+  <url>
+    <loc>https://brisbaneveganguide.com/pt/charlies-raw-squeeze.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/charlies-raw-squeeze.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/charlies-raw-squeeze.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/charlies-raw-squeeze.html"/>
   </url>
   <url>
     <loc>https://brisbaneveganguide.com/dickis.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/dickis.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/dickis.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/dickis.html"/>
+  </url>
+  <url>
+    <loc>https://brisbaneveganguide.com/pt/dickis.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/dickis.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/dickis.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/dickis.html"/>
   </url>
   <url>
     <loc>https://brisbaneveganguide.com/doko-demo-v.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/doko-demo-v.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/doko-demo-v.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/doko-demo-v.html"/>
+  </url>
+  <url>
+    <loc>https://brisbaneveganguide.com/pt/doko-demo-v.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/doko-demo-v.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/doko-demo-v.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/doko-demo-v.html"/>
   </url>
   <url>
     <loc>https://brisbaneveganguide.com/el-planta.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/el-planta.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/el-planta.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/el-planta.html"/>
+  </url>
+  <url>
+    <loc>https://brisbaneveganguide.com/pt/el-planta.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/el-planta.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/el-planta.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/el-planta.html"/>
   </url>
   <url>
     <loc>https://brisbaneveganguide.com/grassfed.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/grassfed.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/grassfed.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/grassfed.html"/>
+  </url>
+  <url>
+    <loc>https://brisbaneveganguide.com/pt/grassfed.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/grassfed.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/grassfed.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/grassfed.html"/>
   </url>
   <url>
     <loc>https://brisbaneveganguide.com/greenhouse-canteen.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/greenhouse-canteen.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/greenhouse-canteen.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/greenhouse-canteen.html"/>
+  </url>
+  <url>
+    <loc>https://brisbaneveganguide.com/pt/greenhouse-canteen.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/greenhouse-canteen.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/greenhouse-canteen.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/greenhouse-canteen.html"/>
   </url>
   <url>
     <loc>https://brisbaneveganguide.com/izakaya-midori.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/izakaya-midori.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/izakaya-midori.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/izakaya-midori.html"/>
+  </url>
+  <url>
+    <loc>https://brisbaneveganguide.com/pt/izakaya-midori.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/izakaya-midori.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/izakaya-midori.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/izakaya-midori.html"/>
   </url>
   <url>
     <loc>https://brisbaneveganguide.com/loving-hut.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/loving-hut.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/loving-hut.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/loving-hut.html"/>
+  </url>
+  <url>
+    <loc>https://brisbaneveganguide.com/pt/loving-hut.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/loving-hut.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/loving-hut.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/loving-hut.html"/>
   </url>
   <url>
     <loc>https://brisbaneveganguide.com/made-with-love-bakery.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/made-with-love-bakery.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/made-with-love-bakery.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/made-with-love-bakery.html"/>
+  </url>
+  <url>
+    <loc>https://brisbaneveganguide.com/pt/made-with-love-bakery.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/made-with-love-bakery.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/made-with-love-bakery.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/made-with-love-bakery.html"/>
   </url>
   <url>
     <loc>https://brisbaneveganguide.com/neon-ramen.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/neon-ramen.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/neon-ramen.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/neon-ramen.html"/>
+  </url>
+  <url>
+    <loc>https://brisbaneveganguide.com/pt/neon-ramen.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/neon-ramen.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/neon-ramen.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/neon-ramen.html"/>
   </url>
   <url>
     <loc>https://brisbaneveganguide.com/piante-pizza.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/piante-pizza.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/piante-pizza.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/piante-pizza.html"/>
+  </url>
+  <url>
+    <loc>https://brisbaneveganguide.com/pt/piante-pizza.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/piante-pizza.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/piante-pizza.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/piante-pizza.html"/>
   </url>
   <url>
     <loc>https://brisbaneveganguide.com/pippas-pantry.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/pippas-pantry.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/pippas-pantry.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/pippas-pantry.html"/>
+  </url>
+  <url>
+    <loc>https://brisbaneveganguide.com/pt/pippas-pantry.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/pippas-pantry.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/pippas-pantry.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/pippas-pantry.html"/>
   </url>
   <url>
     <loc>https://brisbaneveganguide.com/the-green-edge.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/the-green-edge.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/the-green-edge.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/the-green-edge.html"/>
+  </url>
+  <url>
+    <loc>https://brisbaneveganguide.com/pt/the-green-edge.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/the-green-edge.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/the-green-edge.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/the-green-edge.html"/>
   </url>
   <url>
     <loc>https://brisbaneveganguide.com/plant-baked.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/plant-baked.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/plant-baked.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/plant-baked.html"/>
+  </url>
+  <url>
+    <loc>https://brisbaneveganguide.com/pt/plant-baked.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/plant-baked.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/plant-baked.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/plant-baked.html"/>
   </url>
   <url>
     <loc>https://brisbaneveganguide.com/sweet-nectar.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/sweet-nectar.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/sweet-nectar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/sweet-nectar.html"/>
+  </url>
+  <url>
+    <loc>https://brisbaneveganguide.com/pt/sweet-nectar.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/sweet-nectar.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/sweet-nectar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/sweet-nectar.html"/>
   </url>
   <url>
     <loc>https://brisbaneveganguide.com/u-tong.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/u-tong.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/u-tong.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/u-tong.html"/>
+  </url>
+  <url>
+    <loc>https://brisbaneveganguide.com/pt/u-tong.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/u-tong.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/u-tong.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/u-tong.html"/>
   </url>
   <url>
     <loc>https://brisbaneveganguide.com/vega-cafe.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/vega-cafe.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/vega-cafe.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/vega-cafe.html"/>
+  </url>
+  <url>
+    <loc>https://brisbaneveganguide.com/pt/vega-cafe.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/vega-cafe.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/vega-cafe.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/vega-cafe.html"/>
   </url>
   <url>
     <loc>https://brisbaneveganguide.com/vegan-restaurant.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/vegan-restaurant.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/vegan-restaurant.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/vegan-restaurant.html"/>
+  </url>
+  <url>
+    <loc>https://brisbaneveganguide.com/pt/vegan-restaurant.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/vegan-restaurant.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/vegan-restaurant.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/vegan-restaurant.html"/>
   </url>
   <url>
     <loc>https://brisbaneveganguide.com/veganyumm.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/veganyumm.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/veganyumm.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/veganyumm.html"/>
+  </url>
+  <url>
+    <loc>https://brisbaneveganguide.com/pt/veganyumm.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/veganyumm.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/veganyumm.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/veganyumm.html"/>
   </url>
   <url>
     <loc>https://brisbaneveganguide.com/vegerama.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/vegerama.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/vegerama.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/vegerama.html"/>
+  </url>
+  <url>
+    <loc>https://brisbaneveganguide.com/pt/vegerama.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/vegerama.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/vegerama.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/vegerama.html"/>
   </url>
   <url>
     <loc>https://brisbaneveganguide.com/yavanna.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/yavanna.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/yavanna.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/yavanna.html"/>
+  </url>
+  <url>
+    <loc>https://brisbaneveganguide.com/pt/yavanna.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/yavanna.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/yavanna.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/yavanna.html"/>
   </url>
   <url>
     <loc>https://brisbaneveganguide.com/you-came-again.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/you-came-again.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/you-came-again.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/you-came-again.html"/>
+  </url>
+  <url>
+    <loc>https://brisbaneveganguide.com/pt/you-came-again.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/you-came-again.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/you-came-again.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/you-came-again.html"/>
   </url>
   <url>
     <loc>https://brisbaneveganguide.com/nurcha.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/nurcha.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/nurcha.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/nurcha.html"/>
+  </url>
+  <url>
+    <loc>https://brisbaneveganguide.com/pt/nurcha.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/nurcha.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/nurcha.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/nurcha.html"/>
   </url>
   <url>
     <loc>https://brisbaneveganguide.com/jr-vegan-thai.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/jr-vegan-thai.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/jr-vegan-thai.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/jr-vegan-thai.html"/>
+  </url>
+  <url>
+    <loc>https://brisbaneveganguide.com/pt/jr-vegan-thai.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/jr-vegan-thai.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/jr-vegan-thai.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/jr-vegan-thai.html"/>
   </url>
   <url>
     <loc>https://brisbaneveganguide.com/kindest-cakery.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/kindest-cakery.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/kindest-cakery.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/kindest-cakery.html"/>
+  </url>
+  <url>
+    <loc>https://brisbaneveganguide.com/pt/kindest-cakery.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/kindest-cakery.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/kindest-cakery.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/kindest-cakery.html"/>
   </url>
   <url>
     <loc>https://brisbaneveganguide.com/kindest-kitchen.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/kindest-kitchen.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/kindest-kitchen.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/kindest-kitchen.html"/>
+  </url>
+  <url>
+    <loc>https://brisbaneveganguide.com/pt/kindest-kitchen.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/kindest-kitchen.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/kindest-kitchen.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/kindest-kitchen.html"/>
   </url>
   <url>
     <loc>https://brisbaneveganguide.com/rosebed-and-finch.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/rosebed-and-finch.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/rosebed-and-finch.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/rosebed-and-finch.html"/>
+  </url>
+  <url>
+    <loc>https://brisbaneveganguide.com/pt/rosebed-and-finch.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/rosebed-and-finch.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/rosebed-and-finch.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/rosebed-and-finch.html"/>
   </url>
   <url>
     <loc>https://brisbaneveganguide.com/tian-ran.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/tian-ran.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/tian-ran.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/tian-ran.html"/>
+  </url>
+  <url>
+    <loc>https://brisbaneveganguide.com/pt/tian-ran.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/tian-ran.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/tian-ran.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/tian-ran.html"/>
   </url>
   <url>
     <loc>https://brisbaneveganguide.com/jing-si-books-and-cafe.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/jing-si-books-and-cafe.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/jing-si-books-and-cafe.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/jing-si-books-and-cafe.html"/>
+  </url>
+  <url>
+    <loc>https://brisbaneveganguide.com/pt/jing-si-books-and-cafe.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/jing-si-books-and-cafe.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/jing-si-books-and-cafe.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/jing-si-books-and-cafe.html"/>
+  </url>
+  <url>
+    <loc>https://brisbaneveganguide.com/site-map.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/site-map.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/site-map.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/site-map.html"/>
+  </url>
+  <url>
+    <loc>https://brisbaneveganguide.com/pt/site-map.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/site-map.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/site-map.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/site-map.html"/>
   </url>
 </urlset>

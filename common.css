@@ -13,6 +13,14 @@
    Shadows : none at rest. Buttons and cards get a hard shadow on hover only.
    Legacy  : the old variable names (--forest, --leaf, --gold ...) are kept as aliases so page-level CSS keeps working. */
 
+/* ── FONTS (served from this site: files in fonts/, SIL Open Font License, see fonts/OFL-*.txt) ──
+   Latin subset (English, Portuguese, Vietnamese dish names). Cabin is one variable file per style, weights 400–700. */
+@font-face { font-family: 'BBH Hegarty'; src: url('fonts/bbh-hegarty.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Archivo Black'; src: url('fonts/archivo-black.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Cabin'; src: url('fonts/cabin.woff2') format('woff2'); font-weight: 400 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Cabin'; src: url('fonts/cabin-italic.woff2') format('woff2'); font-weight: 400 700; font-style: italic; font-display: swap; }
+
+
 * { margin: 0; padding: 0; box-sizing: border-box; }
 
 :root, html[data-theme="brand"], .t-brand {
@@ -102,12 +110,26 @@ html[data-theme="hire"], .t-hire {
 }
 
 html { scroll-behavior: smooth; font-synthesis: none; }
+/* without scripts nothing fades in on scroll: the blocks are simply there */
+html:not(.js) .anim { opacity: 1 !important; transform: none !important; }
 
-html, body {
-  cursor: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'><g transform='translate(4,2) rotate(45 12 14)'><path d='M12 0C6.5 0 2 4.5 2 10c0 7.5 10 18 10 18s10-10.5 10-18C22 4.5 17.5 0 12 0z' fill='%2331b36b'/></g></svg>") 6 26, auto;
+/* scrollbars in the green of the site icon (icon-bvg.svg), on every section */
+html { scrollbar-color: var(--green) transparent; }
+@supports not (scrollbar-color: auto) {   /* Safari before 18.2 */
+  ::-webkit-scrollbar { width: 12px; height: 12px; }
+  ::-webkit-scrollbar-thumb { background: var(--green); border-radius: 6px; }
 }
-a, button {
-  cursor: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'><g transform='translate(4,2) rotate(45 12 14)'><path d='M12 0C6.5 0 2 4.5 2 10c0 7.5 10 18 10 18s10-10.5 10-18C22 4.5 17.5 0 12 0z' fill='%2331b36b' stroke='%231f2d1a' stroke-width='2'/></g></svg>") 6 26, pointer;
+
+/* Cursor: the BVG pin, tip pointing up-left. Plain green by default; over anything clickable it turns light green with a dark outline. */
+html {
+  --cur: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'><g transform='translate(4,2) rotate(135 12 14)'><path d='M12 0C6.5 0 2 4.5 2 10c0 7.5 10 18 10 18s10-10.5 10-18C22 4.5 17.5 0 12 0z' fill='%2331b36b'/></g></svg>") 6 6, auto;
+  --cur-link: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'><g transform='translate(4,2) rotate(135 12 14)'><path d='M12 0C6.5 0 2 4.5 2 10c0 7.5 10 18 10 18s10-10.5 10-18C22 4.5 17.5 0 12 0z' fill='%23c9e65a' stroke='%231f2d1a' stroke-width='2'/></g></svg>") 6 6, pointer;
+}
+html, body {
+  cursor: var(--cur);
+}
+a, button, summary, select, label[for], [onclick], [role="button"], [role="option"], [role="tab"], input[type="checkbox"], input[type="radio"], input[type="submit"], input[type="button"] {
+  cursor: var(--cur-link);
 }
 
 body {
@@ -173,14 +195,24 @@ html { padding-top: 74px; scroll-padding-top: 172px; }
   outline: none; transition: box-shadow 0.2s ease;
 }
 .nav-search-input::placeholder { color: #8b84ad; font-weight: 500; }
-.nav-search-input:focus, .nav-search-input:focus-visible { outline: none; box-shadow: none; }
+.nav-search-input:focus { outline: none; box-shadow: none; }
+.nav-search-input:focus-visible { box-shadow: 0 0 0 3px var(--ink); }
 .nav-search-key {
   position: absolute; right: 12px; top: 50%; transform: translateY(-50%);
   font: 700 11px 'Cabin', sans-serif; color: var(--ink);
   border: none; border-radius: 6px; padding: 2px 8px;
   background: var(--paper-2); pointer-events: none;
 }
-.nav-search-input:focus ~ .nav-search-key { display: none; }
+.nav-search-input:focus ~ .nav-search-key, .nav-search-input:not(:placeholder-shown) ~ .nav-search-key { display: none; }
+/* clear button: shown in place of the "/" hint once something is typed (the browser's own blue cross is hidden) */
+.nav-search-input::-webkit-search-cancel-button { -webkit-appearance: none; display: none; }
+.nav-search-clear {
+  position: absolute; right: 8px; top: 50%; transform: translateY(-50%);
+  display: none; align-items: center; justify-content: center; width: 28px; height: 28px;
+  border: none; border-radius: 8px; background: none; color: var(--ink); cursor: var(--cur-link);
+}
+.nav-search-clear:hover { background: var(--paper-2); }
+.nav-search-input:not(:placeholder-shown) ~ .nav-search-clear { display: flex; }
 .search-panel {
   display: none; position: absolute; left: 0; right: 0; top: calc(100% + 10px);
   background: var(--white); border: none; border-radius: 16px;
@@ -204,7 +236,7 @@ html { padding-top: 74px; scroll-padding-top: 172px; }
 .search-hit mark { background: var(--accent2); color: var(--ink); border-radius: 3px; padding: 0 2px; }
 .search-empty { padding: 18px 16px; font: 600 14px 'Cabin', sans-serif; color: var(--text-light); }
 
-.nav-right { display: flex; gap: 18px; align-items: center; }
+.nav-right { display: flex; gap: 6px; align-items: center; }
 .nav-meta { display: flex; gap: 18px; align-items: center; }
 .nav-meta a {
   text-decoration: none; color: var(--ink);
@@ -228,6 +260,16 @@ html { padding-top: 74px; scroll-padding-top: 172px; }
   scrollbar-width: none;
 }
 .nav-tabs::-webkit-scrollbar { display: none; }
+/* pages outside the seven sections (home, About, Contribute, Privacy, Site map): the tab row goes away once the page is scrolled */
+html[data-tabs-autohide] .nav-tabs {
+  max-height: 80px;
+  transition: max-height 0.3s ease, padding 0.3s ease, opacity 0.2s ease, visibility 0s linear 0s;
+}
+html[data-tabs-autohide] .nav.scrolled .nav-tabs {
+  max-height: 0; padding-top: 0; padding-bottom: 0;
+  opacity: 0; visibility: hidden; overflow: hidden;
+  transition: max-height 0.3s ease, padding 0.3s ease, opacity 0.2s ease, visibility 0s linear 0.3s;
+}
 .nav-tab {
   --ic-b: #fff;
   flex: 0 0 auto;
@@ -307,7 +349,7 @@ html { padding-top: 74px; scroll-padding-top: 172px; }
   transition: all 0.25s ease;
 }
 .back-to-top { right: 24px; }
-.share-fab { left: 24px; background: var(--accent2); }
+.share-fab { left: 24px; }
 .back-to-top.visible, .share-fab.visible { opacity: 1; visibility: visible; transform: translateY(0); }
 .back-to-top.visible:hover, .share-fab.visible:hover { transform: translate(-2px, -2px); box-shadow: 4px 4px 0 var(--ink); }
 .share-toast {
@@ -334,15 +376,18 @@ html { padding-top: 74px; scroll-padding-top: 172px; }
   .nav-right { gap: 10px; }
   .hamburger { display: flex; }
   .nav-tabs { padding: 12px 16px; gap: 8px; }
-  .nav-logo { font-size: 15px; }
-  .logo-word, .logo-collapse { font-size: 15px; }
+  /* full name must fit next to PT + menu buttons; once collapsed to BVG the text can grow */
+  .nav-logo { font-size: clamp(13px, 4vw, 20px); }
+  .logo-word, .logo-collapse { font-size: clamp(13px, 4vw, 20px); transition: font-size 0.8s cubic-bezier(0.4, 0, 0.2, 1), max-width 0.8s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.5s ease; }
+  .nav-logo:has(.logo-collapse.collapsed), .nav-logo:has(.logo-collapse.collapsed) .logo-word { font-size: clamp(22px, 6.8vw, 30px); }
+  .nav-logo:has(.logo-collapse.collapsed) .logo-pin { width: 20px; height: 28px; }
   .nav-top { gap: 8px; }
   .nav-right { gap: 8px; }
   .logo-pin { width: 17px; height: 24px; margin-right: 7px; }
   .mobile-menu .nav-search { width: 100%; margin-left: 0; }
   .mobile-menu {
-    display: flex; position: fixed; top: 0; right: -320px;
-    width: 300px; max-width: 86vw; height: 100vh; height: 100dvh;
+    display: flex; position: fixed; top: 0; right: -100%;
+    width: 100%; max-width: none; height: 100vh; height: 100dvh;
     background: var(--paper); flex-direction: column;
     padding: 156px 22px 40px;   /* starts below the fixed two-row header */
     transition: right 0.35s cubic-bezier(0.4, 0, 0.2, 1);
@@ -450,10 +495,21 @@ body .card, body .suggest-card, body .explore-card {
   box-shadow: none;
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
+/* cards that fade in when the page opens (Eat & Drink, Community): the animation ends and lets go, so the hover lift below works there too */
+body .card { opacity: 1; transform: none; animation-fill-mode: backwards; }
 body .card:hover, body .suggest-card:hover, body .explore-card:hover {
   transform: translate(-3px, -3px); box-shadow: 6px 6px 0 var(--ink);
 }
 body .card-type, body .suggest-type { color: var(--accent-deep); }
+body .card-type { margin-bottom: 7px; }
+/* location line of a card: the site's green pin */
+.card-location::before, .suggest-loc::before {
+  content: ''; display: inline-block; width: 0.72em; height: 1em; margin-right: 0.4em; vertical-align: -0.14em;
+  background: url('icon-bvg.svg') center / contain no-repeat;
+}
+/* venue page: the name sits level with the middle of the logo beside it (logo 64px + 1px offset; 52px on phones) */
+body .venue-name { margin-top: calc((66px - 0.9em) / 2); margin-top: calc((66px - 1lh) / 2); }
+@media (max-width: 768px) { body .venue-name { margin-top: calc((54px - 0.9em) / 2); margin-top: calc((54px - 1lh) / 2); } }
 
 /* Filter pills */
 body .filter-btn {
@@ -465,18 +521,18 @@ body .filter-btn.active { background: var(--ink); color: var(--accent); }
 
 /* Venue status tags: 100% Vegan (green), 99% Vegan (lighter green) vs Vegan-Friendly (coral).
    These keep fixed colours on every page, since they carry meaning. */
-.tag.tag-vegan {
-  background: rgba(63, 216, 136, 0.35); color: var(--ink); font-weight: 700;
-  box-shadow: inset 0 0 0 1.5px var(--ink);
-}
+.tag.tag-vegan { background: rgba(63, 216, 136, 0.35); color: var(--ink); font-weight: 700; }
 .tag.tag-vegan:hover { background: rgba(63, 216, 136, 0.5); }
-.tag.tag-vegan.tag-vegan-99 { background: rgba(63, 216, 136, 0.16); color: var(--ink); box-shadow: inset 0 0 0 1.5px rgba(var(--ink-rgb), 0.6); }
+.tag.tag-vegan.tag-vegan-99 { background: rgba(63, 216, 136, 0.16); color: var(--ink); }
 .tag.tag-vegan.tag-vegan-99:hover { background: rgba(63, 216, 136, 0.26); }
 .tag.tag-friendly {
   background: rgba(255, 94, 74, 0.18); color: #b3220f; font-weight: 700;
   box-shadow: inset 0 0 0 1.5px #b3220f;
 }
 .tag.tag-friendly:hover { background: rgba(255, 94, 74, 0.28); }
+/* tags: squarer corners, like the site's buttons; in capitals on the tag row of a venue page */
+body .venue-tags .tag, body .card-tags .tag, body .card-category-badge, body .limited-badges .badge { border-radius: 6px; }
+body .venue-tags .tag { text-transform: uppercase; letter-spacing: 0.04em; }
 
 /* Venue pages, Web card: room for up to six icons in one row, and text glyphs (Uber Eats / DoorDash). */
 .wwww-card .web-links { gap: 4px; }
@@ -521,7 +577,8 @@ body .filter-btn.active { background: var(--ink); color: var(--accent); }
 .suggest-back .suggest-name { color: var(--ink); }
 .suggest-back .suggest-text { color: var(--ink); -webkit-line-clamp: 4; flex-grow: 0; }
 .suggest-back .suggest-more { color: var(--ink); }
-.suggest-back-emoji { font-size: 34px; line-height: 1; margin-bottom: 4px; }
+.suggest-back-icon { height: 40px; margin-bottom: 6px; --ic-b: #fff; }
+.suggest-back-icon .ico { width: 40px; height: 40px; }
 @media (max-width: 768px) { .suggest-grid { grid-template-columns: 1fr; } }
 
 /* RATING CONFIDENCE TOOLTIP (see partials.js) */
@@ -614,7 +671,7 @@ body .page-header > .page-tagline { justify-self: start; }
 .nav-logo:has(.logo-collapse.collapsed) .logo-word:nth-child(8) { margin-left: calc(-0.07em + 1px); }
 
 /* top header: Contribute / About as flat buttons, same style as the site's other buttons */
-.nav-meta { gap: 10px; }
+.nav-meta { gap: 6px; }
 .nav-meta a:not([aria-label="Instagram"]) {
   background: var(--brand-ink); color: var(--lime);
   border: none; border-radius: 10px; padding: 9px 14px;
@@ -652,3 +709,248 @@ body .nav-search-input, body .social-btn, body .web-link { border-radius: 10px !
 .ico { overflow: visible; }
 .ico .a { stroke: currentColor; stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
 .ico .b { stroke: var(--ic-b, #fff); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+
+/* section tabs on narrower desktop screens: tighter labels so the seven tabs stay on screen
+   (the Portuguese names are longer, so they tighten earlier) */
+@media (min-width: 901px) and (max-width: 1340px) {
+  html[lang^="pt"] .nav-tabs { gap: 6px; }
+  html[lang^="pt"] .nav-tab { padding: 7px 11px 7px 8px; gap: 6px; font-size: 11px; }
+}
+@media (min-width: 901px) and (max-width: 1160px) {
+  html[lang^="pt"] .nav-tabs { gap: 5px; }
+  html[lang^="pt"] .nav-tab { padding: 6px 9px 6px 7px; gap: 5px; font-size: 10px; letter-spacing: 0.03em; }
+  html[lang^="pt"] .nav-tab .ico { width: 18px; height: 18px; }
+}
+@media (min-width: 901px) and (max-width: 1120px) {
+  .nav-tabs { gap: 5px; }
+  .nav-tab { padding: 6px 9px 6px 7px; gap: 5px; font-size: 10px; letter-spacing: 0.03em; }
+  .nav-tab .ico { width: 18px; height: 18px; }
+}
+
+/* mobile sub-header: only the coloured squares with the section icons (names stay as tooltips / aria-labels) */
+@media (max-width: 900px) {
+  .nav-tabs { gap: 8px; padding: 10px 16px; justify-content: center; }
+  .nav-tab { width: 40px; height: 40px; padding: 0; justify-content: center; border-radius: 10px; gap: 0; }
+  .nav-tab .nav-tab-label { display: none; }
+  .nav-tab .ico { width: 24px; height: 24px; }
+}
+
+/* tighter leading for the BBH Hegarty titles (capitals only, so they can sit closer together) */
+body h1, body .page-title, body .section-label, body .explore-title, body .venue-name, body .limited-title { line-height: 0.9; }
+body .section-title, body .explore-card-title, body .footer-tagline { line-height: 0.98; }
+body .card-name, body .info-title, body .way-title, body .suggest-name { line-height: 1.05; }
+body .accordion-title { line-height: 1.12; }
+/* Portuguese capitals carry cedillas and accents: keep a little more room there */
+html[lang^="pt"] body h1, html[lang^="pt"] body .page-title, html[lang^="pt"] body .section-label,
+html[lang^="pt"] body .explore-title, html[lang^="pt"] body .venue-name, html[lang^="pt"] body .limited-title { line-height: 0.97; }
+html[lang^="pt"] body .section-title, html[lang^="pt"] body .explore-card-title, html[lang^="pt"] body .footer-tagline { line-height: 1.02; }
+
+/* pull quotes: title font, normal case, left aligned, tighter leading */
+body .about-highlight, body .short-version { text-transform: none; text-align: left; line-height: 1.25; }
+/* quotations break into lines of similar length (no short last line) */
+.about-highlight, .short-version, #wordsCard .wwww-value { text-wrap: balance; }
+
+/* floating buttons (share, back to top): flatter rectangles instead of squares */
+body .back-to-top, body .share-fab { width: 56px; height: 36px; border-radius: 10px; }
+@media (max-width: 900px) { body .back-to-top, body .share-fab { width: 50px; height: 32px; } }
+
+/* 6W cards (venue pages): the label sits beside the icon tile, the content goes underneath */
+body .wwww-card { display: grid; grid-template-columns: auto 1fr; column-gap: 12px; align-items: center; align-content: start; }
+body .wwww-card > .wwww-icon { grid-column: 1; grid-row: 1; margin-bottom: 0; }
+body .wwww-card > .wwww-label { grid-column: 2; grid-row: 1; margin-bottom: 0; font-size: 13px; }
+body .wwww-card > :not(.wwww-icon):not(.wwww-label) { grid-column: 1 / -1; margin-top: 14px; }
+
+/* ══ SECTION PAGES: rules that several pages share (page header, cards, filters, About-style pages, accordion) ══
+   They sit at the end on purpose: each page used to carry its own copy after this file. */
+.page-num {
+  font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;
+  font-size: 64px; font-weight: 700;
+  color: rgba(var(--ink-rgb), 0.06); line-height: 1;
+  margin-bottom: -10px;
+}
+.page-title {
+  font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;
+  font-size: clamp(32px, 5vw, 48px);
+  font-weight: 700; color: var(--forest);
+  letter-spacing: -1.5px; margin-bottom: 4px;
+}
+.page-tagline {
+  font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;
+  font-size: 14px; font-weight: 400;
+  color: var(--sage); letter-spacing: 0.5px;
+  margin-bottom: 8px;
+}
+.page-desc {
+  font-size: 15px; line-height: 1.7;
+  color: var(--text-light); max-width: 600px;
+}
+.filter-btn {
+  padding: 7px 18px;
+  border: none;
+  border-radius: 24px;
+  background: white;
+  font-family: 'Cabin', sans-serif;
+  font-size: 12px; font-weight: 600;
+  color: var(--text-light);
+  transition: all 0.25s;
+  white-space: nowrap;
+}
+.filter-btn:hover {
+  
+  color: var(--forest);
+}
+.filter-btn.active {
+  background: var(--forest);
+  color: var(--cream);
+  
+}
+.cards-section {
+  max-width: 1100px; margin: 16px auto 0;
+  padding: 0 40px 60px;
+}
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 18px;
+}
+.card-top {
+  display: flex; align-items: flex-start; justify-content: space-between;
+  margin-bottom: 6px;
+}
+.card-logo {
+  width: 64px; height: 64px;
+  border-radius: 50%;
+  overflow: hidden;
+  flex-shrink: 0;
+  border: none;
+  background: white;
+}
+.card-logo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.card-stars { display: inline-flex; gap: 2px; }
+.card-stars .star-icon { width: 14px; height: 14px; }
+.card-rating-num {
+  font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;
+  font-size: 14px; font-weight: 700; color: var(--forest);
+}
+.card-type {
+  font-size: 10px; font-weight: 600;
+  color: var(--gold);
+  letter-spacing: 0.5px; text-transform: uppercase;
+  margin-bottom: 2px;
+}
+.card-location {
+  font-size: 12px; color: var(--sage);
+  margin-bottom: 8px;
+}
+.card-desc {
+  font-size: 13px; line-height: 1.6;
+  color: var(--text-light); margin-bottom: 12px;
+  flex-grow: 1;
+}
+.no-results {
+  text-align: center; padding: 60px 20px;
+  color: var(--sage);
+}
+.no-results-text {
+  font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;
+  font-size: 20px; font-weight: 700; color: var(--forest);
+  margin-bottom: 6px;
+}
+.no-results-sub { font-size: 14px; }
+@keyframes cardIn {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.page-count {
+  margin-top: 10px;
+  font-size: 13px; color: var(--sage); font-weight: 500;
+}
+.filters-label {
+  font-size: 11px; font-weight: 600;
+  color: var(--sage); letter-spacing: 0.8px;
+  text-transform: uppercase; margin-right: 4px;
+}
+.social-btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 34px; height: 34px;
+  background: rgba(var(--ink-rgb), 0.06); color: var(--forest);
+  border-radius: 50%;
+  transition: all 0.25s ease;
+}
+.social-btn:hover {
+  background: var(--forest); color: var(--cream);
+  transform: translateY(-2px);
+  box-shadow: 4px 4px 0 var(--ink);
+}
+.social-btn svg { width: 16px; height: 16px; }
+.kit-content{max-width:1100px;margin:16px auto 0;padding:0 40px 60px}
+.section-title::after{content:'';flex:1;height:1px;background:rgba(var(--ink-rgb), 0.08)}
+.accordion{margin-bottom:12px;border-radius:14px;overflow:hidden;border: none;background:white;transition:box-shadow 0.3s ease;scroll-margin-top:172px;max-width:100%}
+.accordion:hover{box-shadow: 4px 4px 0 var(--ink);}
+.accordion-toggle{width:100%;display:flex;align-items:center;gap:14px;padding:20px 24px;background:none;border:none;text-align:left;font-family:'Cabin',sans-serif;transition:background 0.2s}
+.accordion-toggle:hover{background:rgba(var(--accent-rgb),0.02)}
+.accordion-header{flex-grow:1}
+.accordion-type{font-size:10px;font-weight:600;color:var(--terracotta);letter-spacing:0.6px;text-transform:uppercase;margin-bottom:2px}
+.accordion-title{font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;font-size:18px;font-weight:700;color:var(--forest);line-height:1.3}
+.accordion-arrow{width:20px;height:20px;flex-shrink:0;color:var(--sage);transition:transform 0.3s ease}
+.accordion.open .accordion-arrow{transform:rotate(180deg);color:var(--forest)}
+.accordion-body{max-height:0;overflow:hidden;transition:max-height 0.4s ease}
+.accordion.open .accordion-body{max-height:2000px}
+.accordion-inner{padding:0 24px 24px;border-top: none}
+.accordion-text{font-size:14px;line-height:1.75;color:var(--text-light);padding-top:18px}
+.accordion-text p{margin-bottom:12px}
+.accordion-text p:last-child{margin-bottom:0}
+.about-hero-emoji { font-size: 48px; margin-bottom: 16px; }
+.about-hero h1 {
+  font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;
+  font-size: clamp(36px, 5vw, 56px);
+  font-weight: 700; letter-spacing: -1.5px;
+  margin-bottom: 8px;
+}
+.about-hero-sub {
+  font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;
+  font-size: clamp(11px, 1.3vw, 14px);
+  font-weight: 400;
+  opacity: 0.7; letter-spacing: 0.5px;
+}
+.about-hero-overlay {
+  position: absolute; inset: 0;
+  background: radial-gradient(ellipse at 30% 50%, rgba(255,255,255,0.04) 0%, transparent 70%);
+  pointer-events: none;
+}
+.about-content {
+  max-width: 800px; margin: 0 auto;
+  padding: 0 40px 60px;
+}
+.about-text {
+  font-size: 15px; line-height: 1.8;
+  color: var(--text-light);
+}
+.about-text p { margin-bottom: 18px; }
+.about-text p:last-child{margin-bottom:0}
+.contact-box {
+  background: var(--forest);
+  border-radius: 16px;
+  padding: 36px;
+  text-align: center;
+  color: var(--cream);
+  margin-top: 48px;
+}
+.contact-emoji { font-size: 36px; margin-bottom: 14px; }
+.contact-title {
+  font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;
+  font-size: 24px; font-weight: 700;
+  margin-bottom: 10px;
+}
+.contact-desc {
+  font-size: 14px; line-height: 1.7;
+  opacity: 0.8; max-width: 480px;
+  margin: 0 auto 20px;
+}
+.contact-btn svg { width: 18px; height: 18px; }
+.about-hero {
+  width: 100%; height: 45vh; min-height: 300px; max-height: 420px;
+  position: relative; overflow: hidden; margin-top: 52px;
+  display: flex; align-items: center; justify-content: center;
+}
+.about-hero-content { text-align: center; position: relative; z-index: 2; padding: 0 40px; }

@@ -1,37 +1,40 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="brand" data-tabs-autohide>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Contribute &amp; Support | Brisbane Vegan Guide</title>
-<meta name="description" content="Support Brisbane Vegan Guide - share the project, suggest content, partner with us, or help keep this independent guide running.">
+<meta name="description" content="Support Brisbane Vegan Guide — share the project, suggest content, partner with us, or help keep this independent guide running.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Brisbane Vegan Guide">
 <meta property="og:title" content="Contribute &amp; Support | Brisbane Vegan Guide">
-<meta property="og:description" content="Support Brisbane Vegan Guide - share the project, suggest content, partner with us, or help keep this independent guide running.">
+<meta property="og:description" content="Support Brisbane Vegan Guide — share the project, suggest content, partner with us, or help keep this independent guide running.">
 <meta property="og:url" content="https://brisbaneveganguide.com/contribute.html">
 <meta property="og:image" content="https://brisbaneveganguide.com/images/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Brisbane Vegan Guide - illustrated map of Brisbane">
 <meta property="og:locale" content="en_AU">
+<meta property="og:locale:alternate" content="pt_BR">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Contribute &amp; Support | Brisbane Vegan Guide">
-<meta name="twitter:description" content="Support Brisbane Vegan Guide - share the project, suggest content, partner with us, or help keep this independent guide running.">
+<meta name="twitter:description" content="Support Brisbane Vegan Guide — share the project, suggest content, partner with us, or help keep this independent guide running.">
 <meta name="twitter:image" content="https://brisbaneveganguide.com/images/og-image.png">
 <link rel="canonical" href="https://brisbaneveganguide.com/contribute.html">
+<link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/contribute.html">
+<link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/contribute.html">
+<link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/contribute.html">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="theme-color" content="#1f2d1a">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=BBH+Hegarty&family=Archivo+Black&family=Cabin:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/bbh-hegarty.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/cabin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="common.css">
 <link rel="icon" type="image/svg+xml" href="icon-bvg.svg">
 <script src="partials.js"></script>
 <style>
   a, .social-link, .contact-btn, .cta-link {
-    cursor: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'><g transform='translate(4,2) rotate(45 12 14)'><path d='M12 0C6.5 0 2 4.5 2 10c0 7.5 10 18 10 18s10-10.5 10-18C22 4.5 17.5 0 12 0z' fill='%23ff5e4a'/></g></svg>") 6 26, pointer;
+    cursor: var(--cur-link);
   }
 
   /* ── HERO ── */
@@ -46,32 +49,8 @@
     position: relative; z-index: 2;
     padding: 0 40px;
   }
-  .about-hero-emoji { font-size: 48px; margin-bottom: 16px; }
-  .about-hero h1 {
-    font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;
-    font-size: clamp(36px, 5vw, 56px);
-    font-weight: 700; letter-spacing: -1.5px;
-    margin-bottom: 8px;
-  }
-  .about-hero-sub {
-    font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;
-    font-size: clamp(11px, 1.3vw, 14px);
-    font-weight: 400;
-    opacity: 0.7; letter-spacing: 0.5px;
-  }
-  .about-hero-overlay {
-    position: absolute; inset: 0;
-    background: radial-gradient(ellipse at 30% 50%, rgba(255,255,255,0.04) 0%, transparent 70%);
-    pointer-events: none;
-  }
 
-  /* ── CONTENT ── */
-  .about-content {
-    max-width: 800px; margin: 0 auto;
-    padding: 0 40px 60px;
-  }
-
-  /* ── SECTION TITLE ── */
+/* ── SECTION TITLE ── */
   .section-title {
     font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;
     font-size: 14px; color: var(--forest);
@@ -79,18 +58,8 @@
     display: flex; align-items: center; gap: 10px;
     margin-top: 48px;
   }
-  .section-title::after {
-    content: ''; flex: 1; height: 1px;
-    background: rgba(var(--ink-rgb), 0.08);
-  }
 
   /* ── TEXT BLOCKS ── */
-  .about-text {
-    font-size: 15px; line-height: 1.8;
-    color: var(--text-light);
-  }
-  .about-text p { margin-bottom: 18px; }
-  .about-text p:last-child { margin-bottom: 0; }
   .about-highlight {
     font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;
     font-size: 20px; font-weight: 700;
@@ -134,7 +103,7 @@
     letter-spacing: 0.6px; margin-bottom: 4px;
   }
   .payid-value {
-    font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;
+    font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: none;
     font-size: 17px; font-weight: 700;
     color: var(--forest);
   }
@@ -180,25 +149,6 @@
   .cta-link svg { width: 14px; height: 14px; }
 
   /* ── CONTACT ── */
-  .contact-box {
-    background: var(--forest);
-    border-radius: 16px;
-    padding: 36px;
-    text-align: center;
-    color: var(--cream);
-    margin-top: 48px;
-  }
-  .contact-emoji { font-size: 36px; margin-bottom: 14px; }
-  .contact-title {
-    font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;
-    font-size: 24px; font-weight: 700;
-    margin-bottom: 10px;
-  }
-  .contact-desc {
-    font-size: 14px; line-height: 1.7;
-    opacity: 0.8; max-width: 480px;
-    margin: 0 auto 20px;
-  }
   .contact-btn {
     display: inline-flex; align-items: center; gap: 8px;
     padding: 12px 28px;
@@ -216,7 +166,6 @@
     transform: translateY(-2px);
     box-shadow: 4px 4px 0 var(--ink);
   }
-  .contact-btn svg { width: 18px; height: 18px; }
 
   /* ── ANIMATIONS ── */
   @keyframes fadeUp {
@@ -235,13 +184,68 @@
     .cost-stats { flex-direction: column; }
   }
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://brisbaneveganguide.com/contribute.html#webpage","url":"https://brisbaneveganguide.com/contribute.html","name":"Contribute \u0026 Support | Brisbane Vegan Guide","description":"Support Brisbane Vegan Guide - share the project, suggest content, partner with us, or help keep this independent guide running.","inLanguage":["en","pt"],"isPartOf":{"@id":"https://brisbaneveganguide.com/#website"},"publisher":{"@type":"Organization","@id":"https://brisbaneveganguide.com/#organization","name":"Brisbane Vegan Guide","url":"https://brisbaneveganguide.com/"},"breadcrumb":{"@id":"https://brisbaneveganguide.com/contribute.html#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://brisbaneveganguide.com/contribute.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://brisbaneveganguide.com/"},{"@type":"ListItem","position":2,"name":"Contribute","item":"https://brisbaneveganguide.com/contribute.html"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://brisbaneveganguide.com/contribute.html#webpage","url":"https://brisbaneveganguide.com/contribute.html","name":"Contribute \u0026 Support | Brisbane Vegan Guide","description":"Support Brisbane Vegan Guide — share the project, suggest content, partner with us, or help keep this independent guide running.","inLanguage":"en","isPartOf":{"@id":"https://brisbaneveganguide.com/#website"},"publisher":{"@type":"Organization","@id":"https://brisbaneveganguide.com/#organization","name":"Brisbane Vegan Guide","url":"https://brisbaneveganguide.com/"},"breadcrumb":{"@id":"https://brisbaneveganguide.com/contribute.html#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://brisbaneveganguide.com/contribute.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://brisbaneveganguide.com/"},{"@type":"ListItem","position":2,"name":"Contribute","item":"https://brisbaneveganguide.com/contribute.html"}]}]}</script>
 </head>
 <body>
 
   <!-- NAV (shared header, see partials.js) -->
-  <div id="site-header"></div>
-  <script>document.getElementById('site-header').outerHTML = renderSiteHeader('contribute.html');</script>
+  <!-- site-header:contribute.html -->
+  <a href="#main-content" class="skip-link" id="skipLink">Skip to content</a>
+  <header class="nav" id="navbar">
+    <div class="nav-top">
+      <a href="/" class="nav-logo" aria-label="Brisbane Vegan Guide, home">
+        <img class="logo-pin" src="icon-bvg.svg" width="20" height="28" alt="">
+        <span class="logo-word">B</span><span class="logo-collapse">risbane</span><span class="logo-space"> </span><span class="logo-word">V</span><span class="logo-collapse">egan</span><span class="logo-space"> </span><span class="logo-word">G</span><span class="logo-collapse">uide</span>
+      </a>
+      <div class="nav-search" role="search">
+        <svg class="nav-search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg>
+        <input class="nav-search-input" id="siteSearch" type="search" autocomplete="off" spellcheck="false" placeholder="Search venues, people, answers…" aria-label="Search the site" role="combobox" aria-autocomplete="list" aria-controls="siteSearchPanel" aria-expanded="false">
+        <span class="nav-search-key" aria-hidden="true">/</span>
+        <button type="button" class="nav-search-clear" aria-label="Clear search"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13"/></svg></button>
+        <div class="search-panel" id="siteSearchPanel" role="listbox"></div>
+      </div>
+      <div class="nav-right">
+        <div class="nav-meta">
+          <a href="contribute.html" data-nav="contribute.html" class="active">Contribute</a>
+          <a href="about.html" data-nav="about.html">About</a>
+          <a href="https://instagram.com/brisbaneveg" target="_blank" rel="noopener" title="Instagram" aria-label="Instagram" style="display:inline-flex;align-items:center;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a>
+        </div>
+        <button class="lang-btn" id="langBtn" onclick="bvgSwitchLang()" aria-label="Switch language (EN/PT)">PT</button>
+        <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Menu" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+    <nav class="nav-tabs" aria-label="Sections">
+      <a href="food.html" class="nav-tab" data-nav="food.html" title="Eat &amp; Drink" aria-label="Eat &amp; Drink" style="--c:#ff6b57"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><path class="a" d="M5 24h38c0 10.5-8.5 18-19 18S5 34.5 5 24z"/><path class="a" d="M24 21C16 21 12 15 12 7c8 0 12 6 12 14z"/><path class="b" d="M25 21c0-8 4-14 12-14 0 8-4 14-12 14z"/></svg><span class="nav-tab-label">Eat &amp; Drink</span></a>
+      <a href="community.html" class="nav-tab" data-nav="community.html" title="Community" aria-label="Community" style="--c:#8aa6f0"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><circle class="b" cx="9.5" cy="19" r="5.5"/><path class="b" d="M0 38c0-6 4.4-10 9.5-10S19 32 19 38z"/><circle class="b" cx="38.5" cy="19" r="5.5"/><path class="b" d="M29 38c0-6 4.4-10 9.5-10S48 32 48 38z"/><circle class="a" cx="24" cy="15" r="7.5"/><path class="a" d="M10 42c0-9 6-15 14-15s14 6 14 15z"/></svg><span class="nav-tab-label">Community</span></a>
+      <a href="people.html" class="nav-tab" data-nav="people.html" title="People" aria-label="People" style="--c:#f4a8d0"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><circle class="a" cx="19" cy="21" r="8"/><path class="a" d="M3 45c0-10 7-17 16-17s16 7 16 17z"/><path class="b" d="M32 3h12a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3h-3l-4 4v-4h-5a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3z"/></svg><span class="nav-tab-label">People</span></a>
+      <a href="vegan-kit.html" class="nav-tab" data-nav="vegan-kit.html" title="Vegan Kit" aria-label="Vegan Kit" style="--c:#4fd68f"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><path d="M16 18v-5a8 8 0 0 1 16 0v5" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><path class="a" d="M8 18h32l3 25H5z"/><path class="b" d="M24 33c-5 0-8-3-8-8 5 0 8 3 8 8z"/><path class="b" d="M24 33c0-5 3-8 8-8 0 5-3 8-8 8z"/><rect class="b" x="23" y="31" width="2" height="8" rx="1"/></svg><span class="nav-tab-label">Vegan Kit</span></a>
+      <a href="vegan-map.html" class="nav-tab" data-nav="vegan-map.html" title="Vegan Map" aria-label="Vegan Map" style="--c:#6fd6e4"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><path class="a" d="M3 11l14-5 14 5 14-5v31l-14 5-14-5-14 5z"/><path class="b" d="M24 12a7 7 0 0 1 7 7c0 5-7 13-7 13s-7-8-7-13a7 7 0 0 1 7-7z"/><circle class="a" cx="24" cy="19" r="2.6"/></svg><span class="nav-tab-label">Vegan Map</span></a>
+      <a href="vegan-finder.html" class="nav-tab" data-nav="vegan-finder.html" title="Vegan Finder" aria-label="Vegan Finder" style="--c:#ffe04d"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><circle cx="20" cy="20" r="13" fill="none" stroke="currentColor" stroke-width="6"/><path d="M30.5 30.5L43 43" stroke="currentColor" stroke-width="7" stroke-linecap="round"/><path class="b" d="M13 27c0-8 5-13 14-13 0 8-5 13-14 13z"/></svg><span class="nav-tab-label">Vegan Finder</span></a>
+      <a href="hire-a-vegan.html" class="nav-tab" data-nav="hire-a-vegan.html" title="Hire a Vegan" aria-label="Hire a Vegan" style="--c:#a98ff2"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><path d="M17 14v-3a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v3" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><rect class="a" x="4" y="14" width="40" height="28" rx="5"/><path class="b" d="M4 26h40v3H4z"/><rect class="a" x="19.5" y="22.5" width="9" height="9" rx="2.5"/><rect class="b" x="22" y="25" width="4" height="4" rx="1"/></svg><span class="nav-tab-label">Hire a Vegan</span></a>
+    </nav>
+  </header>
+  <div class="nav-overlay" id="navOverlay" onclick="toggleMenu()"></div>
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="nav-search" role="search">
+        <svg class="nav-search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg>
+        <input class="nav-search-input" id="siteSearchMobile" type="search" autocomplete="off" spellcheck="false" placeholder="Search venues, people, answers…" aria-label="Search the site" role="combobox" aria-autocomplete="list" aria-controls="siteSearchMobilePanel" aria-expanded="false">
+        <span class="nav-search-key" aria-hidden="true">/</span>
+        <button type="button" class="nav-search-clear" aria-label="Clear search"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13"/></svg></button>
+        <div class="search-panel" id="siteSearchMobilePanel" role="listbox"></div>
+      </div>
+    <a href="food.html" class="mm-tab" data-nav="food.html" style="--c:#ff6b57"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><path class="a" d="M5 24h38c0 10.5-8.5 18-19 18S5 34.5 5 24z"/><path class="a" d="M24 21C16 21 12 15 12 7c8 0 12 6 12 14z"/><path class="b" d="M25 21c0-8 4-14 12-14 0 8-4 14-12 14z"/></svg><span class="nav-tab-label">Eat &amp; Drink</span></a>
+    <a href="community.html" class="mm-tab" data-nav="community.html" style="--c:#8aa6f0"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><circle class="b" cx="9.5" cy="19" r="5.5"/><path class="b" d="M0 38c0-6 4.4-10 9.5-10S19 32 19 38z"/><circle class="b" cx="38.5" cy="19" r="5.5"/><path class="b" d="M29 38c0-6 4.4-10 9.5-10S48 32 48 38z"/><circle class="a" cx="24" cy="15" r="7.5"/><path class="a" d="M10 42c0-9 6-15 14-15s14 6 14 15z"/></svg><span class="nav-tab-label">Community</span></a>
+    <a href="people.html" class="mm-tab" data-nav="people.html" style="--c:#f4a8d0"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><circle class="a" cx="19" cy="21" r="8"/><path class="a" d="M3 45c0-10 7-17 16-17s16 7 16 17z"/><path class="b" d="M32 3h12a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3h-3l-4 4v-4h-5a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3z"/></svg><span class="nav-tab-label">People</span></a>
+    <a href="vegan-kit.html" class="mm-tab" data-nav="vegan-kit.html" style="--c:#4fd68f"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><path d="M16 18v-5a8 8 0 0 1 16 0v5" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><path class="a" d="M8 18h32l3 25H5z"/><path class="b" d="M24 33c-5 0-8-3-8-8 5 0 8 3 8 8z"/><path class="b" d="M24 33c0-5 3-8 8-8 0 5-3 8-8 8z"/><rect class="b" x="23" y="31" width="2" height="8" rx="1"/></svg><span class="nav-tab-label">Vegan Kit</span></a>
+    <a href="vegan-map.html" class="mm-tab" data-nav="vegan-map.html" style="--c:#6fd6e4"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><path class="a" d="M3 11l14-5 14 5 14-5v31l-14 5-14-5-14 5z"/><path class="b" d="M24 12a7 7 0 0 1 7 7c0 5-7 13-7 13s-7-8-7-13a7 7 0 0 1 7-7z"/><circle class="a" cx="24" cy="19" r="2.6"/></svg><span class="nav-tab-label">Vegan Map</span></a>
+    <a href="vegan-finder.html" class="mm-tab" data-nav="vegan-finder.html" style="--c:#ffe04d"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><circle cx="20" cy="20" r="13" fill="none" stroke="currentColor" stroke-width="6"/><path d="M30.5 30.5L43 43" stroke="currentColor" stroke-width="7" stroke-linecap="round"/><path class="b" d="M13 27c0-8 5-13 14-13 0 8-5 13-14 13z"/></svg><span class="nav-tab-label">Vegan Finder</span></a>
+    <a href="hire-a-vegan.html" class="mm-tab" data-nav="hire-a-vegan.html" style="--c:#a98ff2"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><path d="M17 14v-3a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v3" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><rect class="a" x="4" y="14" width="40" height="28" rx="5"/><path class="b" d="M4 26h40v3H4z"/><rect class="a" x="19.5" y="22.5" width="9" height="9" rx="2.5"/><rect class="b" x="22" y="25" width="4" height="4" rx="1"/></svg><span class="nav-tab-label">Hire a Vegan</span></a>
+    <div class="mobile-menu-sep"></div>
+    <a href="contribute.html" data-nav="contribute.html" class="active">Contribute</a>
+    <a href="about.html" data-nav="about.html">About</a>
+    <a href="https://instagram.com/brisbaneveg" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg> Instagram</a>
+  </div>
+  <!-- /site-header -->
 <main id="main-content">
 
   <!-- HERO -->
@@ -329,9 +333,8 @@
         <div class="payid-box">
           <div>
             <div class="payid-label">PAYID</div>
-            <div class="payid-value">contribua@example.com.au</div>
+            <div class="payid-value">gdayjulio@gmail.com</div>
           </div>
-          <div class="payid-note" data-i18n="way4.payidNote">Placeholder — real PayID coming soon</div>
         </div>
         <div class="about-text">
           <p data-i18n="way4.p3">Every contribution, big or small, goes straight back into keeping this guide alive and improving.</p>
@@ -371,7 +374,7 @@
       <div class="contact-title" data-i18n="contact.title">Let's talk</div>
       <p class="contact-desc" data-i18n="contact.desc">Have a partnership idea, a correction, or a project you'd like to build? Reach out via Instagram — we'd love to hear from you.</p>
       <a href="https://instagram.com/brisbaneveg" target="_blank" rel="noopener" class="contact-btn">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg>
         @brisbaneveg
       </a>
     </div>
@@ -381,43 +384,39 @@
   <!-- FOOTER (shared, see partials.js) -->
   </main>
 
-<div id="site-footer"></div>
-  <script>document.getElementById('site-footer').outerHTML = renderSiteFooter();</script>
+<!-- site-footer: -->
+  <footer class="footer">
+    <div class="footer-nav">
+      <a href="food.html" data-foot="food.html" style="--c:#ff6b57"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><path class="a" d="M5 24h38c0 10.5-8.5 18-19 18S5 34.5 5 24z"/><path class="a" d="M24 21C16 21 12 15 12 7c8 0 12 6 12 14z"/><path class="b" d="M25 21c0-8 4-14 12-14 0 8-4 14-12 14z"/></svg><span class="footer-nav-label">Eat &amp; Drink</span></a>
+      <a href="community.html" data-foot="community.html" style="--c:#8aa6f0"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><circle class="b" cx="9.5" cy="19" r="5.5"/><path class="b" d="M0 38c0-6 4.4-10 9.5-10S19 32 19 38z"/><circle class="b" cx="38.5" cy="19" r="5.5"/><path class="b" d="M29 38c0-6 4.4-10 9.5-10S48 32 48 38z"/><circle class="a" cx="24" cy="15" r="7.5"/><path class="a" d="M10 42c0-9 6-15 14-15s14 6 14 15z"/></svg><span class="footer-nav-label">Community</span></a>
+      <a href="people.html" data-foot="people.html" style="--c:#f4a8d0"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><circle class="a" cx="19" cy="21" r="8"/><path class="a" d="M3 45c0-10 7-17 16-17s16 7 16 17z"/><path class="b" d="M32 3h12a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3h-3l-4 4v-4h-5a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3z"/></svg><span class="footer-nav-label">People</span></a>
+      <a href="vegan-kit.html" data-foot="vegan-kit.html" style="--c:#4fd68f"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><path d="M16 18v-5a8 8 0 0 1 16 0v5" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><path class="a" d="M8 18h32l3 25H5z"/><path class="b" d="M24 33c-5 0-8-3-8-8 5 0 8 3 8 8z"/><path class="b" d="M24 33c0-5 3-8 8-8 0 5-3 8-8 8z"/><rect class="b" x="23" y="31" width="2" height="8" rx="1"/></svg><span class="footer-nav-label">Vegan Kit</span></a>
+      <a href="vegan-map.html" data-foot="vegan-map.html" style="--c:#6fd6e4"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><path class="a" d="M3 11l14-5 14 5 14-5v31l-14 5-14-5-14 5z"/><path class="b" d="M24 12a7 7 0 0 1 7 7c0 5-7 13-7 13s-7-8-7-13a7 7 0 0 1 7-7z"/><circle class="a" cx="24" cy="19" r="2.6"/></svg><span class="footer-nav-label">Vegan Map</span></a>
+      <a href="vegan-finder.html" data-foot="vegan-finder.html" style="--c:#ffe04d"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><circle cx="20" cy="20" r="13" fill="none" stroke="currentColor" stroke-width="6"/><path d="M30.5 30.5L43 43" stroke="currentColor" stroke-width="7" stroke-linecap="round"/><path class="b" d="M13 27c0-8 5-13 14-13 0 8-5 13-14 13z"/></svg><span class="footer-nav-label">Vegan Finder</span></a>
+      <a href="hire-a-vegan.html" data-foot="hire-a-vegan.html" style="--c:#a98ff2"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><path d="M17 14v-3a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v3" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><rect class="a" x="4" y="14" width="40" height="28" rx="5"/><path class="b" d="M4 26h40v3H4z"/><rect class="a" x="19.5" y="22.5" width="9" height="9" rx="2.5"/><rect class="b" x="22" y="25" width="4" height="4" rx="1"/></svg><span class="footer-nav-label">Hire a Vegan</span></a>
+    </div>
+    <div class="footer-animals">
+      <span>🐄</span><span>🐖</span><span>🐔</span><span>🐑</span><span>🐇</span><span>🐟</span><span>🐝</span><span>🦐</span>
+    </div>
+    <div class="footer-tagline" data-i18n="footer.tagline">A better world for the animals</div>
+    <div class="footer-credit">
+      <span>© 2026 Brisbane Vegan Guide</span>
+      <span class="sep">|</span>
+      <a href="privacy.html" data-i18n="footer.privacy">Privacy Policy</a>
+      <span class="sep">|</span>
+      <a href="site-map.html" id="footerSiteMap">Site map</a>
+      <span class="sep">|</span>
+      <span id="footerVisits" style="display:none;">🐾 <span id="siteVisitCount">···</span> <span id="footerVisitsLabel">views</span></span>
+      <span class="sep" id="footerVisitsSep" style="display:none;">|</span>
+      <span><span data-i18n="footer.created">Created by</span> <a href="https://www.instagram.com/sencientista" target="_blank" rel="noopener">Julio Cesar Prava</a></span>
+    </div>
+  </footer>
+  <!-- /site-footer -->
 
 <script>
 const i18n = {
-  en: {
-    "hero.title": "Contribute",
-    "hero.sub": "Help this project grow",
-    "intro.title": "How you can help",
-    "intro.p1": "Brisbane Vegan Guide is an independent, self-funded project — there's no company or investor behind it, just the time and resources of the people who built it. If this guide has ever helped you find a great meal, discover a new group, or feel a little more at home in Brisbane's vegan community, there are several ways you can help keep it going and growing.",
-    "ways.title": "Ways to contribute",
-    "way1.title": "Partnerships",
-    "way1.p1": "We're open to partnerships with vegan and vegan-friendly businesses, organisations and brands — paid or unpaid. Whether it's a sponsored feature, an ongoing collaboration, or a one-off promotion, we'd love to hear your idea and find a format that works for both sides.",
-    "way2.title": "Share the project",
-    "way2.p1": "One of the easiest ways to help is also completely free: share this guide. Send it to a friend, post it in a group chat, or share it on your socials. Every share spreads information that helps animals — and helps more people find their way to vegan food and community in Brisbane.",
-    "way3.title": "Suggest content or flag an error",
-    "way3.p1": "Brisbane's vegan scene changes fast — new venues open, others close, menus evolve. If you spot outdated or incorrect information, know a venue, group or person we should add, or simply have an idea to make this guide more complete, send us a message. Every correction and suggestion helps keep this resource accurate for everyone who relies on it.",
-    "way4.title": "Help keep the site running",
-    "way4.p1": "Running this project isn't free. Here's an honest look at what it actually takes:",
-    "way4.stat1": "per year, just for the domain",
-    "way4.stat2": "hours of research and organisation before launch",
-    "way4.stat3": "ongoing hours to keep every listing accurate",
-    "way4.p2": "If you'd like to help cover these costs, you can send a donation via PayID:",
-    "way4.payidNote": "Placeholder — real PayID coming soon",
-    "way4.p3": "Every contribution, big or small, goes straight back into keeping this guide alive and improving.",
-    "way5.title": "Got a digital or graphic project in mind?",
-    "way5.p1": "Beyond running this guide, we also take on design and development work — websites, branding, illustration and more. If you have a project you'd like to bring to life, get in touch and let's talk about how we can help.",
-    "way6.title": "Other ways to help",
-    "way6.p1": "You don't need to donate directly to make a difference. Hiring a vegan professional through our Hire a Vegan page supports the community directly, and donating to vegan advocacy groups, animal sanctuaries or animal-ethics research organisations helps the wider movement grow. Every bit of support counts, wherever you choose to give it.",
-    "way6.cta": "Visit Hire a Vegan",
-    "contact.title": "Let's talk",
-    "contact.desc": "Have a partnership idea, a correction, or a project you'd like to build? Reach out via Instagram — we'd love to hear from you.",
-    "footer.privacy": "Política de Privacidade",
-    "footer.tagline": "A better world for the animals.",
-    "footer.created": "Created by"
-  },
   pt: {
+    "meta.desc": "Apoie o Brisbane Vegan Guide — compartilhe o projeto, sugira conteúdo, faça uma parceria ou ajude a manter este guia independente no ar.",
     "hero.title": "Contribua",
     "hero.sub": "Ajude este projeto a crescer",
     "intro.title": "Como você pode ajudar",
@@ -435,36 +434,26 @@ const i18n = {
     "way4.stat2": "horas de pesquisa e organização antes do lançamento",
     "way4.stat3": "horas contínuas para manter cada informação atualizada",
     "way4.p2": "Se quiser ajudar a cobrir esses custos, você pode fazer uma doação via PayID:",
-    "way4.payidNote": "Exemplo — PayID real em breve",
     "way4.p3": "Toda contribuição, grande ou pequena, volta diretamente para manter este guia vivo e em constante melhoria.",
     "way5.title": "Tem um projeto digital ou gráfico em mente?",
     "way5.p1": "Além de manter este guia, também aceitamos trabalhos de design e desenvolvimento — sites, identidade visual, ilustração e muito mais. Se você tem um projeto que gostaria de tirar do papel, entre em contato e vamos conversar sobre como podemos ajudar.",
     "way6.title": "Outras formas de ajudar",
-    "way6.p1": "Você não precisa doar diretamente para fazer diferença. Contratar um profissional vegano pela nossa página Hire a Vegan apoia a comunidade diretamente, e doar para grupos de ativismo vegano, santuários de animais ou organizações de pesquisa em ética animal ajuda o movimento a crescer como um todo. Todo apoio conta, seja qual for a forma escolhida.",
-    "way6.cta": "Visitar Hire a Vegan",
+    "way6.p1": "Você não precisa doar diretamente para fazer diferença. Contratar um profissional vegano pela nossa página Contrate um Vegano apoia a comunidade diretamente, e doar para grupos de ativismo vegano, santuários de animais ou organizações de pesquisa em ética animal ajuda o movimento a crescer como um todo. Todo apoio conta, seja qual for a forma escolhida.",
+    "way6.cta": "Visitar o Contrate um Vegano",
     "contact.title": "Vamos conversar",
     "contact.desc": "Tem uma ideia de parceria, uma correção ou um projeto que quer tirar do papel? Fale com a gente pelo Instagram — vamos adorar ouvir você.",
     "footer.privacy": "Política de Privacidade",
-    "footer.tagline": "Um mundo melhor para os animais.",
+    "footer.tagline": "Um mundo melhor para os animais",
     "footer.created": "Criado por"
   }
 };
 
 let currentLang = "en";
 function toggleLang() {
-  currentLang = currentLang === "en" ? "pt" : "en";
-  document.getElementById("langBtn").textContent = currentLang === "en" ? "PT" : "EN";
-  document.querySelectorAll("[data-i18n]").forEach(el => {
-    const key = el.getAttribute("data-i18n");
-    if (i18n[currentLang][key]) el.textContent = i18n[currentLang][key];
-  });
+  currentLang = siteSwitchPageLang(i18n, currentLang);
 }
 
-// ── SCROLL REVEAL ──
-const obs = new IntersectionObserver((entries) => {
-  entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
-}, { threshold: 0.08 });
-document.querySelectorAll('.anim').forEach(el => obs.observe(el));
+siteRevealOnScroll('.anim', 0.08);
 
 </script>
 </body>

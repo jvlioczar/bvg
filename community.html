@@ -1,69 +1,46 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="community">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Vegan Community Groups in Brisbane | Brisbane Vegan Guide</title>
-<meta name="description" content="Vegan community groups, activism collectives, and animal sanctuaries in Brisbane and surrounds - find your people and get involved.">
+<meta name="description" content="Vegan community groups, activism collectives, and animal sanctuaries in Brisbane and surrounds — find your people and get involved.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Brisbane Vegan Guide">
 <meta property="og:title" content="Vegan Community Groups in Brisbane | Brisbane Vegan Guide">
-<meta property="og:description" content="Vegan community groups, activism collectives, and animal sanctuaries in Brisbane and surrounds - find your people and get involved.">
+<meta property="og:description" content="Vegan community groups, activism collectives, and animal sanctuaries in Brisbane and surrounds — find your people and get involved.">
 <meta property="og:url" content="https://brisbaneveganguide.com/community.html">
 <meta property="og:image" content="https://brisbaneveganguide.com/images/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Brisbane Vegan Guide - illustrated map of Brisbane">
 <meta property="og:locale" content="en_AU">
+<meta property="og:locale:alternate" content="pt_BR">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Vegan Community Groups in Brisbane | Brisbane Vegan Guide">
-<meta name="twitter:description" content="Vegan community groups, activism collectives, and animal sanctuaries in Brisbane and surrounds - find your people and get involved.">
+<meta name="twitter:description" content="Vegan community groups, activism collectives, and animal sanctuaries in Brisbane and surrounds — find your people and get involved.">
 <meta name="twitter:image" content="https://brisbaneveganguide.com/images/og-image.png">
 <link rel="canonical" href="https://brisbaneveganguide.com/community.html">
+<link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/community.html">
+<link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/community.html">
+<link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/community.html">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="theme-color" content="#1f2d1a">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=BBH+Hegarty&family=Archivo+Black&family=Cabin:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/bbh-hegarty.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/cabin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="common.css">
 <link rel="icon" type="image/svg+xml" href="icon-bvg.svg">
 <script src="partials.js"></script>
 <style>
   a, .social-btn, .filter-btn {
-    cursor: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'><g transform='translate(4,2) rotate(45 12 14)'><path d='M12 0C6.5 0 2 4.5 2 10c0 7.5 10 18 10 18s10-10.5 10-18C22 4.5 17.5 0 12 0z' fill='%23ff5e4a'/></g></svg>") 6 26, pointer;
+    cursor: var(--cur-link);
   }
 
   /* ── PAGE HEADER ── */
   .page-header {
     max-width: 1100px; margin: 0 auto;
     padding: 90px 40px 0;
-  }
-  .page-num {
-    font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;
-    font-size: 64px; font-weight: 700;
-    color: rgba(var(--ink-rgb), 0.06); line-height: 1;
-    margin-bottom: -10px;
-  }
-  .page-title {
-    font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;
-    font-size: clamp(32px, 5vw, 48px);
-    font-weight: 700; color: var(--forest);
-    letter-spacing: -1.5px; margin-bottom: 4px;
-  }
-  .page-tagline {
-    font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;
-    font-size: 14px; font-weight: 400;
-    color: var(--sage); letter-spacing: 0.5px;
-    margin-bottom: 8px;
-  }
-  .page-desc {
-    font-size: 15px; line-height: 1.7;
-    color: var(--text-light); max-width: 600px;
-  }
-  .page-count {
-    margin-top: 10px;
-    font-size: 13px; color: var(--sage); font-weight: 500;
   }
   .page-count span {
     font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase; font-weight: 700;
@@ -77,29 +54,6 @@
     display: flex; align-items: center; gap: 10px;
     flex-wrap: wrap;
   }
-  .filters-label {
-    font-size: 11px; font-weight: 600;
-    color: var(--sage); letter-spacing: 0.8px;
-    text-transform: uppercase; margin-right: 4px;
-  }
-  .filter-btn {
-    padding: 7px 18px;
-    border: none;
-    border-radius: 24px;
-    background: white;
-    font-family: 'Cabin', sans-serif;
-    font-size: 12px; font-weight: 600;
-    color: var(--text-light);
-    transition: all 0.25s;
-    white-space: nowrap;
-  }
-  .filter-btn:hover {
-     color: var(--forest);
-  }
-  .filter-btn.active {
-    background: var(--forest); color: var(--cream);
-    
-  }
 
   /* ── RESULTS ── */
   .results-info {
@@ -109,15 +63,6 @@
   }
 
   /* ── CARDS ── */
-  .cards-section {
-    max-width: 1100px; margin: 16px auto 0;
-    padding: 0 40px 60px;
-  }
-  .cards-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-    gap: 18px;
-  }
   .card {
     background: white; border-radius: 14px;
     padding: 22px;
@@ -144,10 +89,6 @@
   }
   .card:hover::before { transform: scaleX(1); }
 
-  .card-top {
-    display: flex; align-items: flex-start; justify-content: space-between;
-    margin-bottom: 6px;
-  }
   .card-avatar {
     width: 64px; height: 64px; border-radius: 50%;
     background: linear-gradient(135deg, var(--leaf-light), var(--teal));
@@ -160,15 +101,6 @@
     
   }
   .card-avatar img { width: 100%; height: 100%; object-fit: cover; }
-  .card-logo {
-    width: 64px; height: 64px;
-    border-radius: 50%;
-    overflow: hidden;
-    flex-shrink: 0;
-    border: none;
-    background: white;
-  }
-  .card-logo img { width: 100%; height: 100%; object-fit: cover; display: block; }
   .card-category-badge {
     padding: 3px 10px;
     border-radius: 20px;
@@ -191,14 +123,6 @@
     font-size: 18px; font-weight: 700;
     color: var(--forest); margin-bottom: 2px;
   }
-  .card-location {
-    font-size: 12px; color: var(--sage); margin-bottom: 8px;
-  }
-  .card-desc {
-    font-size: 13px; line-height: 1.6;
-    color: var(--text-light); margin-bottom: 12px;
-    flex-grow: 1;
-  }
   .card-tags { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 12px; }
   .tag {
     padding: 3px 10px;
@@ -211,37 +135,8 @@
     display: flex; align-items: center; gap: 8px;
     align-self: flex-start;
   }
-  .social-btn {
-    display: inline-flex; align-items: center; justify-content: center;
-    width: 34px; height: 34px;
-    background: rgba(var(--ink-rgb), 0.06); color: var(--forest);
-    border-radius: 50%;
-    transition: all 0.25s ease;
-  }
-  .social-btn:hover {
-    background: var(--forest); color: var(--cream);
-    transform: translateY(-2px);
-    box-shadow: 4px 4px 0 var(--ink);
-  }
-  .social-btn svg { width: 16px; height: 16px; }
 
-  /* ── NO RESULTS ── */
-  .no-results {
-    text-align: center; padding: 60px 20px; color: var(--sage);
-  }
-  .no-results-text {
-    font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;
-    font-size: 20px; font-weight: 700; color: var(--forest);
-    margin-bottom: 6px;
-  }
-  .no-results-sub { font-size: 14px; }
-
-  @keyframes cardIn {
-    from { opacity: 0; transform: translateY(16px); }
-    to { opacity: 1; transform: translateY(0); }
-  }
-
-  @media (max-width: 768px) {
+@media (max-width: 768px) {
     .page-header { padding: 80px 20px 0; }
     .filters-bar { padding: 0 20px; }
     .results-info { padding: 0 20px; }
@@ -250,13 +145,68 @@
     .card { padding: 18px; }
   }
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","@id":"https://brisbaneveganguide.com/community.html#webpage","url":"https://brisbaneveganguide.com/community.html","name":"Vegan Community Groups in Brisbane | Brisbane Vegan Guide","description":"Vegan community groups, activism collectives, and animal sanctuaries in Brisbane and surrounds - find your people and get involved.","inLanguage":["en","pt"],"isPartOf":{"@id":"https://brisbaneveganguide.com/#website"},"publisher":{"@type":"Organization","@id":"https://brisbaneveganguide.com/#organization","name":"Brisbane Vegan Guide","url":"https://brisbaneveganguide.com/"},"breadcrumb":{"@id":"https://brisbaneveganguide.com/community.html#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://brisbaneveganguide.com/community.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://brisbaneveganguide.com/"},{"@type":"ListItem","position":2,"name":"Community","item":"https://brisbaneveganguide.com/community.html"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","@id":"https://brisbaneveganguide.com/community.html#webpage","url":"https://brisbaneveganguide.com/community.html","name":"Vegan Community Groups in Brisbane | Brisbane Vegan Guide","description":"Vegan community groups, activism collectives, and animal sanctuaries in Brisbane and surrounds — find your people and get involved.","inLanguage":"en","isPartOf":{"@id":"https://brisbaneveganguide.com/#website"},"publisher":{"@type":"Organization","@id":"https://brisbaneveganguide.com/#organization","name":"Brisbane Vegan Guide","url":"https://brisbaneveganguide.com/"},"breadcrumb":{"@id":"https://brisbaneveganguide.com/community.html#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://brisbaneveganguide.com/community.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://brisbaneveganguide.com/"},{"@type":"ListItem","position":2,"name":"Community","item":"https://brisbaneveganguide.com/community.html"}]}]}</script>
 </head>
 <body>
 
   <!-- NAV (shared header, see partials.js) -->
-  <div id="site-header"></div>
-  <script>document.getElementById('site-header').outerHTML = renderSiteHeader('community.html');</script>
+  <!-- site-header:community.html -->
+  <a href="#main-content" class="skip-link" id="skipLink">Skip to content</a>
+  <header class="nav" id="navbar">
+    <div class="nav-top">
+      <a href="/" class="nav-logo" aria-label="Brisbane Vegan Guide, home">
+        <img class="logo-pin" src="icon-bvg.svg" width="20" height="28" alt="">
+        <span class="logo-word">B</span><span class="logo-collapse">risbane</span><span class="logo-space"> </span><span class="logo-word">V</span><span class="logo-collapse">egan</span><span class="logo-space"> </span><span class="logo-word">G</span><span class="logo-collapse">uide</span>
+      </a>
+      <div class="nav-search" role="search">
+        <svg class="nav-search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg>
+        <input class="nav-search-input" id="siteSearch" type="search" autocomplete="off" spellcheck="false" placeholder="Search venues, people, answers…" aria-label="Search the site" role="combobox" aria-autocomplete="list" aria-controls="siteSearchPanel" aria-expanded="false">
+        <span class="nav-search-key" aria-hidden="true">/</span>
+        <button type="button" class="nav-search-clear" aria-label="Clear search"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13"/></svg></button>
+        <div class="search-panel" id="siteSearchPanel" role="listbox"></div>
+      </div>
+      <div class="nav-right">
+        <div class="nav-meta">
+          <a href="contribute.html" data-nav="contribute.html">Contribute</a>
+          <a href="about.html" data-nav="about.html">About</a>
+          <a href="https://instagram.com/brisbaneveg" target="_blank" rel="noopener" title="Instagram" aria-label="Instagram" style="display:inline-flex;align-items:center;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a>
+        </div>
+        <button class="lang-btn" id="langBtn" onclick="bvgSwitchLang()" aria-label="Switch language (EN/PT)">PT</button>
+        <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Menu" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+    <nav class="nav-tabs" aria-label="Sections">
+      <a href="food.html" class="nav-tab" data-nav="food.html" title="Eat &amp; Drink" aria-label="Eat &amp; Drink" style="--c:#ff6b57"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><path class="a" d="M5 24h38c0 10.5-8.5 18-19 18S5 34.5 5 24z"/><path class="a" d="M24 21C16 21 12 15 12 7c8 0 12 6 12 14z"/><path class="b" d="M25 21c0-8 4-14 12-14 0 8-4 14-12 14z"/></svg><span class="nav-tab-label">Eat &amp; Drink</span></a>
+      <a href="community.html" class="nav-tab active" data-nav="community.html" title="Community" aria-label="Community" style="--c:#8aa6f0" aria-current="page"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><circle class="b" cx="9.5" cy="19" r="5.5"/><path class="b" d="M0 38c0-6 4.4-10 9.5-10S19 32 19 38z"/><circle class="b" cx="38.5" cy="19" r="5.5"/><path class="b" d="M29 38c0-6 4.4-10 9.5-10S48 32 48 38z"/><circle class="a" cx="24" cy="15" r="7.5"/><path class="a" d="M10 42c0-9 6-15 14-15s14 6 14 15z"/></svg><span class="nav-tab-label">Community</span></a>
+      <a href="people.html" class="nav-tab" data-nav="people.html" title="People" aria-label="People" style="--c:#f4a8d0"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><circle class="a" cx="19" cy="21" r="8"/><path class="a" d="M3 45c0-10 7-17 16-17s16 7 16 17z"/><path class="b" d="M32 3h12a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3h-3l-4 4v-4h-5a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3z"/></svg><span class="nav-tab-label">People</span></a>
+      <a href="vegan-kit.html" class="nav-tab" data-nav="vegan-kit.html" title="Vegan Kit" aria-label="Vegan Kit" style="--c:#4fd68f"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><path d="M16 18v-5a8 8 0 0 1 16 0v5" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><path class="a" d="M8 18h32l3 25H5z"/><path class="b" d="M24 33c-5 0-8-3-8-8 5 0 8 3 8 8z"/><path class="b" d="M24 33c0-5 3-8 8-8 0 5-3 8-8 8z"/><rect class="b" x="23" y="31" width="2" height="8" rx="1"/></svg><span class="nav-tab-label">Vegan Kit</span></a>
+      <a href="vegan-map.html" class="nav-tab" data-nav="vegan-map.html" title="Vegan Map" aria-label="Vegan Map" style="--c:#6fd6e4"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><path class="a" d="M3 11l14-5 14 5 14-5v31l-14 5-14-5-14 5z"/><path class="b" d="M24 12a7 7 0 0 1 7 7c0 5-7 13-7 13s-7-8-7-13a7 7 0 0 1 7-7z"/><circle class="a" cx="24" cy="19" r="2.6"/></svg><span class="nav-tab-label">Vegan Map</span></a>
+      <a href="vegan-finder.html" class="nav-tab" data-nav="vegan-finder.html" title="Vegan Finder" aria-label="Vegan Finder" style="--c:#ffe04d"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><circle cx="20" cy="20" r="13" fill="none" stroke="currentColor" stroke-width="6"/><path d="M30.5 30.5L43 43" stroke="currentColor" stroke-width="7" stroke-linecap="round"/><path class="b" d="M13 27c0-8 5-13 14-13 0 8-5 13-14 13z"/></svg><span class="nav-tab-label">Vegan Finder</span></a>
+      <a href="hire-a-vegan.html" class="nav-tab" data-nav="hire-a-vegan.html" title="Hire a Vegan" aria-label="Hire a Vegan" style="--c:#a98ff2"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><path d="M17 14v-3a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v3" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><rect class="a" x="4" y="14" width="40" height="28" rx="5"/><path class="b" d="M4 26h40v3H4z"/><rect class="a" x="19.5" y="22.5" width="9" height="9" rx="2.5"/><rect class="b" x="22" y="25" width="4" height="4" rx="1"/></svg><span class="nav-tab-label">Hire a Vegan</span></a>
+    </nav>
+  </header>
+  <div class="nav-overlay" id="navOverlay" onclick="toggleMenu()"></div>
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="nav-search" role="search">
+        <svg class="nav-search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg>
+        <input class="nav-search-input" id="siteSearchMobile" type="search" autocomplete="off" spellcheck="false" placeholder="Search venues, people, answers…" aria-label="Search the site" role="combobox" aria-autocomplete="list" aria-controls="siteSearchMobilePanel" aria-expanded="false">
+        <span class="nav-search-key" aria-hidden="true">/</span>
+        <button type="button" class="nav-search-clear" aria-label="Clear search"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13"/></svg></button>
+        <div class="search-panel" id="siteSearchMobilePanel" role="listbox"></div>
+      </div>
+    <a href="food.html" class="mm-tab" data-nav="food.html" style="--c:#ff6b57"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><path class="a" d="M5 24h38c0 10.5-8.5 18-19 18S5 34.5 5 24z"/><path class="a" d="M24 21C16 21 12 15 12 7c8 0 12 6 12 14z"/><path class="b" d="M25 21c0-8 4-14 12-14 0 8-4 14-12 14z"/></svg><span class="nav-tab-label">Eat &amp; Drink</span></a>
+    <a href="community.html" class="mm-tab active" data-nav="community.html" style="--c:#8aa6f0"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><circle class="b" cx="9.5" cy="19" r="5.5"/><path class="b" d="M0 38c0-6 4.4-10 9.5-10S19 32 19 38z"/><circle class="b" cx="38.5" cy="19" r="5.5"/><path class="b" d="M29 38c0-6 4.4-10 9.5-10S48 32 48 38z"/><circle class="a" cx="24" cy="15" r="7.5"/><path class="a" d="M10 42c0-9 6-15 14-15s14 6 14 15z"/></svg><span class="nav-tab-label">Community</span></a>
+    <a href="people.html" class="mm-tab" data-nav="people.html" style="--c:#f4a8d0"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><circle class="a" cx="19" cy="21" r="8"/><path class="a" d="M3 45c0-10 7-17 16-17s16 7 16 17z"/><path class="b" d="M32 3h12a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3h-3l-4 4v-4h-5a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3z"/></svg><span class="nav-tab-label">People</span></a>
+    <a href="vegan-kit.html" class="mm-tab" data-nav="vegan-kit.html" style="--c:#4fd68f"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><path d="M16 18v-5a8 8 0 0 1 16 0v5" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><path class="a" d="M8 18h32l3 25H5z"/><path class="b" d="M24 33c-5 0-8-3-8-8 5 0 8 3 8 8z"/><path class="b" d="M24 33c0-5 3-8 8-8 0 5-3 8-8 8z"/><rect class="b" x="23" y="31" width="2" height="8" rx="1"/></svg><span class="nav-tab-label">Vegan Kit</span></a>
+    <a href="vegan-map.html" class="mm-tab" data-nav="vegan-map.html" style="--c:#6fd6e4"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><path class="a" d="M3 11l14-5 14 5 14-5v31l-14 5-14-5-14 5z"/><path class="b" d="M24 12a7 7 0 0 1 7 7c0 5-7 13-7 13s-7-8-7-13a7 7 0 0 1 7-7z"/><circle class="a" cx="24" cy="19" r="2.6"/></svg><span class="nav-tab-label">Vegan Map</span></a>
+    <a href="vegan-finder.html" class="mm-tab" data-nav="vegan-finder.html" style="--c:#ffe04d"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><circle cx="20" cy="20" r="13" fill="none" stroke="currentColor" stroke-width="6"/><path d="M30.5 30.5L43 43" stroke="currentColor" stroke-width="7" stroke-linecap="round"/><path class="b" d="M13 27c0-8 5-13 14-13 0 8-5 13-14 13z"/></svg><span class="nav-tab-label">Vegan Finder</span></a>
+    <a href="hire-a-vegan.html" class="mm-tab" data-nav="hire-a-vegan.html" style="--c:#a98ff2"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><path d="M17 14v-3a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v3" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><rect class="a" x="4" y="14" width="40" height="28" rx="5"/><path class="b" d="M4 26h40v3H4z"/><rect class="a" x="19.5" y="22.5" width="9" height="9" rx="2.5"/><rect class="b" x="22" y="25" width="4" height="4" rx="1"/></svg><span class="nav-tab-label">Hire a Vegan</span></a>
+    <div class="mobile-menu-sep"></div>
+    <a href="contribute.html" data-nav="contribute.html">Contribute</a>
+    <a href="about.html" data-nav="about.html">About</a>
+    <a href="https://instagram.com/brisbaneveg" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg> Instagram</a>
+  </div>
+  <!-- /site-header -->
 <main id="main-content">
   <div class="page-header">
     <h1 class="page-title" data-i18n="page.title">Community</h1>
@@ -267,12 +217,12 @@
 
   <!-- FILTERS -->
   <div class="filters-bar">
-    <span class="filters-label" data-i18n="filters.label">Sort & Filter</span>
-    <button class="filter-btn active" data-filter="all" onclick="setFilter('all')" data-i18n="filter.all">A → Z</button>
-    <button class="filter-btn" data-filter="Activism" onclick="setFilter('Activism')">Activism</button>
-    <button class="filter-btn" data-filter="Guide" onclick="setFilter('Guide')">Guide</button>
-    <button class="filter-btn" data-filter="Meeting" onclick="setFilter('Meeting')">Meeting</button>
-    <button class="filter-btn" data-filter="Sanctuary" onclick="setFilter('Sanctuary')">Sanctuary</button>
+    <span class="filters-label" data-i18n="filters.label">Filter</span>
+    <button class="filter-btn active" data-filter="all" onclick="setFilter('all')" data-i18n="filter.all">All</button>
+    <button class="filter-btn" data-filter="Activism" onclick="setFilter('Activism')" data-i18n="filter.activism">Activism</button>
+    <button class="filter-btn" data-filter="Guide" onclick="setFilter('Guide')" data-i18n="filter.guide">Guide</button>
+    <button class="filter-btn" data-filter="Meeting" onclick="setFilter('Meeting')" data-i18n="filter.meeting">Social &amp; Events</button>
+    <button class="filter-btn" data-filter="Sanctuary" onclick="setFilter('Sanctuary')" data-i18n="filter.sanctuary">Sanctuary</button>
   </div>
 
   <!-- RESULTS -->
@@ -280,7 +230,278 @@
 
   <!-- CARDS -->
   <div class="cards-section">
-    <div class="cards-grid" id="cardsGrid"></div>
+    <div class="cards-grid" id="cardsGrid"><!-- built --><div class="card" style="animation-delay:0s">
+      <div class="card-top">
+        <div class="card-logo"><img src="images/thumbs/logo_a4a_community.jpg" alt="Action for Animals Community logo" width="64" height="64" onerror="siteThumbFailed(this)||(this.parentNode.className='card-avatar',this.replaceWith('AC'))"></div>
+        <span class="card-category-badge badge-activism">Activism</span>
+      </div>
+      <div class="card-type">Activism · Community</div>
+      <div class="card-name">Action for Animals Community</div>
+      <div class="card-location">Brisbane, QLD</div>
+      <div class="card-desc">Grassroots animal rights community organising peaceful protests, outreach events, and awareness campaigns across Brisbane.</div>
+      <div class="card-tags"><span class="tag">Activism</span><span class="tag">Animal Rights</span><span class="tag">Community</span><span class="tag">Outreach</span></div>
+      <div class="card-socials"><a href="https://a4acommunity.org" target="_blank" rel="noopener" class="social-btn" title="Website" aria-label="Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a href="https://www.instagram.com/A4ACommunity/" target="_blank" rel="noopener" class="social-btn" title="Instagram" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a href="https://www.facebook.com/A4ACommunity" target="_blank" rel="noopener" class="social-btn" title="Facebook" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a></div>
+    </div>
+  
+    <div class="card" style="animation-delay:0.04s">
+      <div class="card-top">
+        <div class="card-logo"><img src="images/thumbs/logo_bris_vegan.jpg" alt="Bris Vegan logo" width="64" height="64" onerror="siteThumbFailed(this)||(this.parentNode.className='card-avatar',this.replaceWith('BV'))"></div>
+        <span class="card-category-badge badge-guide">Guide</span>
+      </div>
+      <div class="card-type">Guide · Directory</div>
+      <div class="card-name">Bris Vegan</div>
+      <div class="card-location">Brisbane, QLD</div>
+      <div class="card-desc">An online directory and blog of Brisbane's best vegan food — restaurants to browse by category, with details, photos and local roundups such as the best southside vegan spots.</div>
+      <div class="card-tags"><span class="tag">Guide</span><span class="tag">Directory</span><span class="tag">Restaurants</span><span class="tag">Blog</span></div>
+      <div class="card-socials"><a href="https://brisvegan.com" target="_blank" rel="noopener" class="social-btn" title="Website" aria-label="Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a></div>
+    </div>
+  
+    <div class="card" style="animation-delay:0.08s">
+      <div class="card-top">
+        <div class="card-logo"><img src="images/thumbs/logo_brisbane_animal_save.jpg" alt="Brisbane Animal Save logo" width="64" height="64" onerror="siteThumbFailed(this)||(this.parentNode.className='card-avatar',this.replaceWith('BS'))"></div>
+        <span class="card-category-badge badge-activism">Activism</span>
+      </div>
+      <div class="card-type">Activism · Vigils</div>
+      <div class="card-name">Brisbane Animal Save</div>
+      <div class="card-location">Brisbane, QLD</div>
+      <div class="card-desc">Part of The Save Movement — bearing witness at slaughterhouses, hosting vigils, and raising awareness through peaceful direct action.</div>
+      <div class="card-tags"><span class="tag">Activism</span><span class="tag">Vigils</span><span class="tag">Save Movement</span><span class="tag">Direct Action</span></div>
+      <div class="card-socials"><a href="https://animalkind.org.au/campaigns/join-brisbane-animal-save" target="_blank" rel="noopener" class="social-btn" title="Website" aria-label="Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a href="https://www.instagram.com/brisbaneanimalsave" target="_blank" rel="noopener" class="social-btn" title="Instagram" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a href="https://www.facebook.com/brisbaneanimalsave" target="_blank" rel="noopener" class="social-btn" title="Facebook" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a></div>
+    </div>
+  
+    <div class="card" style="animation-delay:0.12s">
+      <div class="card-top">
+        <div class="card-avatar">BA</div>
+        <span class="card-category-badge badge-meeting">Social & Events</span>
+      </div>
+      <div class="card-type">Social · Outdoors</div>
+      <div class="card-name">Brisbane Outdoor Vegan Adventurers</div>
+      <div class="card-location">Brisbane, QLD</div>
+      <div class="card-desc">A Facebook community for vegans who love getting outdoors together — bushwalks, hikes, and outdoor meetups around Brisbane and beyond.</div>
+      <div class="card-tags"><span class="tag">Outdoors</span><span class="tag">Hiking</span><span class="tag">Social</span><span class="tag">Community</span></div>
+      <div class="card-socials"><a href="https://www.facebook.com/groups/996272104387814" target="_blank" rel="noopener" class="social-btn" title="Facebook" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a></div>
+    </div>
+  
+    <div class="card" style="animation-delay:0.16s">
+      <div class="card-top">
+        <div class="card-avatar">BH</div>
+        <span class="card-category-badge badge-meeting">Social & Events</span>
+      </div>
+      <div class="card-type">Community · Housing</div>
+      <div class="card-name">Brisbane Veg Share Houses</div>
+      <div class="card-location">Brisbane, QLD</div>
+      <div class="card-desc">A Facebook group connecting vegetarians and vegans in Brisbane looking for share houses or housemates who share their values.</div>
+      <div class="card-tags"><span class="tag">Housing</span><span class="tag">Share House</span><span class="tag">Community</span></div>
+      <div class="card-socials"><a href="https://www.facebook.com/groups/311901178996928" target="_blank" rel="noopener" class="social-btn" title="Facebook" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a></div>
+    </div>
+  
+    <div class="card" style="animation-delay:0.2s">
+      <div class="card-top">
+        <div class="card-logo"><img src="images/thumbs/logo_brisbane_vegan_expo.jpg" alt="Brisbane Vegan Expo logo" width="64" height="64" loading="lazy" onerror="siteThumbFailed(this)||(this.parentNode.className='card-avatar',this.replaceWith('BE'))"></div>
+        <span class="card-category-badge badge-meeting">Social & Events</span>
+      </div>
+      <div class="card-type">Event · Expo (2019–2025)</div>
+      <div class="card-name">Brisbane Vegan Expo</div>
+      <div class="card-location">Brisbane, QLD</div>
+      <div class="card-desc">A vegan expo that ran from 2019 to 2025, showcasing plant-based food vendors, ethical brands, speakers, cooking demos, and community stalls. The August 2025 edition was announced as the final one.</div>
+      <div class="card-tags"><span class="tag">Social & Events</span><span class="tag">Expo</span><span class="tag">2019–2025</span><span class="tag">Food</span></div>
+      <div class="card-socials"><a href="https://www.instagram.com/brisbaneveganexpo" target="_blank" rel="noopener" class="social-btn" title="Instagram" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a></div>
+    </div>
+  
+    <div class="card" style="animation-delay:0.24s">
+      <div class="card-top">
+        <div class="card-logo"><img src="images/thumbs/logo_brisbane_vegan_guide.jpg" alt="Brisbane Vegan Guide logo" width="64" height="64" loading="lazy" onerror="siteThumbFailed(this)||(this.parentNode.className='card-avatar',this.replaceWith('BG'))"></div>
+        <span class="card-category-badge badge-guide">Guide</span>
+      </div>
+      <div class="card-type">Guide · Directory</div>
+      <div class="card-name">Brisbane Vegan Guide</div>
+      <div class="card-location">Brisbane, QLD</div>
+      <div class="card-desc">A comprehensive bilingual guide to vegan living in Brisbane and surrounds — restaurants, groups, people, and resources all in one place.</div>
+      <div class="card-tags"><span class="tag">Guide</span><span class="tag">Directory</span><span class="tag">Bilingual</span><span class="tag">Resource</span></div>
+      <div class="card-socials"><a href="https://brisbaneveganguide.com" target="_blank" rel="noopener" class="social-btn" title="Website" aria-label="Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a href="https://instagram.com/brisbaneveg" target="_blank" rel="noopener" class="social-btn" title="Instagram" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a></div>
+    </div>
+  
+    <div class="card" style="animation-delay:0.28s">
+      <div class="card-top">
+        <div class="card-logo"><img src="images/thumbs/logo_brisbane_vegan_meetup.jpg" alt="Brisbane Vegan Meetup logo" width="64" height="64" loading="lazy" onerror="siteThumbFailed(this)||(this.parentNode.className='card-avatar',this.replaceWith('BM'))"></div>
+        <span class="card-category-badge badge-meeting">Social & Events</span>
+      </div>
+      <div class="card-type">Meetup · Community</div>
+      <div class="card-name">Brisbane Vegan Meetup</div>
+      <div class="card-location">Brisbane, QLD</div>
+      <div class="card-desc">A long-running vegan meetup group in Brisbane — organising regular dinners, potlucks, and social events for vegans to connect over food.</div>
+      <div class="card-tags"><span class="tag">Meetup</span><span class="tag">Social</span><span class="tag">Food</span><span class="tag">Community</span></div>
+      <div class="card-socials"><a href="https://www.instagram.com/brisveganmeetup" target="_blank" rel="noopener" class="social-btn" title="Instagram" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a href="https://www.facebook.com/brisveganmeetup" target="_blank" rel="noopener" class="social-btn" title="Facebook" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a href="https://www.meetup.com/brisveganmeetup" target="_blank" rel="noopener" class="social-btn" title="Meetup" aria-label="Meetup"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></a></div>
+    </div>
+  
+    <div class="card" style="animation-delay:0.32s">
+      <div class="card-top">
+        <div class="card-logo"><img src="images/thumbs/logo_brisbane_veg_run_club.jpg" alt="Brisbane Vegan Run Club logo" width="64" height="64" loading="lazy" onerror="siteThumbFailed(this)||(this.parentNode.className='card-avatar',this.replaceWith('BC'))"></div>
+        <span class="card-category-badge badge-meeting">Social & Events</span>
+      </div>
+      <div class="card-type">Sports · Community</div>
+      <div class="card-name">Brisbane Vegan Run Club</div>
+      <div class="card-location">Brisbane, QLD</div>
+      <div class="card-desc">A social running group for vegans and vegan-curious — weekly runs across Brisbane followed by plant-based brunch or coffee.</div>
+      <div class="card-tags"><span class="tag">Social & Events</span><span class="tag">Sports</span><span class="tag">Running</span></div>
+      <div class="card-socials"><a href="https://www.instagram.com/brisbaneveganrunclub" target="_blank" rel="noopener" class="social-btn" title="Instagram" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a href="https://www.facebook.com/groups/595204892883235" target="_blank" rel="noopener" class="social-btn" title="Facebook" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a></div>
+    </div>
+  
+    <div class="card" style="animation-delay:0.36s">
+      <div class="card-top">
+        <div class="card-avatar">BV</div>
+        <span class="card-category-badge badge-meeting">Social & Events</span>
+      </div>
+      <div class="card-type">Community · Facebook Group</div>
+      <div class="card-name">Brisbane Vegans</div>
+      <div class="card-location">Brisbane, QLD</div>
+      <div class="card-desc">A general Facebook community for Brisbane-based vegans to connect, share tips, and ask questions.</div>
+      <div class="card-tags"><span class="tag">Community</span><span class="tag">Facebook Group</span><span class="tag">Social</span></div>
+      <div class="card-socials"><a href="https://www.facebook.com/groups/406090929485523" target="_blank" rel="noopener" class="social-btn" title="Facebook" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a></div>
+    </div>
+  
+    <div class="card" style="animation-delay:0.4s">
+      <div class="card-top">
+        <div class="card-logo"><img src="images/thumbs/logo_brisbane_vegans_unite.jpg" alt="Brisbane Vegans Unite logo" width="64" height="64" loading="lazy" onerror="siteThumbFailed(this)||(this.parentNode.className='card-avatar',this.replaceWith('BU'))"></div>
+        <span class="card-category-badge badge-meeting">Social & Events</span>
+      </div>
+      <div class="card-type">Community · Facebook Group</div>
+      <div class="card-name">Brisbane Vegans Unite</div>
+      <div class="card-location">Brisbane, QLD</div>
+      <div class="card-desc">Another active Facebook community bringing Brisbane vegans together to share recommendations, events, and support.</div>
+      <div class="card-tags"><span class="tag">Community</span><span class="tag">Facebook Group</span><span class="tag">Social</span></div>
+      <div class="card-socials"><a href="https://www.facebook.com/groups/448844741870566" target="_blank" rel="noopener" class="social-btn" title="Facebook" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a></div>
+    </div>
+  
+    <div class="card" style="animation-delay:0.44s">
+      <div class="card-top">
+        <div class="card-logo"><img src="images/thumbs/logo_crankys_farm.jpg" alt="Cranky's Farm logo" width="64" height="64" loading="lazy" onerror="siteThumbFailed(this)||(this.parentNode.className='card-avatar',this.replaceWith('CF'))"></div>
+        <span class="card-category-badge badge-sanctuary">Sanctuary</span>
+      </div>
+      <div class="card-type">Animal Sanctuary</div>
+      <div class="card-name">Cranky's Farm</div>
+      <div class="card-location">Mount Cotton, QLD</div>
+      <div class="card-desc">A loving sanctuary for rescued farm animals — goats, sheep, pigs, cows, and chickens living out their lives in peace with regular open days.</div>
+      <div class="card-tags"><span class="tag">Sanctuary</span><span class="tag">Rescue</span><span class="tag">Open Days</span><span class="tag">Volunteering</span></div>
+      <div class="card-socials"><a href="https://crankysfarm.org.au" target="_blank" rel="noopener" class="social-btn" title="Website" aria-label="Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a href="https://www.instagram.com/crankysfarm" target="_blank" rel="noopener" class="social-btn" title="Instagram" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a href="https://www.facebook.com/crankysfarm" target="_blank" rel="noopener" class="social-btn" title="Facebook" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a></div>
+    </div>
+  
+    <div class="card" style="animation-delay:0.48s">
+      <div class="card-top">
+        <div class="card-logo"><img src="images/thumbs/logo_farm_animal_rescue.jpg" alt="Farm Animal Rescue logo" width="64" height="64" loading="lazy" onerror="siteThumbFailed(this)||(this.parentNode.className='card-avatar',this.replaceWith('FR'))"></div>
+        <span class="card-category-badge badge-sanctuary">Sanctuary</span>
+      </div>
+      <div class="card-type">Sanctuary · Rescue</div>
+      <div class="card-name">Farm Animal Rescue</div>
+      <div class="card-location">Dayboro, QLD</div>
+      <div class="card-desc">Sanctuary for rescued farm animals — offering sanctuary tours, volunteering, sponsorship programs, and educational experiences.</div>
+      <div class="card-tags"><span class="tag">Sanctuary</span><span class="tag">Rescue</span><span class="tag">Tours</span><span class="tag">Volunteering</span></div>
+      <div class="card-socials"><a href="https://www.farmanimalrescue.org.au" target="_blank" rel="noopener" class="social-btn" title="Website" aria-label="Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a href="https://www.instagram.com/farmanimalrescue" target="_blank" rel="noopener" class="social-btn" title="Instagram" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a href="https://www.facebook.com/fardayboro" target="_blank" rel="noopener" class="social-btn" title="Facebook" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a></div>
+    </div>
+  
+    <div class="card" style="animation-delay:0.52s">
+      <div class="card-top">
+        <div class="card-logo"><img src="images/thumbs/logo_happycow.jpg" alt="HappyCow Brisbane logo" width="64" height="64" loading="lazy" onerror="siteThumbFailed(this)||(this.parentNode.className='card-avatar',this.replaceWith('HC'))"></div>
+        <span class="card-category-badge badge-guide">Guide</span>
+      </div>
+      <div class="card-type">Guide · Directory</div>
+      <div class="card-name">HappyCow Brisbane</div>
+      <div class="card-location">Brisbane, QLD</div>
+      <div class="card-desc">The Brisbane page of HappyCow, the global directory of vegan, vegetarian and veg-friendly restaurants — with an interactive map, filters by type and dietary focus, star ratings and community reviews.</div>
+      <div class="card-tags"><span class="tag">Guide</span><span class="tag">Directory</span><span class="tag">Reviews</span><span class="tag">Global</span></div>
+      <div class="card-socials"><a href="https://www.happycow.net/oceania/australia/queensland/brisbane/" target="_blank" rel="noopener" class="social-btn" title="Website" aria-label="Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a></div>
+    </div>
+  
+    <div class="card" style="animation-delay:0.56s">
+      <div class="card-top">
+        <div class="card-logo"><img src="images/thumbs/logo_i_travel_for_vegan_food.jpg" alt="I Travel For Vegan Food logo" width="64" height="64" loading="lazy" onerror="siteThumbFailed(this)||(this.parentNode.className='card-avatar',this.replaceWith('IF'))"></div>
+        <span class="card-category-badge badge-guide">Guide</span>
+      </div>
+      <div class="card-type">Guide · Travel</div>
+      <div class="card-name">I Travel For Vegan Food</div>
+      <div class="card-location">Global (Brisbane-based)</div>
+      <div class="card-desc">Global vegan travel guide by a Brisbane local — restaurant reviews, city guides, and travel tips for plant-based adventurers worldwide.</div>
+      <div class="card-tags"><span class="tag">Guide</span><span class="tag">Travel</span><span class="tag">Reviews</span><span class="tag">Global</span></div>
+      <div class="card-socials"><a href="https://www.itravelforveganfood.com" target="_blank" rel="noopener" class="social-btn" title="Website" aria-label="Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a href="https://www.instagram.com/itravelforveganfood" target="_blank" rel="noopener" class="social-btn" title="Instagram" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a href="https://www.facebook.com/itravelforveganfood" target="_blank" rel="noopener" class="social-btn" title="Facebook" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a></div>
+    </div>
+  
+    <div class="card" style="animation-delay:0.6s">
+      <div class="card-top">
+        <div class="card-logo"><img src="images/thumbs/logo_brisbane_vegan_markets.jpg" alt="QLD Vegan Markets logo" width="64" height="64" loading="lazy" onerror="siteThumbFailed(this)||(this.parentNode.className='card-avatar',this.replaceWith('QM'))"></div>
+        <span class="card-category-badge badge-meeting">Social & Events</span>
+      </div>
+      <div class="card-type">Market · Community</div>
+      <div class="card-name">QLD Vegan Markets</div>
+      <div class="card-location">Mount Gravatt, QLD</div>
+      <div class="card-desc">QLD Vegan Markets (Queensland Vegan Markets) runs the Twilight Vegan Markets, its Brisbane event — formerly known as Brisbane Vegan Markets — monthly, on Friday evenings, at Mount Gravatt Showgrounds: local vendors, food trucks, artisans, and community groups in a family-friendly atmosphere.</div>
+      <div class="card-tags"><span class="tag">Social & Events</span><span class="tag">Market</span><span class="tag">Food</span><span class="tag">Community</span></div>
+      <div class="card-socials"><a href="https://www.qldveganmarkets.com.au/vegan-markets/brisbane-vegan-markets" target="_blank" rel="noopener" class="social-btn" title="Website" aria-label="Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a href="https://www.instagram.com/brisbaneveganmarkets" target="_blank" rel="noopener" class="social-btn" title="Instagram" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a href="https://www.facebook.com/brisbaneveganmarkets" target="_blank" rel="noopener" class="social-btn" title="Facebook" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a></div>
+    </div>
+  
+    <div class="card" style="animation-delay:0.64s">
+      <div class="card-top">
+        <div class="card-avatar">VT</div>
+        <span class="card-category-badge badge-meeting">Social & Events</span>
+      </div>
+      <div class="card-type">Community · Facebook Group</div>
+      <div class="card-name">The Vegan Tribe</div>
+      <div class="card-location">Brisbane, Gold Coast & Northern NSW</div>
+      <div class="card-desc">A public Facebook community of vegans from Brisbane, the Gold Coast and Northern NSW, dedicated to working on projects that spread the vegan message of living cruelty-free.</div>
+      <div class="card-tags"><span class="tag">Community</span><span class="tag">Facebook Group</span><span class="tag">Outreach</span></div>
+      <div class="card-socials"><a href="https://www.facebook.com/groups/975386939199610/" target="_blank" rel="noopener" class="social-btn" title="Facebook" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a></div>
+    </div>
+  
+    <div class="card" style="animation-delay:0.68s">
+      <div class="card-top">
+        <div class="card-logo"><img src="images/thumbs/logo_uq_vegan_society.jpg" alt="UQ Vegan Society logo" width="64" height="64" loading="lazy" onerror="siteThumbFailed(this)||(this.parentNode.className='card-avatar',this.replaceWith('US'))"></div>
+        <span class="card-category-badge badge-meeting">Social & Events</span>
+      </div>
+      <div class="card-type">University Society</div>
+      <div class="card-name">UQ Vegan Society</div>
+      <div class="card-location">University of Queensland</div>
+      <div class="card-desc">Student-run vegan society at UQ — hosting potlucks, movie nights, guest speakers, and campus outreach to promote plant-based living.</div>
+      <div class="card-tags"><span class="tag">Social & Events</span><span class="tag">University</span><span class="tag">Students</span><span class="tag">Outreach</span></div>
+      <div class="card-socials"><a href="https://uqvegsociety.wixsite.com/uqvegsociety" target="_blank" rel="noopener" class="social-btn" title="Website" aria-label="Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a href="https://www.instagram.com/uqvegansociety" target="_blank" rel="noopener" class="social-btn" title="Instagram" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a href="https://www.facebook.com/uqvegansociety" target="_blank" rel="noopener" class="social-btn" title="Facebook" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a></div>
+    </div>
+  
+    <div class="card" style="animation-delay:0.72s">
+      <div class="card-top">
+        <div class="card-logo"><img src="images/thumbs/logo_vegan_action_brisbane.jpg" alt="Vegan Action Brisbane logo" width="64" height="64" loading="lazy" onerror="siteThumbFailed(this)||(this.parentNode.className='card-avatar',this.replaceWith('VB'))"></div>
+        <span class="card-category-badge badge-activism">Activism</span>
+      </div>
+      <div class="card-type">Activism · Advocacy</div>
+      <div class="card-name">Vegan Action Brisbane</div>
+      <div class="card-location">Brisbane, QLD</div>
+      <div class="card-desc">Advancing veganism in Brisbane through policy advocacy, corporate engagement, public education, and grassroots campaigning.</div>
+      <div class="card-tags"><span class="tag">Activism</span><span class="tag">Advocacy</span><span class="tag">Education</span><span class="tag">Policy</span></div>
+      <div class="card-socials"><a href="https://www.instagram.com/veganaction_brisbane" target="_blank" rel="noopener" class="social-btn" title="Instagram" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a href="https://www.facebook.com/veganactionbrisbane" target="_blank" rel="noopener" class="social-btn" title="Facebook" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a></div>
+    </div>
+  
+    <div class="card" style="animation-delay:0.76s">
+      <div class="card-top">
+        <div class="card-logo"><img src="images/thumbs/logo_vegan_brisbane_board_games.jpg" alt="Vegan Board Games logo" width="64" height="64" loading="lazy" onerror="siteThumbFailed(this)||(this.parentNode.className='card-avatar',this.replaceWith('VG'))"></div>
+        <span class="card-category-badge badge-meeting">Social & Events</span>
+      </div>
+      <div class="card-type">Social · Games</div>
+      <div class="card-name">Vegan Board Games</div>
+      <div class="card-location">Brisbane, QLD</div>
+      <div class="card-desc">Monthly social meetup for vegans who love board games — a relaxed space to play, eat plant-based snacks, and make new friends.</div>
+      <div class="card-tags"><span class="tag">Social & Events</span><span class="tag">Games</span><span class="tag">Monthly</span></div>
+      <div class="card-socials"><a href="https://www.facebook.com/BrisbaneVeganBoardGames" target="_blank" rel="noopener" class="social-btn" title="Facebook" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a href="https://www.meetup.com/brisveganmeetup" target="_blank" rel="noopener" class="social-btn" title="Meetup" aria-label="Meetup"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></a></div>
+    </div>
+  
+    <div class="card" style="animation-delay:0.8s">
+      <div class="card-top">
+        <div class="card-avatar">VS</div>
+        <span class="card-category-badge badge-meeting">Social & Events</span>
+      </div>
+      <div class="card-type">Social · Dating</div>
+      <div class="card-name">Vegan Singles Brisbane and Surrounds</div>
+      <div class="card-location">Brisbane, QLD</div>
+      <div class="card-desc">A Facebook group for vegan singles in Brisbane and surrounding areas looking to meet, connect, and maybe find a fellow plant-based partner.</div>
+      <div class="card-tags"><span class="tag">Dating</span><span class="tag">Singles</span><span class="tag">Social</span><span class="tag">Community</span></div>
+      <div class="card-socials"><a href="https://www.facebook.com/groups/1617569968532941" target="_blank" rel="noopener" class="social-btn" title="Facebook" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a></div>
+    </div><!-- /built --></div>
     <div class="no-results" id="noResults" style="display:none;">
       <div class="no-results-text" data-i18n="no.title">No groups found</div>
       <div class="no-results-sub" data-i18n="no.sub">Try adjusting your filters</div>
@@ -290,8 +511,34 @@
   <!-- FOOTER (shared, see partials.js) -->
   </main>
 
-<div id="site-footer"></div>
-  <script>document.getElementById('site-footer').outerHTML = renderSiteFooter();</script>
+<!-- site-footer: -->
+  <footer class="footer">
+    <div class="footer-nav">
+      <a href="food.html" data-foot="food.html" style="--c:#ff6b57"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><path class="a" d="M5 24h38c0 10.5-8.5 18-19 18S5 34.5 5 24z"/><path class="a" d="M24 21C16 21 12 15 12 7c8 0 12 6 12 14z"/><path class="b" d="M25 21c0-8 4-14 12-14 0 8-4 14-12 14z"/></svg><span class="footer-nav-label">Eat &amp; Drink</span></a>
+      <a href="community.html" data-foot="community.html" style="--c:#8aa6f0"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><circle class="b" cx="9.5" cy="19" r="5.5"/><path class="b" d="M0 38c0-6 4.4-10 9.5-10S19 32 19 38z"/><circle class="b" cx="38.5" cy="19" r="5.5"/><path class="b" d="M29 38c0-6 4.4-10 9.5-10S48 32 48 38z"/><circle class="a" cx="24" cy="15" r="7.5"/><path class="a" d="M10 42c0-9 6-15 14-15s14 6 14 15z"/></svg><span class="footer-nav-label">Community</span></a>
+      <a href="people.html" data-foot="people.html" style="--c:#f4a8d0"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><circle class="a" cx="19" cy="21" r="8"/><path class="a" d="M3 45c0-10 7-17 16-17s16 7 16 17z"/><path class="b" d="M32 3h12a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3h-3l-4 4v-4h-5a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3z"/></svg><span class="footer-nav-label">People</span></a>
+      <a href="vegan-kit.html" data-foot="vegan-kit.html" style="--c:#4fd68f"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><path d="M16 18v-5a8 8 0 0 1 16 0v5" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><path class="a" d="M8 18h32l3 25H5z"/><path class="b" d="M24 33c-5 0-8-3-8-8 5 0 8 3 8 8z"/><path class="b" d="M24 33c0-5 3-8 8-8 0 5-3 8-8 8z"/><rect class="b" x="23" y="31" width="2" height="8" rx="1"/></svg><span class="footer-nav-label">Vegan Kit</span></a>
+      <a href="vegan-map.html" data-foot="vegan-map.html" style="--c:#6fd6e4"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><path class="a" d="M3 11l14-5 14 5 14-5v31l-14 5-14-5-14 5z"/><path class="b" d="M24 12a7 7 0 0 1 7 7c0 5-7 13-7 13s-7-8-7-13a7 7 0 0 1 7-7z"/><circle class="a" cx="24" cy="19" r="2.6"/></svg><span class="footer-nav-label">Vegan Map</span></a>
+      <a href="vegan-finder.html" data-foot="vegan-finder.html" style="--c:#ffe04d"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><circle cx="20" cy="20" r="13" fill="none" stroke="currentColor" stroke-width="6"/><path d="M30.5 30.5L43 43" stroke="currentColor" stroke-width="7" stroke-linecap="round"/><path class="b" d="M13 27c0-8 5-13 14-13 0 8-5 13-14 13z"/></svg><span class="footer-nav-label">Vegan Finder</span></a>
+      <a href="hire-a-vegan.html" data-foot="hire-a-vegan.html" style="--c:#a98ff2"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><path d="M17 14v-3a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v3" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><rect class="a" x="4" y="14" width="40" height="28" rx="5"/><path class="b" d="M4 26h40v3H4z"/><rect class="a" x="19.5" y="22.5" width="9" height="9" rx="2.5"/><rect class="b" x="22" y="25" width="4" height="4" rx="1"/></svg><span class="footer-nav-label">Hire a Vegan</span></a>
+    </div>
+    <div class="footer-animals">
+      <span>🐄</span><span>🐖</span><span>🐔</span><span>🐑</span><span>🐇</span><span>🐟</span><span>🐝</span><span>🦐</span>
+    </div>
+    <div class="footer-tagline" data-i18n="footer.tagline">A better world for the animals</div>
+    <div class="footer-credit">
+      <span>© 2026 Brisbane Vegan Guide</span>
+      <span class="sep">|</span>
+      <a href="privacy.html" data-i18n="footer.privacy">Privacy Policy</a>
+      <span class="sep">|</span>
+      <a href="site-map.html" id="footerSiteMap">Site map</a>
+      <span class="sep">|</span>
+      <span id="footerVisits" style="display:none;">🐾 <span id="siteVisitCount">···</span> <span id="footerVisitsLabel">views</span></span>
+      <span class="sep" id="footerVisitsSep" style="display:none;">|</span>
+      <span><span data-i18n="footer.created">Created by</span> <a href="https://www.instagram.com/sencientista" target="_blank" rel="noopener">Julio Cesar Prava</a></span>
+    </div>
+  </footer>
+  <!-- /site-footer -->
 <script>
 // ── GROUP DATA ──
 const groups = [
@@ -326,7 +573,7 @@ const groups = [
   {
     name: "Brisbane Outdoor Vegan Adventurers",
     category: "Meeting",
-    type: { en: "Social · Outdoors", pt: "Social · Ar Livre" },
+    type: { en: "Social · Outdoors", pt: "Social · Ar livre" },
     initials: "BA",
     location: "Brisbane, QLD",
     desc: {
@@ -352,15 +599,15 @@ const groups = [
   {
     name: "Brisbane Vegan Expo",
     category: "Meeting",
-    type: { en: "Event · Expo", pt: "Evento · Expo" },
+    type: { en: "Event · Expo (2019–2025)", pt: "Evento · Expo (2019–2025)" },
     initials: "BE",
     logo: "images/logo_brisbane_vegan_expo.jpg",
     location: "Brisbane, QLD",
     desc: {
-      en: "Annual vegan expo showcasing plant-based food vendors, ethical brands, speakers, cooking demos, and community stalls.",
-      pt: "Expo vegana anual com vendedores de comida plant-based, marcas éticas, palestrantes, demos de culinária e barracas comunitárias."
+      en: "A vegan expo that ran from 2019 to 2025, showcasing plant-based food vendors, ethical brands, speakers, cooking demos, and community stalls. The August 2025 edition was announced as the final one.",
+      pt: "Expo vegana realizada de 2019 a 2025, com vendedores de comida à base de plantas, marcas éticas, palestrantes, demonstrações de culinária e barracas comunitárias. A edição de agosto de 2025 foi anunciada como a última."
     },
-    tags: ["Meeting", "Expo", "Annual Event", "Food"],
+    tags: ["Social & Events", "Expo", "2019–2025", "Food"],
     social: { instagram: "https://www.instagram.com/brisbaneveganexpo" }
   },
   {
@@ -406,17 +653,17 @@ const groups = [
     social: { site: "https://brisvegan.com" }
   },
   {
-    name: "Brisbane Vegan Markets",
+    name: "QLD Vegan Markets",
     category: "Meeting",
     type: { en: "Market · Community", pt: "Feira · Comunidade" },
-    initials: "BM",
+    initials: "QM",
     logo: "images/logo_brisbane_vegan_markets.jpg",
-    location: "Brisbane, QLD",
+    location: "Mount Gravatt, QLD",
     desc: {
-      en: "Regular vegan markets bringing together local vendors, food trucks, artisans, and community groups in a family-friendly atmosphere.",
-      pt: "Feiras veganas regulares reunindo vendedores locais, food trucks, artesãos e grupos comunitários em um ambiente familiar."
+      en: "QLD Vegan Markets (Queensland Vegan Markets) runs the Twilight Vegan Markets, its Brisbane event — formerly known as Brisbane Vegan Markets — monthly, on Friday evenings, at Mount Gravatt Showgrounds: local vendors, food trucks, artisans, and community groups in a family-friendly atmosphere.",
+      pt: "A QLD Vegan Markets (Queensland Vegan Markets) organiza a Twilight Vegan Markets, sua feira em Brisbane — antes chamada Brisbane Vegan Markets —, uma vez por mês, nas noites de sexta-feira, no Mount Gravatt Showgrounds: vendedores locais, food trucks, artesãos e grupos comunitários em um ambiente familiar."
     },
-    tags: ["Meeting", "Market", "Food", "Community"],
+    tags: ["Social & Events", "Market", "Food", "Community"],
     social: { site: "https://www.qldveganmarkets.com.au/vegan-markets/brisbane-vegan-markets", instagram: "https://www.instagram.com/brisbaneveganmarkets", facebook: "https://www.facebook.com/brisbaneveganmarkets" }
   },
   {
@@ -442,9 +689,9 @@ const groups = [
     location: "Brisbane, QLD",
     desc: {
       en: "A social running group for vegans and vegan-curious — weekly runs across Brisbane followed by plant-based brunch or coffee.",
-      pt: "Grupo social de corrida para veganos e curiosos — corridas semanais por Brisbane seguidas de brunch ou café plant-based."
+      pt: "Grupo social de corrida para veganos e curiosos — corridas semanais por Brisbane seguidas de brunch à base de plantas ou café."
     },
-    tags: ["Meeting", "Sports", "Running", "Social"],
+    tags: ["Social & Events", "Sports", "Running"],
     social: { instagram: "https://www.instagram.com/brisbaneveganrunclub", facebook: "https://www.facebook.com/groups/595204892883235" }
   },
   {
@@ -477,7 +724,7 @@ const groups = [
   {
     name: "Cranky's Farm",
     category: "Sanctuary",
-    type: { en: "Animal Sanctuary", pt: "Santuário Animal" },
+    type: { en: "Animal Sanctuary", pt: "Santuário animal" },
     initials: "CF",
     logo: "images/logo_crankys_farm.jpg",
     location: "Mount Cotton, QLD",
@@ -509,9 +756,10 @@ const groups = [
     initials: "IF",
     logo: "images/logo_i_travel_for_vegan_food.jpg",
     location: "Global (Brisbane-based)",
+    locationPt: "Global (com base em Brisbane)",
     desc: {
       en: "Global vegan travel guide by a Brisbane local — restaurant reviews, city guides, and travel tips for plant-based adventurers worldwide.",
-      pt: "Guia global de viagem vegana por um local de Brisbane — avaliações de restaurantes, guias de cidades e dicas para aventureiros plant-based."
+      pt: "Guia global de viagem vegana feito por um morador de Brisbane — avaliações de restaurantes, guias de cidades e dicas de viagem para aventureiros adeptos da alimentação à base de plantas, no mundo todo."
     },
     tags: ["Guide", "Travel", "Reviews", "Global"],
     social: { site: "https://www.itravelforveganfood.com", instagram: "https://www.instagram.com/itravelforveganfood", facebook: "https://www.facebook.com/itravelforveganfood" }
@@ -519,15 +767,15 @@ const groups = [
   {
     name: "UQ Vegan Society",
     category: "Meeting",
-    type: { en: "University Society", pt: "Sociedade Universitária" },
+    type: { en: "University Society", pt: "Sociedade universitária" },
     initials: "US",
     logo: "images/logo_uq_vegan_society.jpg",
     location: "University of Queensland",
     desc: {
       en: "Student-run vegan society at UQ — hosting potlucks, movie nights, guest speakers, and campus outreach to promote plant-based living.",
-      pt: "Sociedade vegana estudantil na UQ — organizando potlucks, sessões de cinema, palestrantes convidados e divulgação no campus."
+      pt: "Sociedade vegana estudantil na UQ — organizando potlucks, sessões de cinema, palestrantes convidados e divulgação no campus para promover a vida à base de plantas."
     },
-    tags: ["Meeting", "University", "Students", "Outreach"],
+    tags: ["Social & Events", "University", "Students", "Outreach"],
     social: { site: "https://uqvegsociety.wixsite.com/uqvegsociety", instagram: "https://www.instagram.com/uqvegansociety", facebook: "https://www.facebook.com/uqvegansociety" }
   },
   {
@@ -536,6 +784,7 @@ const groups = [
     type: { en: "Community · Facebook Group", pt: "Comunidade · Grupo no Facebook" },
     initials: "VT",
     location: "Brisbane, Gold Coast & Northern NSW",
+    locationPt: "Brisbane, Gold Coast e norte de NSW",
     desc: {
       en: "A public Facebook community of vegans from Brisbane, the Gold Coast and Northern NSW, dedicated to working on projects that spread the vegan message of living cruelty-free.",
       pt: "Uma comunidade pública no Facebook de veganos de Brisbane, da Gold Coast e do norte de NSW, dedicada a projetos que espalham a mensagem vegana de viver sem crueldade."
@@ -546,7 +795,7 @@ const groups = [
   {
     name: "Vegan Action Brisbane",
     category: "Activism",
-    type: { en: "Activism · Advocacy", pt: "Ativismo · Advocacy" },
+    type: { en: "Activism · Advocacy", pt: "Ativismo · Defesa de direitos" },
     initials: "VB",
     logo: "images/logo_vegan_action_brisbane.jpg",
     location: "Brisbane, QLD",
@@ -566,9 +815,9 @@ const groups = [
     location: "Brisbane, QLD",
     desc: {
       en: "Monthly social meetup for vegans who love board games — a relaxed space to play, eat plant-based snacks, and make new friends.",
-      pt: "Encontro social mensal para veganos que amam jogos de tabuleiro — um espaço descontraído para jogar, comer snacks veganos e fazer novas amizades."
+      pt: "Encontro social mensal para veganos que amam jogos de tabuleiro — um espaço descontraído para jogar, comer snacks à base de plantas e fazer novas amizades."
     },
-    tags: ["Meeting", "Social", "Games", "Monthly"],
+    tags: ["Social & Events", "Games", "Monthly"],
     social: { facebook: "https://www.facebook.com/BrisbaneVeganBoardGames", meetup: "https://www.meetup.com/brisveganmeetup" }
   },
   {
@@ -579,7 +828,7 @@ const groups = [
     location: "Brisbane, QLD",
     desc: {
       en: "A Facebook group for vegan singles in Brisbane and surrounding areas looking to meet, connect, and maybe find a fellow plant-based partner.",
-      pt: "Um grupo no Facebook para veganos solteiros em Brisbane e arredores que querem se conhecer, se conectar e talvez encontrar um parceiro ou parceira também vegano(a)."
+      pt: "Um grupo no Facebook para veganos solteiros em Brisbane e arredores que querem se conhecer, se conectar e talvez encontrar alguém que também seja vegano."
     },
     tags: ["Dating", "Singles", "Social", "Community"],
     social: { facebook: "https://www.facebook.com/groups/1617569968532941" }
@@ -592,23 +841,23 @@ let currentLang = 'en';
 
 // ── TAG TRANSLATIONS ──
 const tagMap = {
-  "Activism": "Ativismo", "Animal Rights": "Direitos Animais",
+  "Activism": "Ativismo", "Animal Rights": "Direitos animais",
   "Community": "Comunidade", "Outreach": "Divulgação",
   "Vigils": "Vigílias", "Save Movement": "Save Movement",
-  "Direct Action": "Ação Direta", "Guide": "Guia",
+  "Direct Action": "Ação direta", "Guide": "Guia",
   "Directory": "Diretório", "Bilingual": "Bilíngue", "Restaurants": "Restaurantes", "Blog": "Blog",
   "Resource": "Recurso", "Travel": "Viagem", "Reviews": "Avaliações",
-  "Global": "Global", "Meeting": "Encontro", "Expo": "Expo",
-  "Annual Event": "Evento Anual", "Food": "Comida",
+  "Global": "Global", "Social & Events": "Social e Eventos", "Expo": "Expo",
+  "Food": "Comida",
   "Market": "Feira", "Sports": "Esportes", "Running": "Corrida",
   "Social": "Social", "Monthly": "Mensal", "Games": "Jogos",
   "University": "Universidade", "Students": "Estudantes",
   "Sanctuary": "Santuário", "Rescue": "Resgate", "Tours": "Tours",
-  "Volunteering": "Voluntariado", "Open Days": "Dias Abertos",
-  "Wildlife": "Vida Selvagem", "Conservation": "Conservação",
-  "Education": "Educação", "Advocacy": "Advocacy",
-  "Outdoors": "Ar Livre", "Hiking": "Trilhas",
-  "Housing": "Moradia", "Share House": "Casa Compartilhada",
+  "Volunteering": "Voluntariado", "Open Days": "Dias abertos",
+  "Wildlife": "Vida selvagem", "Conservation": "Conservação",
+  "Education": "Educação", "Advocacy": "Defesa de direitos", "Policy": "Políticas públicas",
+  "Outdoors": "Ar livre", "Hiking": "Trilhas",
+  "Housing": "Moradia", "Share House": "Casa compartilhada",
   "Meetup": "Encontros", "Facebook Group": "Grupo no Facebook",
   "Dating": "Namoro", "Singles": "Solteiros"
 };
@@ -620,8 +869,8 @@ function translateTag(tag, lang) {
 
 // ── SOCIAL ICONS ──
 const socialIconSvg = {
-  site: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>',
-  instagram: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>',
+  site: SITE_WEB_SVG,
+  instagram: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg>',
   facebook: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg>',
   meetup: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>'
 };
@@ -657,10 +906,13 @@ function renderCards() {
   }
   noRes.style.display = 'none';
 
-  const groupsWord = currentLang === 'pt' ? 'grupos' : 'groups';
+  const one = list.length === 1;
+  const groupsWord = currentLang === 'pt' ? (one ? 'grupo' : 'grupos') : (one ? 'group' : 'groups');
   const showingWord = currentLang === 'pt' ? 'Exibindo' : 'Showing';
   info.textContent = `${showingWord} ${list.length} ${groupsWord}`;
   document.getElementById('groupCount').textContent = list.length;
+  const countWord = document.querySelector('[data-i18n="page.groups"]');
+  if (countWord) countWord.textContent = groupsWord;
 
   const badgeMap = {
     Activism: 'badge-activism',
@@ -670,21 +922,21 @@ function renderCards() {
   };
 
   const categoryLabel = {
-    en: { Activism: 'Activism', Guide: 'Guide', Meeting: 'Meeting', Sanctuary: 'Sanctuary' },
-    pt: { Activism: 'Ativismo', Guide: 'Guia', Meeting: 'Encontro', Sanctuary: 'Santuário' }
+    en: { Activism: 'Activism', Guide: 'Guide', Meeting: 'Social & Events', Sanctuary: 'Sanctuary' },
+    pt: { Activism: 'Ativismo', Guide: 'Guia', Meeting: 'Social e Eventos', Sanctuary: 'Santuário' }
   };
 
   grid.innerHTML = list.map((g, i) => `
     <div class="card" style="animation-delay:${i * 0.04}s">
       <div class="card-top">
         ${g.logo
-          ? `<div class="card-logo"><img src="${g.logo}" alt="${g.name} logo" width="64" height="64" loading="lazy" onerror="this.parentNode.className='card-avatar';this.replaceWith('${g.initials}')"></div>`
+          ? `<div class="card-logo"><img src="${siteThumb(g.logo)}" alt="${g.name} logo" width="64" height="64"${i < 3 ? '' : ' loading="lazy"'} onerror="siteThumbFailed(this)||(this.parentNode.className='card-avatar',this.replaceWith('${g.initials}'))"></div>`
           : `<div class="card-avatar">${g.initials}</div>`}
         <span class="card-category-badge ${badgeMap[g.category]}">${categoryLabel[currentLang][g.category]}</span>
       </div>
       <div class="card-type">${g.type[currentLang]}</div>
       <div class="card-name">${g.name}</div>
-      <div class="card-location">📍 ${g.location}</div>
+      <div class="card-location">${(currentLang === 'pt' && g.locationPt) || g.location}</div>
       <div class="card-desc">${g.desc[currentLang]}</div>
       <div class="card-tags">${g.tags.map(t => `<span class="tag">${translateTag(t, currentLang)}</span>`).join('')}</div>
       <div class="card-socials">${renderSocialBtns(g)}</div>
@@ -702,41 +954,28 @@ function setFilter(type) {
 
 // ── I18N ──
 const i18n = {
-  en: {
-    "page.title": "Community",
-    "page.tagline": "Groups and organisations creating change",
-    "page.desc": "Groups, sanctuaries, communities, and organisations in Brisbane working towards a kinder, more compassionate world for animals and people.",
-    "page.groups": "groups",
-    "filters.label": "Sort & Filter",
-    "filter.all": "A → Z",
-    "no.title": "No groups found",
-    "no.sub": "Try adjusting your filters",
-    "footer.privacy": "Política de Privacidade",
-    "footer.tagline": "A better world for the animals.",
-    "footer.created": "Created by"
-  },
   pt: {
+    "meta.desc": "Grupos da comunidade vegana, coletivos de ativismo e santuários de animais em Brisbane e região — encontre a sua turma e participe.",
     "page.title": "Comunidade",
     "page.tagline": "Grupos e organizações criando mudança",
     "page.desc": "Grupos, santuários, comunidades e organizações em Brisbane trabalhando por um mundo mais gentil e compassivo para animais e pessoas.",
     "page.groups": "grupos",
-    "filters.label": "Ordenar & Filtrar",
-    "filter.all": "A → Z",
+    "filters.label": "Filtrar",
+    "filter.all": "Todos",
+    "filter.activism": "Ativismo",
+    "filter.guide": "Guia",
+    "filter.meeting": "Social e Eventos",
+    "filter.sanctuary": "Santuário",
     "no.title": "Nenhum grupo encontrado",
     "no.sub": "Tente ajustar os filtros",
     "footer.privacy": "Política de Privacidade",
-    "footer.tagline": "Um mundo melhor para os animais.",
+    "footer.tagline": "Um mundo melhor para os animais",
     "footer.created": "Criado por"
   }
 };
 
 function toggleLang() {
-  currentLang = currentLang === "en" ? "pt" : "en";
-  document.getElementById("langBtn").textContent = currentLang === "en" ? "PT" : "EN";
-  document.querySelectorAll("[data-i18n]").forEach(el => {
-    const key = el.getAttribute("data-i18n");
-    if (i18n[currentLang][key]) el.textContent = i18n[currentLang][key];
-  });
+  currentLang = siteSwitchPageLang(i18n, currentLang);
   renderCards();
 }
 
