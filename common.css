@@ -766,6 +766,9 @@ html[lang^="pt"] body .section-title, html[lang^="pt"] body .explore-card-title,
 body .about-highlight, body .short-version { text-transform: none; text-align: left; line-height: 1.25; }
 /* quotations break into lines of similar length (no short last line) */
 .about-highlight, .short-version, #wordsCard .wwww-value, .hero-sub { text-wrap: balance; }
+/* card titles that take two or more lines: lines of similar length instead of one long line and a short one */
+.card-name, .suggest-name, .limited-name, .resource-name, .thinker-name, .challenge-name, .doc-name,
+.explore-card-title, .info-title, .way-title, .method-name { text-wrap: balance; }
 /* home subtitle: "in Brisbane and surrounds" stays together, and on a phone it is the second line */
 .hero-sub span { white-space: nowrap; }
 @media (max-width: 599px) { .hero-sub span { display: block; } }

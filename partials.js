@@ -274,7 +274,7 @@ function renderSiteFooter() {
       <span class="sep">|</span>
       <a href="privacy.html" data-i18n="footer.privacy">Privacy Policy</a>
       <span class="sep">|</span>
-      <a href="site-map.html" id="footerSiteMap">${SITE_IS_PT ? 'Mapa do site' : 'Site map'}</a>
+      <a href="site-map.html" id="footerSiteMap">${SITE_IS_PT ? 'Mapa do Site' : 'Site Map'}</a>
       <span class="sep">|</span>
       <span id="footerVisits" style="display:none;">🐾 <span id="siteVisitCount">···</span> <span id="footerVisitsLabel">${SITE_IS_PT ? 'visualizações' : 'views'}</span></span>
       <span class="sep" id="footerVisitsSep" style="display:none;">|</span>
@@ -433,7 +433,7 @@ function applySiteChromeLang(lang) {
   if (SITE_TITLE_PT[pageKey]) document.title = pt ? SITE_TITLE_PT[pageKey] : window._siteEnTitle;
   bvgTranslateTags();
   const siteMapLink = document.getElementById('footerSiteMap');
-  if (siteMapLink) siteMapLink.textContent = pt ? 'Mapa do site' : 'Site map';
+  if (siteMapLink) siteMapLink.textContent = pt ? 'Mapa do Site' : 'Site Map';
   const visitsLabel = document.getElementById('footerVisitsLabel');
   if (visitsLabel) visitsLabel.textContent = pt ? 'visualizações' : 'views';
   const visitCount = document.getElementById('siteVisitCount');

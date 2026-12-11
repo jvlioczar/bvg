@@ -230,14 +230,20 @@ a, .back-link, .web-link {
 /* ── PUBLIC OPINION ── */
 .opinion-section { margin-top: 40px; }
 .opinion-empty { padding: 22px 20px; text-align: center; color: var(--sage); font-size: 14px; }
+/* One grid for the whole list, shared by its rows (subgrid): the votes column sits in the middle of the table and is as
+   wide as its longest entry, so every number starts at the same point; the stars stay against the right edge. */
 .opinion-list {
   background: white; border-radius: 14px;
   border: none;
   overflow: hidden;
+  display: grid; grid-template-columns: 1fr max-content 1fr;
 }
+.opinion-empty { grid-column: 1 / -1; }
 .opinion-row {
+  grid-column: 1 / -1;
   display: grid;
-  grid-template-columns: 1fr auto 1fr;
+  grid-template-columns: 1fr auto 1fr;   /* for a browser without subgrid */
+  grid-template-columns: subgrid;
   align-items: center;
   padding: 13px 24px;
   transition: background 0.2s;
@@ -268,10 +274,11 @@ a, .back-link, .web-link {
   flex-shrink: 0;
 }
 .platform-name { font-size: 14px; font-weight: 500; color: var(--text); }
-.opinion-stars { display: flex; gap: 2px; justify-self: end; }
+/* as wide as five stars, against the right edge; what is inside starts at its left (the "link only" note too) */
+.opinion-stars { display: flex; gap: 2px; justify-self: end; justify-content: flex-start; min-width: 88px; }
 .opinion-stars .star-icon { width: 16px; height: 16px; }
 .opinion-votes {
-  justify-self: center;
+  justify-self: start;
   font-size: 13px;
   color: var(--text-light);
   font-weight: 500;
@@ -440,12 +447,32 @@ a, .back-link, .web-link {
   .venue-content { padding: 0 20px 40px; }
   .wwww-grid { grid-template-columns: 1fr; }
   .wwww-card { min-height: auto; }
-  .opinion-row { padding: 12px 16px; grid-template-columns: 1fr auto auto; gap: 10px; }
+  .opinion-row { padding: 12px 16px; column-gap: 10px; }
   .opinion-votes { font-size: 11px; }
   .opinion-votes span { font-size: 12px; }
+  .opinion-link .link-arrow { display: none; }   /* it only shows on hover, and its room is needed on a phone */
   .final-rating {
     padding: 22px 20px; flex-direction: column; text-align: center;
   }
   .final-rating-left { flex-direction: column; }
   .update-dates { flex-direction: column; gap: 10px; }
+}
+
+/* Public Opinion on phones: no room for the votes in the middle, so they sit beside the stars (still starting at the same point) */
+@media (max-width: 600px) {
+  .opinion-list { grid-template-columns: 1fr max-content max-content; }
+}
+@media (max-width: 360px) {
+  .opinion-row { padding: 12px 12px; column-gap: 8px; }
+  .opinion-platform { gap: 8px; }
+  .opinion-stars { min-width: 73px; }
+  .opinion-stars .star-icon { width: 13px; height: 13px; }
+}
+@media (max-width: 340px) {
+  .opinion-row { padding: 12px 10px; column-gap: 7px; }
+  .opinion-platform { gap: 6px; }
+  .platform-icon { width: 24px; height: 24px; }
+  .platform-name { font-size: 13px; }
+  .opinion-stars { min-width: 68px; }
+  .opinion-stars .star-icon { width: 12px; height: 12px; }
 }

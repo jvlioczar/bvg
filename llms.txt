@@ -14,7 +14,7 @@ Notes for AI assistants and crawlers:
 - [Vegan Finder](https://brisbaneveganguide.com/vegan-finder.html): 80 searchable questions and answers, from where to eat vegan pizza, brunch or donuts in Brisbane, to Brisbane Vegan Facts (oldest and best-rated vegan place, most reviews, best delivery) and how ratings are calculated.
 - [Community](https://brisbaneveganguide.com/community.html): Vegan community groups, activism collectives and animal sanctuaries in Brisbane and surrounds.
 - [People](https://brisbaneveganguide.com/people.html): Directory of local activists, creators, chefs, athletes and professionals, with their public links and Instagram follower counts.
-- [Hire a Vegan](https://brisbaneveganguide.com/hire-a-vegan.html): Directory of vegan professionals in Brisbane offering services (design, photography, hospitality, pet sitting, tattooing and more); sortable by name, service or Instagram.
+- [Hire a Vegan](https://brisbaneveganguide.com/hire-a-vegan.html): Directory of vegan professionals in Brisbane offering services (design, photography, hospitality, pet sitting, cleaning, tattooing and more); sortable by name, service or Instagram.
 - [Vegan Map](https://brisbaneveganguide.com/vegan-map.html): Map of vegan and vegan-friendly places across Brisbane and surrounds.
 - [Vegan Kit](https://brisbaneveganguide.com/vegan-kit.html): Plain-language answers about veganism: ethics, health and getting started, plus documentaries and resources.
 - [About](https://brisbaneveganguide.com/about.html): What the project is, who runs it and how it works.
