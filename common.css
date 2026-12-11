@@ -402,7 +402,7 @@ button:focus:not(:focus-visible), a:focus:not(:focus-visible) { outline: none; }
 body .page-header {
   max-width: none; margin: 0;
   background: var(--soft);
-  padding: 96px max(24px, calc((100% - 1100px) / 2 + 40px)) 40px;
+  padding: 124px max(24px, calc((100% - 1100px) / 2 + 40px)) 40px;
   position: relative;
 }
 /* icon tile and title share the first line; everything else spans the full width below */
@@ -608,3 +608,42 @@ body .contact-btn:hover {
 /* no gradient bar on top of cards on hover */
 .card::before, .author-card::before, .card:hover::before, .author-card:hover::before { display: none !important; }
 body .page-header > .page-tagline { justify-self: start; }
+
+/* logo collapsed (BVG): pull the G a little closer to the V */
+.logo-word { transition: margin-left 0.8s cubic-bezier(0.4, 0, 0.2, 1); }
+.nav-logo:has(.logo-collapse.collapsed) .logo-word:nth-child(8) { margin-left: calc(-0.07em + 2px); }
+
+/* top header: Contribute / About as flat buttons, same style as the site's other buttons */
+.nav-meta { gap: 10px; }
+.nav-meta a:not([aria-label="Instagram"]) {
+  background: var(--brand-ink); color: var(--lime);
+  border: none; border-radius: 10px; padding: 9px 14px;
+  font: 700 12px 'Cabin', sans-serif; letter-spacing: 0.06em; text-transform: uppercase;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease, color 0.2s ease;
+}
+.nav-meta a:not([aria-label="Instagram"]):hover {
+  background: var(--brand-ink); color: var(--lime);
+  transform: translate(-2px, -2px); box-shadow: 4px 4px 0 #fff;
+}
+.nav-meta a.active:not([aria-label="Instagram"]) { background: #fff; color: var(--brand-ink); }
+.nav-meta a.active:not([aria-label="Instagram"]):hover { background: #fff; color: var(--brand-ink); box-shadow: 4px 4px 0 var(--brand-ink); }
+
+/* Instagram + language toggle: same flat button as Contribute / About */
+.nav-meta a[aria-label="Instagram"] {
+  background: var(--brand-ink); color: var(--lime);
+  border: none; border-radius: 10px; padding: 8px 10px; line-height: 0;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.nav-meta a[aria-label="Instagram"]:hover {
+  background: var(--brand-ink); color: var(--lime);
+  transform: translate(-2px, -2px); box-shadow: 4px 4px 0 #fff;
+}
+.lang-btn { border-radius: 10px; padding: 9px 14px; transition: transform 0.2s ease, box-shadow 0.2s ease; }
+.lang-btn, .lang-btn:hover { background: var(--brand-ink); color: var(--lime); }
+.lang-btn:hover { transform: translate(-2px, -2px); box-shadow: 4px 4px 0 #fff; }
+
+/* one button shape site-wide: slightly squared corners (10px) */
+body .explore-card-cta, body .section-cta, body .back-link, body .filter-btn, body .filter-chip,
+body .filter-clear, body .content-filter select, body .cta-link, body .contact-btn, body .social-link,
+body .footer-nav a, body .nf-links a, body .card-btn, body .lang-btn, body .nav-tab,
+body .nav-search-input, body .social-btn, body .web-link { border-radius: 10px !important; }

@@ -415,6 +415,8 @@ const ethicsR=[
   {name:"Animal Ethics",desc:{en:"Ethics beyond species boundaries",pt:"Ética além das fronteiras de espécie"},url:"https://www.animal-ethics.org",emoji:"📖"},
   {name:"Center For Reducing Suffering",desc:{en:"Focused on reducing suffering",pt:"Focado na redução do sofrimento"},url:"https://centerforreducingsuffering.org",emoji:"💜"},
   {name:"Center on Long-Term Risk",desc:{en:"Long-term risk research",pt:"Riscos de longo prazo"},url:"https://longtermrisk.org",emoji:"🔮"},
+  {only:"en",name:"For the Animals",desc:{en:"Answers to 300+ objections to veganism",pt:"Respostas a mais de 300 objeções ao veganismo"},url:"https://fortheanimals.biblioverse.org",emoji:"💬"},
+  {only:"pt",name:"Pelos Animais",desc:{en:"Answers to 300+ objections to veganism",pt:"Respostas a mais de 300 objeções ao veganismo"},url:"https://pelosanimais.biblioverse.org",emoji:"💬"},
   {name:"Rethink Priorities",desc:{en:"Evidence-based research",pt:"Pesquisa baseada em evidências"},url:"https://rethinkpriorities.org",emoji:"🔬"},
   {name:"Senciência e Ética",desc:{en:"Animal sentience research (PT)",pt:"Pesquisa sobre senciência animal"},url:"https://senciencia.org",emoji:"🧠"},
   {name:"Sentience Institute",desc:{en:"Social change for animals",pt:"Mudança social para animais"},url:"https://www.sentienceinstitute.org",emoji:"🏛️"},
@@ -459,7 +461,7 @@ function renderAll(){
   const watchLabel = currentLang === 'pt' ? 'Assistir' : 'Watch';
   document.getElementById('challengesGrid').innerHTML=challenges.map(c=>`<a href="${c.url}" target="_blank" rel="noopener" class="challenge-link"><span class="challenge-emoji">${c.emoji}</span><span class="challenge-name">${c.name}</span><span class="challenge-arrow">${arw}</span></a>`).join('');
   document.getElementById('docsGrid').innerHTML=docs.map(d=>`<div class="doc-link"><div class="doc-icon">${d.emoji}</div><div class="doc-info"><div class="doc-name">${d.name}</div><div class="doc-year">${d.year}</div></div><a href="${d.url}" target="_blank" rel="noopener" class="doc-watch"><svg width="12" height="12" viewBox="0 0 16 16" fill="currentColor"><path d="M4 2l10 6-10 6V2z"/></svg>${watchLabel}</a></div>`).join('');
-  document.getElementById('ethicsGrid').innerHTML=ethicsR.map(r=>`<a href="${r.url}" target="_blank" rel="noopener" class="resource-link"><div class="resource-icon ethics">${r.emoji}</div><div><div class="resource-name">${r.name}</div><div class="resource-desc">${r.desc[currentLang]}</div></div><span class="resource-arrow">${arw}</span></a>`).join('');
+  document.getElementById('ethicsGrid').innerHTML=ethicsR.filter(r=>!r.only||r.only===currentLang).map(r=>`<a href="${r.url}" target="_blank" rel="noopener" class="resource-link"><div class="resource-icon ethics">${r.emoji}</div><div><div class="resource-name">${r.name}</div><div class="resource-desc">${r.desc[currentLang]}</div></div><span class="resource-arrow">${arw}</span></a>`).join('');
   document.getElementById('ausGrid').innerHTML=ausR.map(r=>`<a href="${r.url}" target="_blank" rel="noopener" class="resource-link"><div class="resource-icon aus">${r.emoji}</div><div><div class="resource-name">${r.name}</div><div class="resource-desc">${r.desc[currentLang]}</div></div><span class="resource-arrow">${arw}</span></a>`).join('');
   document.getElementById('thinkersGrid').innerHTML=thinkers.map(t=>{
     const avatarContent = t.avatar ? `<img src="${t.avatar}" alt="${t.name}">` : t.initials;
