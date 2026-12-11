@@ -35,7 +35,7 @@
 <link rel="icon" type="image/svg+xml" href="../icon-bvg.svg">
 <script src="../partials.js"></script>
 <style>
-a,.contact-btn,.table-link,.sort-btn{cursor: var(--cur-link);}
+a,.contact-btn,.sort-btn{cursor: var(--cur-link);}
 body{overflow-x:hidden}
 
 /* PAGE HEADER */
@@ -93,10 +93,12 @@ th[aria-sort="ascending"] .sort-ind,th[aria-sort="descending"] .sort-ind{opacity
 .data-table td{padding:14px 18px;font-size:14px;color:var(--text);vertical-align:middle}
 .td-name{font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;font-weight:700;color:var(--forest);font-size:14px}
 .td-service{color:var(--text-light);font-size:13px}
-.table-link{color:var(--leaf);text-decoration:none;font-size:13px;font-weight:500;transition:color 0.2s}
-.table-link:hover{color:var(--forest);text-decoration:underline}
-.td-email a{color:var(--text-light);text-decoration:none;font-size:13px;transition:color 0.2s}
-.td-email a:hover{color:var(--forest)}
+/* Contact: one icon button per way of reaching the person (order and glyphs: SITE_CONTACT_ICONS in partials.js) */
+.contact-icons{display:flex;gap:6px}
+.contact-icons .social-btn{width:32px;height:32px}
+.contact-icons .social-btn svg{width:15px;height:15px}
+.dm-link{color:var(--leaf);text-decoration:none;font-size:13px;font-weight:600;transition:color 0.2s}
+.dm-link:hover{color:var(--forest);text-decoration:underline}
 .no-results-row td{text-align:center;padding:40px 18px;color:var(--sage);font-style:italic}
 
 /* ANIM */
@@ -112,8 +114,18 @@ th[aria-sort="ascending"] .sort-ind,th[aria-sort="descending"] .sort-ind{opacity
   .data-table th,.data-table td{padding:10px 12px;font-size:12px}
   .td-name{font-size:13px}
   .table-wrap{overflow-x:auto}
-  .data-table{min-width:600px}
+  .data-table{min-width:0}
+  .data-table th:last-child,.data-table td:last-child{width:1%}   /* the icons column only as wide as its icons */
+  .contact-icons{flex-wrap:wrap;gap:4px;width:64px}               /* two icons a line */
+  .contact-icons .social-btn{width:30px;height:30px}
+  .contact-icons .social-btn svg{width:14px;height:14px}
+  .dm-link{font-size:12px}
+  .data-table th:first-child,.data-table td:first-child{padding-right:6px}
   .join-box{padding:22px 18px}
+}
+@media(max-width:360px){
+  .data-table th,.data-table td{padding:10px 8px}
+  .data-table th:first-child,.data-table td:first-child{padding-left:10px;padding-right:4px}
 }
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","@id":"https://brisbaneveganguide.com/pt/hire-a-vegan.html#webpage","url":"https://brisbaneveganguide.com/pt/hire-a-vegan.html","name":"Contrate um Vegano em Brisbane | Brisbane Vegan Guide","description":"Um diretório de veganos em Brisbane que oferecem todo tipo de serviço — apoie a economia solidária contratando sem crueldade.","inLanguage":"pt-BR","isPartOf":{"@id":"https://brisbaneveganguide.com/pt/#website"},"publisher":{"@type":"Organization","@id":"https://brisbaneveganguide.com/pt/#organization","name":"Brisbane Vegan Guide","url":"https://brisbaneveganguide.com/pt/"},"breadcrumb":{"@id":"https://brisbaneveganguide.com/pt/hire-a-vegan.html#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://brisbaneveganguide.com/pt/hire-a-vegan.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://brisbaneveganguide.com/pt/"},{"@type":"ListItem","position":2,"name":"Contrate um Vegano","item":"https://brisbaneveganguide.com/pt/hire-a-vegan.html"}]}]}</script>
@@ -236,85 +248,73 @@ th[aria-sort="ascending"] .sort-ind,th[aria-sort="descending"] .sort-ind{opacity
         <tr>
           <th data-sort="name" aria-sort="ascending"><button type="button" class="sort-btn" onclick="setSort('name')"><span data-i18n="th.name">Nome</span><span class="sort-ind" aria-hidden="true"></span></button></th>
           <th data-sort="service" aria-sort="none"><button type="button" class="sort-btn" onclick="setSort('service')"><span data-i18n="th.service">Serviço</span><span class="sort-ind" aria-hidden="true"></span></button></th>
-          <th data-sort="social" aria-sort="none"><button type="button" class="sort-btn" onclick="setSort('social')"><span data-i18n="th.social">Rede social</span><span class="sort-ind" aria-hidden="true"></span></button></th>
           <th data-i18n="th.contact">Contato</th>
         </tr>
       </thead>
       <tbody id="tableBody"><!-- built --><tr>
         <td class="td-name">Andy</td>
         <td class="td-service">Fotografia de comida</td>
-        <td><a href="https://instagram.com/photosbyandyfromhk" target="_blank" rel="noopener" class="table-link">@photosbyandyfromhk</a></td>
-        <td class="td-email"><a href="https://instagram.com/photosbyandyfromhk" target="_blank" rel="noopener">Mensagem no Instagram</a></td>
+        <td class="td-contact"><div class="contact-icons"><a href="https://instagram.com/photosbyandyfromhk" target="_blank" rel="noopener" class="social-btn contact-link contact-instagram" title="Instagram" aria-label="Instagram — Andy"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a></div></td>
       </tr>
     
       <tr>
         <td class="td-name">Ember Burris</td>
         <td class="td-service">Ilustração · Tatuagem</td>
-        <td><a href="https://instagram.com/embers.tattoo" target="_blank" rel="noopener" class="table-link">@embers.tattoo</a></td>
-        <td class="td-email"><a href="https://instagram.com/embers.tattoo" target="_blank" rel="noopener">Mensagem no Instagram</a></td>
+        <td class="td-contact"><div class="contact-icons"><a href="https://instagram.com/embers.tattoo" target="_blank" rel="noopener" class="social-btn contact-link contact-instagram" title="Instagram" aria-label="Instagram — Ember Burris"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a></div></td>
       </tr>
     
       <tr>
         <td class="td-name">Gabi Heather</td>
         <td class="td-service">Pet sitting · Limpeza</td>
-        <td><a href="https://www.instagram.com/gabiraechel/" target="_blank" rel="noopener" class="table-link">@gabiraechel</a></td>
-        <td class="td-email"><a href="https://www.instagram.com/gabiraechel/" target="_blank" rel="noopener">Mensagem no Instagram</a></td>
+        <td class="td-contact"><div class="contact-icons"><a href="https://www.instagram.com/gabiraechel/" target="_blank" rel="noopener" class="social-btn contact-link contact-instagram" title="Instagram" aria-label="Instagram — Gabi Heather"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a></div></td>
       </tr>
     
       <tr>
         <td class="td-name">Gabrielle Brianna Bock</td>
         <td class="td-service">Pet sitting</td>
-        <td><a href="https://www.instagram.com/gabriellebock_" target="_blank" rel="noopener" class="table-link">@gabriellebock_</a></td>
-        <td class="td-email"><a href="https://www.instagram.com/gabriellebock_" target="_blank" rel="noopener">Mensagem no Instagram</a></td>
+        <td class="td-contact"><div class="contact-icons"><a href="https://www.instagram.com/gabriellebock_" target="_blank" rel="noopener" class="social-btn contact-link contact-instagram" title="Instagram" aria-label="Instagram — Gabrielle Brianna Bock"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a></div></td>
       </tr>
     
       <tr>
         <td class="td-name">Julio Cesar Prava</td>
         <td class="td-service">Design gráfico · Web design · Redes sociais · Edição de vídeo</td>
-        <td><a href="https://instagram.com/sencientista" target="_blank" rel="noopener" class="table-link">@sencientista</a></td>
-        <td class="td-email"><a href="https://instagram.com/sencientista" target="_blank" rel="noopener">Mensagem no Instagram</a></td>
+        <td class="td-contact"><div class="contact-icons"><a href="tel:+61405658855" class="social-btn contact-link contact-phone" title="+61 405 658 855" aria-label="Telefone — Julio Cesar Prava: +61 405 658 855"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.4 2.1c.7-.2 1.4.1 1.8.7l2 3.4c.4.7.3 1.5-.3 2l-1.6 1.4c1 2.3 2.8 4.1 5.1 5.1l1.4-1.6c.5-.6 1.3-.7 2-.3l3.4 2c.6.4.9 1.1.7 1.8l-.6 2.3c-.3 1.1-1.3 1.9-2.5 1.9C9.9 20.6 3.4 14.1 3.2 5.2c0-1.2.8-2.2 1.9-2.5z"/></svg></a><a href="mailto:gdayjulio@gmail.com" class="social-btn contact-link contact-email" title="gdayjulio@gmail.com" aria-label="E-mail — Julio Cesar Prava: gdayjulio@gmail.com"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.9 3.8h14.2c.8 0 1.5.3 2 .8L12 11.4 2.9 4.6c.5-.5 1.2-.8 2-.8zM1.8 6.8 12 14.4l10.2-7.6v10.4a3 3 0 0 1-3 3H4.8a3 3 0 0 1-3-3z"/></svg></a><a href="https://instagram.com/sencientista" target="_blank" rel="noopener" class="social-btn contact-link contact-instagram" title="Instagram" aria-label="Instagram — Julio Cesar Prava"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a></div></td>
       </tr>
     
       <tr>
         <td class="td-name">Kelly James</td>
         <td class="td-service">Tatuagem</td>
-        <td><a href="https://instagram.com/kelly_mcquirktattoo" target="_blank" rel="noopener" class="table-link">@kelly_mcquirktattoo</a></td>
-        <td class="td-email"><a href="https://instagram.com/kelly_mcquirktattoo" target="_blank" rel="noopener">Mensagem no Instagram</a></td>
+        <td class="td-contact"><div class="contact-icons"><a href="https://instagram.com/kelly_mcquirktattoo" target="_blank" rel="noopener" class="social-btn contact-link contact-instagram" title="Instagram" aria-label="Instagram — Kelly James"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a></div></td>
       </tr>
     
       <tr>
         <td class="td-name">Lexie Lou</td>
         <td class="td-service">Redação · Gestão de redes sociais</td>
-        <td><a href="https://instagram.com/lexielou.workswithyou" target="_blank" rel="noopener" class="table-link">@lexielou.workswithyou</a></td>
-        <td class="td-email"><a href="https://instagram.com/lexielou.workswithyou" target="_blank" rel="noopener">Mensagem no Instagram</a></td>
+        <td class="td-contact"><div class="contact-icons"><a href="https://instagram.com/lexielou.workswithyou" target="_blank" rel="noopener" class="social-btn contact-link contact-instagram" title="Instagram" aria-label="Instagram — Lexie Lou"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a></div></td>
       </tr>
     
       <tr>
         <td class="td-name">Liz Anya</td>
         <td class="td-service">Performance drag · Apresentação de eventos</td>
-        <td><a href="https://instagram.com/the.liz.anya" target="_blank" rel="noopener" class="table-link">@the.liz.anya</a></td>
-        <td class="td-email"><a href="https://instagram.com/the.liz.anya" target="_blank" rel="noopener">Mensagem no Instagram</a></td>
+        <td class="td-contact"><div class="contact-icons"><a href="https://instagram.com/the.liz.anya" target="_blank" rel="noopener" class="social-btn contact-link contact-instagram" title="Instagram" aria-label="Instagram — Liz Anya"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a></div></td>
       </tr>
     
       <tr>
         <td class="td-name">Mandy Pentland</td>
         <td class="td-service">Hospitalidade · Planejamento de eventos · Consultoria · Pet sitting · Limpeza</td>
-        <td><a href="https://instagram.com/mamdymoo" target="_blank" rel="noopener" class="table-link">@mamdymoo</a></td>
-        <td class="td-email"><a href="https://instagram.com/mamdymoo" target="_blank" rel="noopener">Mensagem no Instagram</a></td>
+        <td class="td-contact"><div class="contact-icons"><a href="mailto:mirandapentland@gmail.com" class="social-btn contact-link contact-email" title="mirandapentland@gmail.com" aria-label="E-mail — Mandy Pentland: mirandapentland@gmail.com"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.9 3.8h14.2c.8 0 1.5.3 2 .8L12 11.4 2.9 4.6c.5-.5 1.2-.8 2-.8zM1.8 6.8 12 14.4l10.2-7.6v10.4a3 3 0 0 1-3 3H4.8a3 3 0 0 1-3-3z"/></svg></a><a href="https://instagram.com/mamdymoo" target="_blank" rel="noopener" class="social-btn contact-link contact-instagram" title="Instagram" aria-label="Instagram — Mandy Pentland"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a></div></td>
       </tr>
     
       <tr>
         <td class="td-name">Marianna Bombardini</td>
         <td class="td-service">Chef particular · Culinária italiana</td>
-        <td><a href="https://instagram.com/mannarancio" target="_blank" rel="noopener" class="table-link">@mannarancio</a></td>
-        <td class="td-email"><a href="https://instagram.com/mannarancio" target="_blank" rel="noopener">Mensagem no Instagram</a></td>
+        <td class="td-contact"><div class="contact-icons"><a href="https://instagram.com/mannarancio" target="_blank" rel="noopener" class="social-btn contact-link contact-instagram" title="Instagram" aria-label="Instagram — Marianna Bombardini"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a></div></td>
       </tr>
     
       <tr>
         <td class="td-name">Seu nome aqui</td>
         <td class="td-service">Seu serviço aqui</td>
-        <td><a href="#" target="_blank" rel="noopener" class="table-link">Mande uma DM!</a></td>
-        <td class="td-email"><a href="https://instagram.com/brisbaneveg" target="_blank" rel="noopener">Mensagem no Instagram</a></td>
+        <td class="td-contact"><a class="dm-link" href="https://instagram.com/brisbaneveg" target="_blank" rel="noopener">Mande uma DM!</a></td>
       </tr><!-- /built --></tbody>
     </table>
   </div>
@@ -357,17 +357,17 @@ th[aria-sort="ascending"] .sort-ind,th[aria-sort="descending"] .sort-ind{opacity
 <script>
 // ── DATA ──
 const professionals = [
-  { name: "Julio Cesar Prava", service: "Graphic Design · Web Design · Social Media · Video Editing", servicePt: "Design gráfico · Web design · Redes sociais · Edição de vídeo", category: "Design", social: "https://instagram.com/sencientista", socialLabel: "@sencientista" },
-  { name: "Mandy Pentland", service: "Hospitality · Event Planning · Consulting · Pet Sitting · Cleaning", servicePt: "Hospitalidade · Planejamento de eventos · Consultoria · Pet sitting · Limpeza", category: "Hospitality", social: "https://instagram.com/mamdymoo", socialLabel: "@mamdymoo" },
-  { name: "Andy", service: "Food Photography", servicePt: "Fotografia de comida", category: "Photography", social: "https://instagram.com/photosbyandyfromhk", socialLabel: "@photosbyandyfromhk" },
-  { name: "Lexie Lou", service: "Writing · Social Media Management", servicePt: "Redação · Gestão de redes sociais", category: "Content", social: "https://instagram.com/lexielou.workswithyou", socialLabel: "@lexielou.workswithyou" },
-  { name: "Kelly James", service: "Tattooing", servicePt: "Tatuagem", category: "Art", social: "https://instagram.com/kelly_mcquirktattoo", socialLabel: "@kelly_mcquirktattoo" },
-  { name: "Marianna Bombardini", service: "Private Chef · Italian Cuisine", servicePt: "Chef particular · Culinária italiana", category: "Food", social: "https://instagram.com/mannarancio", socialLabel: "@mannarancio" },
-  { name: "Liz Anya", service: "Drag Performance · Event Hosting", servicePt: "Performance drag · Apresentação de eventos", category: "Events", social: "https://instagram.com/the.liz.anya", socialLabel: "@the.liz.anya" },
-  { name: "Ember Burris", service: "Illustration · Tattooing", servicePt: "Ilustração · Tatuagem", category: "Art", social: "https://instagram.com/embers.tattoo", socialLabel: "@embers.tattoo" },
-  { name: "Gabi Heather", service: "Pet Sitting · Cleaning", servicePt: "Pet sitting · Limpeza", category: "Pets", social: "https://www.instagram.com/gabiraechel/", socialLabel: "@gabiraechel" },
-  { name: "Gabrielle Brianna Bock", service: "Pet Sitting", servicePt: "Pet sitting", category: "Pets", social: "https://www.instagram.com/gabriellebock_", socialLabel: "@gabriellebock_" },
-  { name: "Your Name Here", namePt: "Seu nome aqui", service: "Your service goes here", servicePt: "Seu serviço aqui", category: "Other", social: "#", socialLabel: "Send us a DM!", socialLabelPt: "Mande uma DM!" }
+  { name: "Julio Cesar Prava", service: "Graphic Design · Web Design · Social Media · Video Editing", servicePt: "Design gráfico · Web design · Redes sociais · Edição de vídeo", category: "Design", contact: { phone: "+61 405 658 855", email: "gdayjulio@gmail.com", instagram: "https://instagram.com/sencientista" } },
+  { name: "Mandy Pentland", service: "Hospitality · Event Planning · Consulting · Pet Sitting · Cleaning", servicePt: "Hospitalidade · Planejamento de eventos · Consultoria · Pet sitting · Limpeza", category: "Hospitality", contact: { email: "mirandapentland@gmail.com", instagram: "https://instagram.com/mamdymoo" } },
+  { name: "Andy", service: "Food Photography", servicePt: "Fotografia de comida", category: "Photography", contact: { instagram: "https://instagram.com/photosbyandyfromhk" } },
+  { name: "Lexie Lou", service: "Writing · Social Media Management", servicePt: "Redação · Gestão de redes sociais", category: "Content", contact: { instagram: "https://instagram.com/lexielou.workswithyou" } },
+  { name: "Kelly James", service: "Tattooing", servicePt: "Tatuagem", category: "Art", contact: { instagram: "https://instagram.com/kelly_mcquirktattoo" } },
+  { name: "Marianna Bombardini", service: "Private Chef · Italian Cuisine", servicePt: "Chef particular · Culinária italiana", category: "Food", contact: { instagram: "https://instagram.com/mannarancio" } },
+  { name: "Liz Anya", service: "Drag Performance · Event Hosting", servicePt: "Performance drag · Apresentação de eventos", category: "Events", contact: { instagram: "https://instagram.com/the.liz.anya" } },
+  { name: "Ember Burris", service: "Illustration · Tattooing", servicePt: "Ilustração · Tatuagem", category: "Art", contact: { instagram: "https://instagram.com/embers.tattoo" } },
+  { name: "Gabi Heather", service: "Pet Sitting · Cleaning", servicePt: "Pet sitting · Limpeza", category: "Pets", contact: { instagram: "https://www.instagram.com/gabiraechel/" } },
+  { name: "Gabrielle Brianna Bock", service: "Pet Sitting", servicePt: "Pet sitting", category: "Pets", contact: { instagram: "https://www.instagram.com/gabriellebock_" } },
+  { name: "Your Name Here", namePt: "Seu nome aqui", service: "Your service goes here", servicePt: "Seu serviço aqui", category: "Other", example: true, contact: { instagram: "https://instagram.com/brisbaneveg" }, contactText: "Send us a DM!", contactTextPt: "Mande uma DM!" }
 ];
 
 const categories = [...new Set(professionals.map(p => p.category))].sort();
@@ -417,7 +417,6 @@ function filterTable() {
   const showingLabel = currentLang === 'pt' ? 'Exibindo' : 'Showing';
   const ofLabel = currentLang === 'pt' ? 'de' : 'of';
   const profLabel = currentLang === 'pt' ? 'profissionais' : 'professionals';
-  const contactLabel = currentLang === 'pt' ? 'Mensagem no Instagram' : 'DM on Instagram';
 
   const filtered = professionals.filter(p => {
     const matchQ = !q || [p.name, rowText(p, 'name'), p.service, rowText(p, 'service'), p.category, categoryLabel(p.category)].some(t => t.toLowerCase().includes(q));
@@ -425,27 +424,28 @@ function filterTable() {
     return matchQ && matchCat;
   });
 
-  const keyOf = p => sortKey === 'name' ? rowText(p, 'name') : sortKey === 'service' ? rowText(p, 'service') : p.socialLabel.replace(/^@/, '');
-  filtered.sort((a, b) => ((a.social === '#') - (b.social === '#')) ||
+  const keyOf = p => sortKey === 'service' ? rowText(p, 'service') : rowText(p, 'name');
+  filtered.sort((a, b) => (!!a.example - !!b.example) ||
     sortDir * keyOf(a).localeCompare(keyOf(b), undefined, { sensitivity: 'base', numeric: true }));
 
   const tbody = document.getElementById('tableBody');
 
   if (filtered.length === 0) {
-    tbody.innerHTML = `<tr class="no-results-row"><td colspan="4">${noResultsLabel}</td></tr>`;
+    tbody.innerHTML = `<tr class="no-results-row"><td colspan="3">${noResultsLabel}</td></tr>`;
   } else {
     tbody.innerHTML = filtered.map(p => `
       <tr>
         <td class="td-name">${rowText(p, 'name')}</td>
         <td class="td-service">${rowText(p, 'service')}</td>
-        <td><a href="${p.social}" target="_blank" rel="noopener" class="table-link">${rowText(p, 'socialLabel')}</a></td>
-        <td class="td-email"><a href="${p.social === '#' ? 'https://instagram.com/brisbaneveg' : p.social}" target="_blank" rel="noopener">${contactLabel}</a></td>
+        <td class="td-contact">${p.example
+          ? `<a class="dm-link" href="${p.contact.instagram}" target="_blank" rel="noopener">${rowText(p, 'contactText')}</a>`
+          : `<div class="contact-icons">${siteContactLinks(p.contact, p.name, currentLang)}</div>`}</td>
       </tr>
     `).join('');
   }
 
   // The example row ("Your Name Here") is an invitation, not a professional: it is not counted
-  const isReal = p => p.social !== '#';
+  const isReal = p => !p.example;
   document.getElementById('resultsCount').textContent =
     `${showingLabel} ${filtered.filter(isReal).length} ${ofLabel} ${professionals.filter(isReal).length} ${profLabel}`;
 }
@@ -474,7 +474,6 @@ const i18n = { pt: {
   "search.aria": "Buscar por nome ou serviço",
   "th.name": "Nome",
   "th.service": "Serviço",
-  "th.social": "Rede social",
   "th.contact": "Contato",
   "footer.privacy": "Política de Privacidade",
   "footer.tagline": "Um mundo melhor para os animais",

@@ -188,6 +188,37 @@ const SITE_TITLE_PT = {
 const SITE_WEB_SVG = '<svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg>';
 const SITE_INSTAGRAM_SVG ='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg>';
 
+// ── CONTACT ICONS ──
+// One solid 24-unit glyph per way of reaching someone, all drawn alike (Hire a Vegan uses them; any list of
+// contacts can). The order is fixed: website first, then phone, Telegram, email, LinkedIn and Instagram.
+// A new way of contact gets its glyph here and its place in SITE_CONTACT_ORDER.
+const SITE_CONTACT_ICONS = {
+  site: SITE_WEB_SVG,
+  phone: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.4 2.1c.7-.2 1.4.1 1.8.7l2 3.4c.4.7.3 1.5-.3 2l-1.6 1.4c1 2.3 2.8 4.1 5.1 5.1l1.4-1.6c.5-.6 1.3-.7 2-.3l3.4 2c.6.4.9 1.1.7 1.8l-.6 2.3c-.3 1.1-1.3 1.9-2.5 1.9C9.9 20.6 3.4 14.1 3.2 5.2c0-1.2.8-2.2 1.9-2.5z"/></svg>',
+  telegram: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M12 1.5a10.5 10.5 0 1 1 0 21 10.5 10.5 0 0 1 0-21zM5.6 11.6c-.7.3-.7.8 0 1l3.1 1 1.2 3.9c.2.5.6.6 1 .3l1.9-1.5 3.3 2.4c.6.4 1.1.2 1.3-.5l2.2-10.3c.2-.9-.3-1.3-1-1zM10 14.1l6.2-4.9-4.5 5.6-.4 2.3z"/></svg>',
+  email: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.9 3.8h14.2c.8 0 1.5.3 2 .8L12 11.4 2.9 4.6c.5-.5 1.2-.8 2-.8zM1.8 6.8 12 14.4l10.2-7.6v10.4a3 3 0 0 1-3 3H4.8a3 3 0 0 1-3-3z"/></svg>',
+  linkedin: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M4.5 1.5h15a3 3 0 0 1 3 3v15a3 3 0 0 1-3 3h-15a3 3 0 0 1-3-3v-15a3 3 0 0 1 3-3zM7 5.2a1.7 1.7 0 1 0 0 3.4 1.7 1.7 0 0 0 0-3.4zM5.6 10h2.8v8.5H5.6zM10.4 10h2.7v1.2c.5-.9 1.5-1.5 2.8-1.5 2 0 3.1 1.3 3.1 3.6v5.2h-2.8v-4.7c0-1.1-.4-1.8-1.4-1.8s-1.6.7-1.6 1.8v4.7h-2.8z"/></svg>',
+  instagram: '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg>',
+};
+const SITE_CONTACT_ORDER = ['site', 'phone', 'telegram', 'email', 'linkedin', 'instagram'];
+const SITE_CONTACT_LABELS = {
+  en: { site: 'Website', phone: 'Phone', telegram: 'Telegram', email: 'Email', linkedin: 'LinkedIn', instagram: 'Instagram' },
+  pt: { site: 'Site', phone: 'Telefone', telegram: 'Telegram', email: 'E-mail', linkedin: 'LinkedIn', instagram: 'Instagram' },
+};
+
+// Links of a contact object such as { phone: '+61 400 000 000', email: 'name@example.com', instagram: 'https://…' },
+// as icon buttons in the fixed order. Phone and email become tel:/mailto: links and show the number or address on hover.
+function siteContactLinks(contact, name, lang) {
+  const labels = SITE_CONTACT_LABELS[lang === 'pt' ? 'pt' : 'en'];
+  return SITE_CONTACT_ORDER.filter((k) => contact && contact[k]).map((k) => {
+    const v = contact[k];
+    const href = k === 'phone' ? 'tel:' + v.replace(/[^+\d]/g, '') : k === 'email' ? 'mailto:' + v : v;
+    const tip = k === 'phone' || k === 'email' ? v : labels[k];
+    const ext = /^https?:/.test(href) ? ' target="_blank" rel="noopener"' : '';
+    return `<a href="${href}"${ext} class="social-btn contact-link contact-${k}" title="${tip}" aria-label="${labels[k]}${name ? ' — ' + name : ''}${tip !== labels[k] ? ': ' + tip : ''}">${SITE_CONTACT_ICONS[k]}</a>`;
+  }).join('');
+}
+
 // Same pages as the hero index on the home page, same numbering/labels.
 const SITE_FOOTER_NAV = [
   { href: 'food.html', label: 'Eat & Drink' },
