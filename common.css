@@ -405,16 +405,27 @@ body .page-header {
   padding: 96px max(24px, calc((100% - 1100px) / 2 + 40px)) 40px;
   position: relative;
 }
+/* icon tile and title share the first line; everything else spans the full width below */
+body .page-header { display: grid; grid-template-columns: auto 1fr; column-gap: 18px; align-items: center; }
+body .page-header > * { grid-column: 1 / -1; }
+body .page-header > .page-icon { grid-column: 1; grid-row: 1; }
+body .page-header > .page-title { grid-column: 2; grid-row: 1; }
 body .page-icon {
   --ic-b: #fff;
   display: flex; align-items: center; justify-content: center;
-  width: 76px; height: 76px; margin: 0 0 18px;
-  background: var(--accent); color: var(--brand-ink); border-radius: 22px;
+  width: 68px; height: 68px; margin: 0 0 16px;
+  background: var(--accent); color: var(--brand-ink); border-radius: 20px;
 }
-body .page-icon .ico { width: 46px; height: 46px; }
+body .page-icon .ico { width: 42px; height: 42px; }
 body .page-title {
-  font-size: clamp(38px, 8.2vw, 104px); line-height: 0.95; letter-spacing: -0.01em;
-  color: var(--ink); margin: 0 0 16px; max-width: 12ch; overflow-wrap: anywhere;
+  font-size: clamp(28px, 4.6vw, 60px); line-height: 1; letter-spacing: -0.01em;
+  color: var(--ink); margin: 0 0 16px; max-width: none; overflow-wrap: anywhere;
+}
+@media (max-width: 600px) {
+  body .page-header { column-gap: 12px; }
+  body .page-icon { width: 50px; height: 50px; border-radius: 15px; }
+  body .page-icon .ico { width: 31px; height: 31px; }
+  body .page-title { font-size: clamp(24px, 7vw, 34px); }
 }
 body .page-tagline {
   display: inline-block; font-family: 'Cabin', sans-serif; text-transform: none;
@@ -593,3 +604,7 @@ body .contact-btn:hover {
   background: var(--lime); color: var(--brand-ink); border: none;
   transform: translate(-2px, -2px); box-shadow: 4px 4px 0 var(--accent2);
 }
+
+/* no gradient bar on top of cards on hover */
+.card::before, .author-card::before, .card:hover::before, .author-card:hover::before { display: none !important; }
+body .page-header > .page-tagline { justify-self: start; }
