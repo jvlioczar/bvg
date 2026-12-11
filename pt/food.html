@@ -49,7 +49,9 @@
     padding: 90px 40px 0;
   }
   .page-count {
-    margin-top: 7px;   /* with the taller lines, the text sits 10px below the description, as on Community and People */
+    /* the lines are taller here (the text can wrap), so the margins take that back: the text sits 10px below the
+       description and the coloured block ends at the same distance below it as on Community and People */
+    margin-top: 7px; margin-bottom: -5px;
     font-size: 13px; line-height: 1.7; color: var(--sage); font-weight: 500;
   }
   .page-count a { color: inherit; text-decoration: none; }
