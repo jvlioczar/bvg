@@ -265,8 +265,8 @@ html[data-tabs-autohide] .nav-tabs {
   max-height: 80px;
   transition: max-height 0.3s ease, padding 0.3s ease, opacity 0.2s ease, visibility 0s linear 0s;
 }
-/* home page on computers: no tab row (the hero lists the sections); phones and tablets keep it */
-@media (min-width: 901px) {
+/* home page on phones and tablets: no tab row (the hero lists the sections); computers keep it */
+@media (max-width: 900px) {
   html[data-home] .nav-tabs { display: none; }
 }
 html[data-tabs-autohide] .nav.scrolled .nav-tabs {
