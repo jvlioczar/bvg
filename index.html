@@ -21,24 +21,24 @@
 <meta name="twitter:image" content="https://brisbaneveganguide.com/images/og-image.png">
 <link rel="canonical" href="https://brisbaneveganguide.com/">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
-<meta name="theme-color" content="#1a3a2a">
+<meta name="theme-color" content="#1f2d1a">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://brisbaneveganguide.com/#website","url":"https://brisbaneveganguide.com/","name":"Brisbane Vegan Guide","description":"Your compass to vegan living in Brisbane and surrounds - the best vegan restaurants, cafes, community groups and people, in English and Portuguese.","inLanguage":["en","pt"],"publisher":{"@id":"https://brisbaneveganguide.com/#organization"}},{"@type":"Organization","@id":"https://brisbaneveganguide.com/#organization","name":"Brisbane Vegan Guide","url":"https://brisbaneveganguide.com/","logo":{"@type":"ImageObject","url":"https://brisbaneveganguide.com/apple-touch-icon.png","width":180,"height":180},"sameAs":["https://instagram.com/brisbaneveg"]}]}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Boldonse&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,700;1,9..144,400&family=Albert+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=BBH+Hegarty&family=Archivo+Black&family=Cabin:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="common.css">
 <link rel="icon" type="image/svg+xml" href="icon-bvg.svg">
 <script src="partials.js"></script>
 <style>
   .section-cta, .card-btn {
-    cursor: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'><g transform='translate(4,2) rotate(45 12 14)'><path d='M12 0C6.5 0 2 4.5 2 10c0 7.5 10 18 10 18s10-10.5 10-18C22 4.5 17.5 0 12 0z' fill='%23d4a847'/></g></svg>") 6 26, pointer;
+    cursor: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'><g transform='translate(4,2) rotate(45 12 14)'><path d='M12 0C6.5 0 2 4.5 2 10c0 7.5 10 18 10 18s10-10.5 10-18C22 4.5 17.5 0 12 0z' fill='%23ff5e4a'/></g></svg>") 6 26, pointer;
   }
 
   .page {
-    font-family: 'Albert Sans', sans-serif;
+    font-family: 'Cabin', sans-serif;
     color: var(--text);
     background: var(--cream);
     min-height: 100vh;
@@ -59,9 +59,9 @@
     content: '';
     position: absolute; top: 0; left: 0; right: 0; bottom: 0;
     background:
-      radial-gradient(ellipse at 20% 50%, rgba(74, 140, 92, 0.07) 0%, transparent 60%),
-      radial-gradient(ellipse at 80% 30%, rgba(212, 168, 71, 0.05) 0%, transparent 50%),
-      radial-gradient(ellipse at 50% 80%, rgba(196, 113, 74, 0.04) 0%, transparent 50%);
+      radial-gradient(ellipse at 20% 50%, rgba(var(--accent-rgb), 0.07) 0%, transparent 60%),
+      radial-gradient(ellipse at 80% 30%, rgba(var(--accent2-rgb), 0.05) 0%, transparent 50%),
+      radial-gradient(ellipse at 50% 80%, rgba(255, 94, 74, 0.04) 0%, transparent 50%);
     pointer-events: none;
   }
   .hero-illustration {
@@ -74,7 +74,7 @@
     object-fit: contain;
   }
   .hero h1 {
-    font-family: 'Fraunces', serif;
+    font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;
     font-size: clamp(32px, 4.5vw, 58px);
     font-weight: 700; line-height: 1.05;
     letter-spacing: -2px; color: var(--forest);
@@ -87,7 +87,7 @@
     font-style: italic; font-weight: 300;
   }
   .hero-sub {
-    font-family: 'Boldonse', system-ui;
+    font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;
     font-size: clamp(12px, 1.5vw, 16px);
     font-weight: 400; font-style: normal;
     color: var(--sage);
@@ -117,7 +117,7 @@
     font-size: 12px; font-weight: 600;
     color: var(--forest);
     padding: 7px 16px;
-    background: rgba(26, 58, 42, 0.06);
+    background: rgba(var(--ink-rgb), 0.06);
     border-radius: 24px;
     transition: all 0.25s;
   }
@@ -127,7 +127,7 @@
     transform: translateY(-1px);
   }
   .hero-index-num {
-    font-family: 'Boldonse', system-ui;
+    font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;
     font-size: 8px;
     opacity: 0.5;
   }
@@ -159,24 +159,24 @@
     flex-wrap: wrap; gap: 12px;
   }
   .section-label {
-    font-family: 'Fraunces', serif;
+    font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;
     font-size: clamp(24px, 3.5vw, 36px);
     font-weight: 700; color: var(--forest);
     letter-spacing: -1px;
   }
   .section-tagline {
-    font-family: 'Boldonse', system-ui;
+    font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;
     font-weight: 400; font-style: normal;
     font-size: 13px; color: var(--sage);
     margin-top: 2px;
   }
   .section-cta {
     text-decoration: none;
-    font-family: 'Boldonse', system-ui;
+    font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;
     font-size: 12px; font-weight: 400;
     color: var(--forest);
     padding: 10px 22px;
-    border: 1.5px solid var(--forest);
+    border: none;
     border-radius: 30px;
     transition: all 0.3s ease;
     background: transparent; white-space: nowrap;
@@ -184,7 +184,7 @@
   .section-cta:hover {
     background: var(--forest); color: var(--cream);
     transform: translateY(-2px);
-    box-shadow: 0 6px 20px rgba(26, 58, 42, 0.2);
+    box-shadow: 4px 4px 0 var(--ink);
   }
 
   /* ── CARDS ── */
@@ -197,7 +197,7 @@
   .card {
     background: white; border-radius: 14px;
     padding: 16px;
-    border: 1px solid rgba(42, 42, 40, 0.06);
+    border: none;
     transition: all 0.35s ease;
     position: relative; overflow: hidden;
     text-decoration: none; color: inherit;
@@ -213,8 +213,8 @@
   }
   .card:hover {
     transform: translateY(-4px);
-    box-shadow: 0 12px 40px rgba(26, 58, 42, 0.1);
-    border-color: rgba(74, 140, 92, 0.15);
+    box-shadow: 4px 4px 0 var(--ink);
+    border-color: rgba(var(--accent-rgb), 0.15);
   }
   .card:hover::before { transform: scaleX(1); }
 
@@ -227,7 +227,7 @@
     border-radius: 50%;
     overflow: hidden;
     flex-shrink: 0;
-    border: 1px solid rgba(42, 42, 40, 0.08);
+    border: none;
     background: white;
   }
   .card-logo img { width: 100%; height: 100%; object-fit: cover; display: block; }
@@ -237,20 +237,20 @@
     background: linear-gradient(135deg, var(--leaf-light), var(--teal));
     display: flex; align-items: center; justify-content: center;
     color: var(--cream);
-    font-family: 'Fraunces', serif;
+    font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;
     font-size: 14px; font-weight: 700;
     flex-shrink: 0;
-    border: 1px solid rgba(42, 42, 40, 0.08);
+    border: none;
   }
   .card-rating { display: flex; align-items: center; gap: 6px; }
   .card-stars { display: inline-flex; gap: 2px; }
   .card-stars .star-icon { width: 14px; height: 14px; }
   .card-rating-num {
-    font-family: 'Fraunces', serif;
+    font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;
     font-size: 14px; font-weight: 700; color: var(--forest);
   }
   .card-name {
-    font-family: 'Fraunces', serif;
+    font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;
     font-size: 17px; font-weight: 700;
     color: var(--forest); margin-bottom: 2px;
   }
@@ -278,7 +278,7 @@
     padding: 5px 16px;
     background: var(--forest);
     color: var(--cream);
-    border: 1.5px solid var(--forest);
+    border: none;
     border-radius: 24px;
     font-size: 12px; font-weight: 600;
     text-decoration: none;
@@ -286,10 +286,10 @@
     transition: all 0.3s ease;
   }
   .card-btn:hover {
-    background: rgba(26, 58, 42, 0.08); color: var(--forest);
+    background: rgba(var(--ink-rgb), 0.08); color: var(--forest);
     border-color: var(--forest);
     transform: translateY(-1px);
-    box-shadow: 0 4px 14px rgba(26, 58, 42, 0.15);
+    box-shadow: 4px 4px 0 var(--ink);
   }
   /* Arrow after the label, same shape as the "Few vegan options" buttons; takes the button's text colour */
   .card-btn { gap: 6px; }
@@ -323,14 +323,14 @@
     margin-bottom: 36px;
   }
   .explore-label {
-    font-family: 'Boldonse', system-ui;
+    font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;
     font-size: 12px;
     letter-spacing: 1px;
     color: var(--gold);
     margin-bottom: 8px;
   }
   .explore-title {
-    font-family: 'Fraunces', serif;
+    font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;
     font-size: clamp(24px, 3.5vw, 34px);
     font-weight: 700;
     letter-spacing: -0.5px;
@@ -343,8 +343,8 @@
     margin: 0 auto;
   }
   .explore-card {
-    background: rgba(245, 240, 232, 0.06);
-    border: 1px solid rgba(245, 240, 232, 0.08);
+    background: rgba(var(--paper-rgb), 0.06);
+    border: 1px solid rgba(var(--paper-rgb), 0.08);
     border-radius: 16px;
     padding: 28px 24px;
     transition: all 0.35s ease;
@@ -354,13 +354,13 @@
     color: var(--cream);
   }
   .explore-card:hover {
-    background: rgba(245, 240, 232, 0.1);
+    background: rgba(var(--paper-rgb), 0.1);
     transform: translateY(-4px);
-    box-shadow: 0 12px 36px rgba(0, 0, 0, 0.15);
+    box-shadow: 4px 4px 0 var(--ink);
   }
   .explore-card-emoji { font-size: 32px; margin-bottom: 14px; }
   .explore-card-title {
-    font-family: 'Fraunces', serif;
+    font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;
     font-size: 20px; font-weight: 700;
     margin-bottom: 10px;
     line-height: 1.25;
@@ -413,6 +413,109 @@
     .explore-card { padding: 22px 20px; }
     .footer { padding: 32px 24px; }
   }
+
+  /* ══ FLAT HOME ══ pastel bands per section, giant capitals, flat icon tiles (palette: see common.css) */
+  .hero::before, .hero::after { display: none; }
+  .hero {
+    justify-content: flex-start; padding: 96px 40px 56px; min-height: 0;
+    background: var(--paper);
+    border-bottom: none;
+  }
+  .hero-illustration { width: 280px; height: 187px; margin-bottom: 4px; }
+  .hero h1 {
+    font-size: clamp(26px, 5.6vw, 78px); line-height: 1; letter-spacing: -0.01em;
+    font-weight: 400; color: var(--ink); white-space: nowrap; max-width: none; margin-bottom: 22px;
+  }
+  .hero h1 .accent {
+    display: inline-block; font-style: normal; font-weight: 400; color: var(--ink);
+    background: var(--accent); border-radius: 18px;
+    padding: 0 0.12em; margin: 0.04em 0;
+  }
+  .hero-sub {
+    font-family: 'Cabin', sans-serif; text-transform: none; font-weight: 700;
+    font-size: clamp(16px, 2vw, 22px); letter-spacing: 0; color: var(--ink);
+    background: none; border-radius: 0; padding: 0; margin-bottom: 18px;
+  }
+  .hero-desc { font-size: 17px; color: var(--ink); max-width: 640px; }
+
+  /* the seven sections as flat colour tiles with their icon */
+  .hero-index {
+    display: grid; grid-template-columns: repeat(12, 1fr); gap: 14px;
+    width: 100%; max-width: 1040px; margin-top: 34px;
+  }
+  .hero-index a {
+    --ic-b: #fff;
+    display: flex; flex-direction: column; align-items: flex-start; justify-content: space-between; gap: 18px;
+    min-height: 140px; padding: 16px 18px; border: 2px solid transparent; border-radius: 28px;
+    background: var(--c); color: var(--brand-ink); text-align: left; text-decoration: none;
+    font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase; font-size: clamp(14px, 1.7vw, 20px); font-weight: 400; line-height: 1.05;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  }
+  .hero-index a:hover { transform: translate(-3px, -3px); box-shadow: 5px 5px 0 var(--ink);  background: var(--c); color: var(--brand-ink); }
+  .hero-index a { grid-column: span 3; }
+  .hero-index a:nth-child(-n+3) { grid-column: span 4; min-height: 190px; padding: 20px 22px; font-size: clamp(16px, 2vw, 24px); }
+  .hero-index a:nth-child(-n+3) .tile-ico .ico { width: 68px; height: 68px; }
+  .hero-index a:nth-child(1) { --c: var(--c-food); }
+  .hero-index a:nth-child(2) { --c: var(--c-community); }
+  .hero-index a:nth-child(3) { --c: var(--c-people); }
+  .hero-index a:nth-child(4) { --c: var(--c-kit); }
+  .hero-index a:nth-child(5) { --c: var(--c-map); }
+  .hero-index a:nth-child(6) { --c: var(--c-finder); }
+  .hero-index a:nth-child(7) { --c: var(--c-hire); }
+  .tile-ico .ico { width: 52px; height: 52px; display: block; }
+  .scroll-hint { display: none; }
+
+  /* each home band is the pastel of its section (see .t-* classes in common.css) */
+  .section { background: var(--paper); border-bottom: none; padding: 64px 40px; }
+  .leaf-divider { display: none; }
+  .section-label { font-weight: 400; letter-spacing: -0.005em; font-size: clamp(30px, 5vw, 60px); line-height: 0.98; color: var(--ink); }
+  .section-tagline { font-family: 'Cabin', sans-serif; text-transform: none; font-weight: 700; font-size: 16px; color: var(--ink-soft); margin-top: 8px; }
+  .section-cta {
+    background: var(--accent); color: var(--ink); border: 2px solid transparent; border-radius: 999px;
+    font-weight: 400; letter-spacing: 0.04em;
+  }
+  .section-cta:hover { background: var(--accent); color: var(--ink);  transform: translate(-2px, -2px); box-shadow: 4px 4px 0 var(--ink); }
+  .card::before { display: none; }
+  .card-btn { background: var(--accent); color: var(--ink); border: 2px solid transparent; border-radius: 10px; font-weight: 700; }
+  .card-btn:hover { background: var(--accent); color: var(--ink);  box-shadow: 3px 3px 0 var(--ink); }
+  .card-avatar { background: var(--accent); color: var(--ink); border: none; }
+  .card-logo { border: none; }
+
+  /* "Go deeper": four more flat tiles */
+  .explore { background: var(--paper); color: var(--ink); border-bottom: none; padding: 72px 40px; }
+  .explore-label {
+    display: inline-block; font-size: 12px; letter-spacing: 0.06em; color: var(--paper); background: var(--ink);
+    padding: 6px 12px; border-radius: 8px; margin-bottom: 14px;
+  }
+  .explore-title { font-weight: 400; font-size: clamp(32px, 5.5vw, 68px); line-height: 0.98; letter-spacing: -0.005em; }
+  .explore-card {
+    --ic-b: #fff;
+    background: var(--c); color: var(--brand-ink); border: 2px solid transparent; border-radius: 28px;
+    padding: 24px;
+  }
+  .explore-card:hover { background: var(--c); transform: translate(-3px, -3px); box-shadow: 5px 5px 0 var(--ink);  }
+  .explore-card:nth-child(1) { --c: var(--c-kit); }
+  .explore-card:nth-child(2) { --c: var(--c-map); }
+  .explore-card:nth-child(3) { --c: var(--c-finder); }
+  .explore-card:nth-child(4) { --c: var(--c-hire); }
+  .explore-card-emoji { display: none; }
+  .explore-card .tile-ico { margin-bottom: 14px; }
+  .explore-card-title { font-weight: 400; font-size: 22px; color: var(--brand-ink); }
+  .explore-card-desc { opacity: 1; color: var(--brand-ink); font-size: 14px; line-height: 1.55; }
+  .explore-card-cta { color: var(--brand-ink); font-weight: 700; background: rgba(255,255,255,0.65); border-radius: 999px; padding: 6px 14px; align-self: flex-start; }
+  @media (max-width: 768px) {
+    .hero { padding: 84px 20px 44px; }
+    .hero h1 { white-space: normal; font-size: clamp(30px, 9.5vw, 56px); line-height: 0.98; max-width: 11ch; }
+    .hero-index { gap: 10px; }
+    .hero-index a, .hero-index a:nth-child(-n+3) { grid-column: span 6; }
+    .hero-index a:nth-child(3) { grid-column: span 12; }
+    .hero-index a { min-height: 112px; border-radius: 22px; padding: 12px 14px; font-size: 14px; }
+    .hero-index a:nth-child(-n+3) { min-height: 130px; font-size: 15px; }
+    .tile-ico .ico { width: 40px; height: 40px; }
+    .hero-illustration { width: 200px; height: 133px; }
+    .section { padding: 48px 20px; }
+    .explore { padding: 48px 20px; }
+  }
 </style>
 </head>
 <body>
@@ -432,13 +535,13 @@
     <p class="hero-sub" data-i18n="hero.subtitle">Your compass to vegan living in Brisbane&nbsp;and&nbsp;surrounds</p>
     <p class="hero-desc" data-i18n="hero.description">Discover the best vegan-friendly cafés, restaurants, sanctuaries, organisations, and inspiring people shaping the compassionate community of Brisbane — Meanjin.</p>
     <div class="hero-index">
-      <a href="food.html" data-i18n-href="food"><span class="hero-index-num" aria-hidden="true">01</span> <span data-i18n="food.label">Eat & Drink</span></a>
-      <a href="community.html" data-i18n-href="community"><span class="hero-index-num" aria-hidden="true">02</span> <span data-i18n="groups.label">Community</span></a>
-      <a href="people.html" data-i18n-href="people"><span class="hero-index-num" aria-hidden="true">03</span> <span data-i18n="people.label">People</span></a>
-      <a href="vegan-kit.html" data-i18n-href="kit"><span class="hero-index-num" aria-hidden="true">04</span> <span data-i18n="kit.label">Vegan Kit</span></a>
-      <a href="vegan-map.html" data-i18n-href="map"><span class="hero-index-num" aria-hidden="true">05</span> <span data-i18n="map.label">Vegan Map</span></a>
-      <a href="vegan-finder.html" data-i18n-href="finder"><span class="hero-index-num" aria-hidden="true">06</span> <span data-i18n="finder.label">Vegan Finder</span></a>
-      <a href="hire-a-vegan.html" data-i18n-href="hire"><span class="hero-index-num" aria-hidden="true">07</span> <span data-i18n="hire.label">Hire a Vegan</span></a>
+      <a href="food.html" data-i18n-href="food"><span data-i18n="food.label">Eat & Drink</span></a>
+      <a href="community.html" data-i18n-href="community"><span data-i18n="groups.label">Community</span></a>
+      <a href="people.html" data-i18n-href="people"><span data-i18n="people.label">People</span></a>
+      <a href="vegan-kit.html" data-i18n-href="kit"><span data-i18n="kit.label">Vegan Kit</span></a>
+      <a href="vegan-map.html" data-i18n-href="map"><span data-i18n="map.label">Vegan Map</span></a>
+      <a href="vegan-finder.html" data-i18n-href="finder"><span data-i18n="finder.label">Vegan Finder</span></a>
+      <a href="hire-a-vegan.html" data-i18n-href="hire"><span data-i18n="hire.label">Hire a Vegan</span></a>
     </div>
     <div class="scroll-hint">
       <span data-i18n="hero.scroll">Explore</span>
@@ -447,7 +550,7 @@
   </section>
 
   <!-- FOOD -->
-  <section class="section" id="sec-food">
+  <section class="section t-food" id="sec-food">
     <div class="section-header">
       <div>
         <div class="section-label" data-i18n="food.label">Eat & Drink</div>
@@ -506,7 +609,7 @@
   <div class="leaf-divider"><span>🌱</span></div>
 
   <!-- GROUPS -->
-  <section class="section" id="sec-groups">
+  <section class="section t-community" id="sec-groups">
     <div class="section-header">
       <div>
         <div class="section-label" data-i18n="groups.label">Community</div>
@@ -553,7 +656,7 @@
   <div class="leaf-divider"><span>🐾</span></div>
 
   <!-- PEOPLE -->
-  <section class="section" id="sec-people">
+  <section class="section t-people" id="sec-people">
     <div class="section-header">
       <div>
         <div class="section-label" data-i18n="people.label">People</div>

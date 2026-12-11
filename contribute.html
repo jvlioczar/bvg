@@ -21,17 +21,17 @@
 <meta name="twitter:image" content="https://brisbaneveganguide.com/images/og-image.png">
 <link rel="canonical" href="https://brisbaneveganguide.com/contribute.html">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
-<meta name="theme-color" content="#1a3a2a">
+<meta name="theme-color" content="#1f2d1a">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Boldonse&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,700;1,9..144,400&family=Albert+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=BBH+Hegarty&family=Archivo+Black&family=Cabin:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="common.css">
 <link rel="icon" type="image/svg+xml" href="icon-bvg.svg">
 <script src="partials.js"></script>
 <style>
   a, .social-link, .contact-btn, .cta-link {
-    cursor: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'><g transform='translate(4,2) rotate(45 12 14)'><path d='M12 0C6.5 0 2 4.5 2 10c0 7.5 10 18 10 18s10-10.5 10-18C22 4.5 17.5 0 12 0z' fill='%23d4a847'/></g></svg>") 6 26, pointer;
+    cursor: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'><g transform='translate(4,2) rotate(45 12 14)'><path d='M12 0C6.5 0 2 4.5 2 10c0 7.5 10 18 10 18s10-10.5 10-18C22 4.5 17.5 0 12 0z' fill='%23ff5e4a'/></g></svg>") 6 26, pointer;
   }
 
   /* ── HERO ── */
@@ -48,13 +48,13 @@
   }
   .about-hero-emoji { font-size: 48px; margin-bottom: 16px; }
   .about-hero h1 {
-    font-family: 'Fraunces', serif;
+    font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;
     font-size: clamp(36px, 5vw, 56px);
     font-weight: 700; letter-spacing: -1.5px;
     margin-bottom: 8px;
   }
   .about-hero-sub {
-    font-family: 'Boldonse', system-ui;
+    font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;
     font-size: clamp(11px, 1.3vw, 14px);
     font-weight: 400;
     opacity: 0.7; letter-spacing: 0.5px;
@@ -73,7 +73,7 @@
 
   /* ── SECTION TITLE ── */
   .section-title {
-    font-family: 'Boldonse', system-ui;
+    font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;
     font-size: 14px; color: var(--forest);
     letter-spacing: 1px; margin-bottom: 20px;
     display: flex; align-items: center; gap: 10px;
@@ -81,7 +81,7 @@
   }
   .section-title::after {
     content: ''; flex: 1; height: 1px;
-    background: rgba(26, 58, 42, 0.08);
+    background: rgba(var(--ink-rgb), 0.08);
   }
 
   /* ── TEXT BLOCKS ── */
@@ -92,14 +92,14 @@
   .about-text p { margin-bottom: 18px; }
   .about-text p:last-child { margin-bottom: 0; }
   .about-highlight {
-    font-family: 'Fraunces', serif;
+    font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;
     font-size: 20px; font-weight: 700;
     font-style: italic;
     color: var(--forest);
     line-height: 1.5;
     padding: 24px 0;
-    border-top: 1px solid rgba(26, 58, 42, 0.06);
-    border-bottom: 1px solid rgba(26, 58, 42, 0.06);
+    border-top: none;
+    border-bottom: none;
     margin: 28px 0;
     text-align: center;
   }
@@ -113,7 +113,7 @@
   }
   .way-dot { width: 9px; height: 9px; border-radius: 50%; background: var(--forest); flex-shrink: 0; }
   .way-title {
-    font-family: 'Fraunces', serif;
+    font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;
     font-size: 19px; font-weight: 700;
     color: var(--forest);
   }
@@ -122,19 +122,19 @@
   .payid-box {
     display: flex; align-items: center; justify-content: space-between;
     flex-wrap: wrap; gap: 12px;
-    background: rgba(74, 140, 92, 0.06);
-    border: 1px dashed rgba(26, 58, 42, 0.2);
+    background: rgba(var(--accent-rgb), 0.06);
+    border: none;
     border-radius: 12px;
     padding: 16px 20px;
     margin: 8px 0 16px;
   }
   .payid-label {
-    font-family: 'Boldonse', system-ui;
+    font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;
     font-size: 10px; color: var(--sage);
     letter-spacing: 0.6px; margin-bottom: 4px;
   }
   .payid-value {
-    font-family: 'Fraunces', serif;
+    font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;
     font-size: 17px; font-weight: 700;
     color: var(--forest);
   }
@@ -151,11 +151,11 @@
   .cost-stat {
     flex: 1; min-width: 150px;
     background: white; border-radius: 12px;
-    border: 1px solid rgba(42, 42, 40, 0.06);
+    border: none;
     padding: 16px 18px;
   }
   .cost-stat-num {
-    font-family: 'Fraunces', serif;
+    font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;
     font-size: 26px; font-weight: 700;
     color: var(--forest); line-height: 1;
     margin-bottom: 4px;
@@ -171,7 +171,7 @@
     font-size: 14px; font-weight: 600;
     color: var(--forest);
     padding: 8px 18px;
-    background: rgba(26, 58, 42, 0.06);
+    background: rgba(var(--ink-rgb), 0.06);
     border-radius: 20px;
     transition: all 0.25s;
     margin-top: 14px;
@@ -190,7 +190,7 @@
   }
   .contact-emoji { font-size: 36px; margin-bottom: 14px; }
   .contact-title {
-    font-family: 'Fraunces', serif;
+    font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;
     font-size: 24px; font-weight: 700;
     margin-bottom: 10px;
   }
@@ -202,8 +202,8 @@
   .contact-btn {
     display: inline-flex; align-items: center; gap: 8px;
     padding: 12px 28px;
-    background: rgba(245, 240, 232, 0.12);
-    border: 1.5px solid rgba(245, 240, 232, 0.25);
+    background: rgba(var(--paper-rgb), 0.12);
+    border: 1.5px solid rgba(var(--paper-rgb), 0.25);
     border-radius: 30px;
     color: var(--cream);
     font-size: 14px; font-weight: 600;
@@ -214,7 +214,7 @@
     background: var(--cream); color: var(--forest);
     border-color: var(--cream);
     transform: translateY(-2px);
-    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+    box-shadow: 4px 4px 0 var(--ink);
   }
   .contact-btn svg { width: 18px; height: 18px; }
 
@@ -235,6 +235,7 @@
     .cost-stats { flex-direction: column; }
   }
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://brisbaneveganguide.com/contribute.html#webpage","url":"https://brisbaneveganguide.com/contribute.html","name":"Contribute \u0026 Support | Brisbane Vegan Guide","description":"Support Brisbane Vegan Guide - share the project, suggest content, partner with us, or help keep this independent guide running.","inLanguage":["en","pt"],"isPartOf":{"@id":"https://brisbaneveganguide.com/#website"},"publisher":{"@type":"Organization","@id":"https://brisbaneveganguide.com/#organization","name":"Brisbane Vegan Guide","url":"https://brisbaneveganguide.com/"},"breadcrumb":{"@id":"https://brisbaneveganguide.com/contribute.html#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://brisbaneveganguide.com/contribute.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://brisbaneveganguide.com/"},{"@type":"ListItem","position":2,"name":"Contribute","item":"https://brisbaneveganguide.com/contribute.html"}]}]}</script>
 </head>
 <body>
 

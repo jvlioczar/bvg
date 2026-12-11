@@ -21,72 +21,72 @@
 <meta name="twitter:image" content="https://brisbaneveganguide.com/images/og-image.png">
 <link rel="canonical" href="https://brisbaneveganguide.com/vegan-finder.html">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
-<meta name="theme-color" content="#1a3a2a">
+<meta name="theme-color" content="#1f2d1a">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Boldonse&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,700;1,9..144,400&family=Albert+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=BBH+Hegarty&family=Archivo+Black&family=Cabin:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="common.css">
 <link rel="icon" type="image/svg+xml" href="icon-bvg.svg">
 <script src="partials.js"></script>
 <style>
-a,.accordion-toggle,.filter-chip{cursor:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'><g transform='translate(4,2) rotate(45 12 14)'><path d='M12 0C6.5 0 2 4.5 2 10c0 7.5 10 18 10 18s10-10.5 10-18C22 4.5 17.5 0 12 0z' fill='%23d4a847'/></g></svg>") 6 26,pointer}
+a,.accordion-toggle,.filter-chip{cursor:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'><g transform='translate(4,2) rotate(45 12 14)'><path d='M12 0C6.5 0 2 4.5 2 10c0 7.5 10 18 10 18s10-10.5 10-18C22 4.5 17.5 0 12 0z' fill='%23ff5e4a'/></g></svg>") 6 26,pointer}
 body{overflow-x:hidden}
 
 /* PAGE HEADER */
 .page-header{max-width:1100px;margin:0 auto;padding:90px 40px 0}
-.page-num{font-family:'Fraunces',serif;font-size:64px;font-weight:700;color:rgba(45,90,61,0.06);line-height:1;margin-bottom:-10px}
-.page-title{font-family:'Fraunces',serif;font-size:clamp(32px,5vw,48px);font-weight:700;color:var(--forest);letter-spacing:-1.5px;margin-bottom:4px}
-.page-tagline{font-family:'Boldonse',system-ui;font-size:14px;font-weight:400;color:var(--sage);letter-spacing:0.5px;margin-bottom:8px}
+.page-num{font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;font-size:64px;font-weight:700;color:rgba(var(--ink-rgb), 0.06);line-height:1;margin-bottom:-10px}
+.page-title{font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;font-size:clamp(32px,5vw,48px);font-weight:700;color:var(--forest);letter-spacing:-1.5px;margin-bottom:4px}
+.page-tagline{font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;font-size:14px;font-weight:400;color:var(--sage);letter-spacing:0.5px;margin-bottom:8px}
 .page-desc{font-size:15px;line-height:1.7;color:var(--text-light);max-width:600px}
 
 /* CONTENT */
 .kit-content{max-width:1100px;margin:16px auto 0;padding:0 40px 60px}
 
 /* FILTER BAR */
-.finder-filters{background:white;border-radius:14px;padding:24px 28px;border:1px solid rgba(42,42,40,0.06);margin-bottom:36px}
+.finder-filters{background:white;border-radius:14px;padding:24px 28px;border: none;margin-bottom:36px}
 .search-box{position:relative;margin-bottom:22px}
-.search-input{width:100%;padding:11px 16px 11px 40px;border:1px solid rgba(42,42,40,0.1);border-radius:10px;font-family:'Albert Sans',sans-serif;font-size:14px;background:white;color:var(--text);transition:border-color 0.25s,box-shadow 0.25s;outline:none}
-.search-input:focus{border-color:var(--leaf);box-shadow:0 0 0 3px rgba(74,140,92,0.1)}
+.search-input{width:100%;padding:11px 16px 11px 40px;border: none;border-radius:10px;font-family:'Cabin',sans-serif;font-size:14px;background:white;color:var(--text);transition:border-color 0.25s,box-shadow 0.25s;outline:none}
+.search-input:focus{border-color:var(--leaf);box-shadow: 0 0 0 3px rgba(var(--accent-rgb),0.1);}
 .search-input::placeholder{color:var(--sage)}
 .search-icon{position:absolute;left:14px;top:50%;transform:translateY(-50%);width:16px;height:16px;color:var(--sage);pointer-events:none}
-.finder-filters-label{font-family:'Boldonse',system-ui;font-size:12px;color:var(--forest);letter-spacing:1px;margin-bottom:16px}
+.finder-filters-label{font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;font-size:12px;color:var(--forest);letter-spacing:1px;margin-bottom:16px}
 .filter-group{margin-bottom:14px}
 .filter-group:last-child{margin-bottom:0}
 .filter-group-label{font-size:10px;font-weight:600;color:var(--sage);letter-spacing:0.6px;text-transform:uppercase;margin-bottom:8px}
 .filter-chips{display:flex;flex-wrap:wrap;gap:8px}
-.filter-chip{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;background:rgba(74,140,92,0.04);border:1px solid rgba(74,140,92,0.12);border-radius:100px;font-size:13px;font-weight:500;color:var(--text);transition:all 0.2s ease;user-select:none}
-.filter-chip:hover{background:rgba(74,140,92,0.09);border-color:rgba(74,140,92,0.2)}
+.filter-chip{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;background:rgba(var(--accent-rgb),0.04);border:1px solid rgba(var(--accent-rgb),0.12);border-radius:100px;font-size:13px;font-weight:500;color:var(--text);transition:all 0.2s ease;user-select:none}
+.filter-chip:hover{background:rgba(var(--accent-rgb),0.09);border-color:rgba(var(--accent-rgb),0.2)}
 .filter-chip.active{background:var(--forest);border-color:var(--forest);color:var(--cream)}
-.filter-status{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:18px;padding-top:16px;border-top:1px solid rgba(42,42,40,0.06)}
+.filter-status{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:18px;padding-top:16px;border-top: none}
 .filter-count{font-size:13px;color:var(--sage)}
-.filter-count span{font-family:'Fraunces',serif;font-weight:700;font-size:15px;color:var(--forest)}
-.filter-clear{display:none;background:none;border:1px solid rgba(42,42,40,0.12);border-radius:100px;padding:7px 16px;font-size:12px;font-weight:600;color:var(--text);cursor:pointer;transition:all 0.2s ease;font-family:'Albert Sans',sans-serif}
-.filter-clear:hover{background:rgba(42,42,40,0.04)}
+.filter-count span{font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;font-weight:700;font-size:15px;color:var(--forest)}
+.filter-clear{display:none;background:none;border: none;border-radius:100px;padding:7px 16px;font-size:12px;font-weight:600;color:var(--text);cursor:pointer;transition:all 0.2s ease;font-family:'Cabin',sans-serif}
+.filter-clear:hover{background:rgba(var(--ink-rgb), 0.04)}
 .filter-clear.visible{display:inline-flex}
 
 /* SECTION TITLE */
-.section-title{font-family:'Boldonse',system-ui;font-size:13px;color:var(--forest);letter-spacing:1px;margin-bottom:16px;display:flex;align-items:center;gap:10px;margin-top:36px;scroll-margin-top:70px}
-.section-title::after{content:'';flex:1;height:1px;background:rgba(26,58,42,0.08)}
+.section-title{font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;font-size:13px;color:var(--forest);letter-spacing:1px;margin-bottom:16px;display:flex;align-items:center;gap:10px;margin-top:36px;scroll-margin-top:172px}
+.section-title::after{content:'';flex:1;height:1px;background:rgba(var(--ink-rgb), 0.08)}
 
 /* ACCORDION */
-.accordion{margin-bottom:12px;border-radius:14px;overflow:hidden;border:1px solid rgba(42,42,40,0.06);background:white;transition:box-shadow 0.3s ease;scroll-margin-top:70px;max-width:100%}
-.accordion:hover{box-shadow:0 4px 20px rgba(26,58,42,0.05)}
-.accordion-toggle{width:100%;display:flex;align-items:center;gap:14px;padding:20px 24px;background:none;border:none;text-align:left;font-family:'Albert Sans',sans-serif;transition:background 0.2s}
-.accordion-toggle:hover{background:rgba(74,140,92,0.02)}
+.accordion{margin-bottom:12px;border-radius:14px;overflow:hidden;border: none;background:white;transition:box-shadow 0.3s ease;scroll-margin-top:172px;max-width:100%}
+.accordion:hover{box-shadow: 4px 4px 0 var(--ink);}
+.accordion-toggle{width:100%;display:flex;align-items:center;gap:14px;padding:20px 24px;background:none;border:none;text-align:left;font-family:'Cabin',sans-serif;transition:background 0.2s}
+.accordion-toggle:hover{background:rgba(var(--accent-rgb),0.02)}
 .accordion-emoji{font-size:26px;flex-shrink:0}
 .accordion-header{flex-grow:1}
 .accordion-type{font-size:10px;font-weight:600;color:var(--terracotta);letter-spacing:0.6px;text-transform:uppercase;margin-bottom:2px}
-.accordion-title{font-family:'Fraunces',serif;font-size:18px;font-weight:700;color:var(--forest);line-height:1.3}
+.accordion-title{font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;font-size:18px;font-weight:700;color:var(--forest);line-height:1.3}
 .accordion-arrow{width:20px;height:20px;flex-shrink:0;color:var(--sage);transition:transform 0.3s ease}
 .accordion.open .accordion-arrow{transform:rotate(180deg);color:var(--forest)}
 .accordion-body{max-height:0;overflow:hidden;transition:max-height 0.4s ease}
 .accordion.open .accordion-body{max-height:2000px}
-.accordion-inner{padding:0 24px 24px;border-top:1px solid rgba(42,42,40,0.04)}
+.accordion-inner{padding:0 24px 24px;border-top: none}
 .accordion-text{font-size:14px;line-height:1.75;color:var(--text-light);padding-top:18px}
 .accordion-text p{margin-bottom:12px}
 .accordion-text p:last-child{margin-bottom:0}
-.accordion-text h2{font-family:'Fraunces',serif;font-size:15px;font-weight:700;color:var(--forest);margin:20px 0 8px}
+.accordion-text h2{font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;font-size:15px;font-weight:700;color:var(--forest);margin:20px 0 8px}
 #q15.open .accordion-body{max-height:6000px}
 .accordion-text a{color:var(--leaf);font-weight:600;text-decoration:none}
 .accordion-text a:hover{text-decoration:underline}
@@ -117,7 +117,6 @@ body{overflow-x:hidden}
 
   <!-- PAGE HEADER -->
   <div class="page-header">
-    <div class="page-num" aria-hidden="true">06</div>
     <h1 class="page-title" data-i18n="page.title">Vegan Finder</h1>
     <p class="page-tagline" data-i18n="page.tagline">Your shortcut to eating vegan and socializing in Brisbane</p>
     <p class="page-desc" data-i18n="page.desc">Brisbane Vegan Facts and 80 questions in one place: which vegan place is the oldest, the most popular, the best rated, who has the best delivery, and how many vegans live here. Craving something specific or feeding a group? Search or pick a filter below to jump straight to the answer.</p>
@@ -797,7 +796,7 @@ body{overflow-x:hidden}
       <svg class="accordion-arrow" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
     </button>
     <div class="accordion-body"><div class="accordion-inner"><div class="accordion-text">
-      <p data-i18n="q35.p1"><a href="https://instagram.com/tea_master_vegetarian_cafe" target="_blank" rel="noopener">Tea Master</a>, <a href="https://www.instagram.com/sweetandgreenpatisserie" target="_blank" rel="noopener">Sweet &amp; Green</a>, <a href="https://netherworldarcade.com" target="_blank" rel="noopener">Netherworld</a>, <a href="https://www.naimrestaurant.com.au" target="_blank" rel="noopener">NAÏM</a>, <a href="https://all-day.com.au" target="_blank" rel="noopener">All Day</a>, <a href="https://www.instagram.com/vege_me" target="_blank" rel="noopener">Vegeme</a>, <a href="https://www.veganthairiffic.com.au" target="_blank" rel="noopener">Vegan Thai-riffic</a>, <a href="https://www.phatboybrisbane.com.au" target="_blank" rel="noopener">Phat Boy</a>, <a href="https://www.arrivedercipizza.com.au" target="_blank" rel="noopener">Arrivederci Pizzeria</a>, <a href="https://www.anticapizzeria.net.au" target="_blank" rel="noopener">Antica Pizzeria</a>, <a href="https://www.mapame.com.au" target="_blank" rel="noopener">Ma Pa Me</a>, <a href="https://www.king-tea.co/" target="_blank" rel="noopener">King Tea</a>, and <a href="https://www.haihai.com.au" target="_blank" rel="noopener">Hai Hai</a> all serve non-vegan food alongside a clearly marked vegan selection — great when your group isn't all vegan. That's only a sample: the Vegan-friendly section of the <a href="food.html#vegan-friendly">Eat &amp; Drink page</a> lists all 37 places.</p>
+      <p data-i18n="q35.p1"><a href="https://instagram.com/tea_master_vegetarian_cafe" target="_blank" rel="noopener">Tea Master</a>, <a href="https://www.instagram.com/sweetandgreenpatisserie" target="_blank" rel="noopener">Sweet &amp; Green</a>, <a href="https://netherworldarcade.com" target="_blank" rel="noopener">Netherworld</a>, <a href="https://www.naimrestaurant.com.au" target="_blank" rel="noopener">NAÏM</a>, <a href="https://all-day.com.au" target="_blank" rel="noopener">All Day</a>, <a href="https://www.instagram.com/vege_me" target="_blank" rel="noopener">Vegeme</a>, <a href="https://www.veganthairiffic.com.au" target="_blank" rel="noopener">Vegan Thai-riffic</a>, <a href="https://www.phatboybrisbane.com.au" target="_blank" rel="noopener">Phat Boy</a>, <a href="https://www.arrivedercipizza.com.au" target="_blank" rel="noopener">Arrivederci Pizzeria</a>, <a href="https://www.anticapizzeria.net.au" target="_blank" rel="noopener">Antica Pizzeria</a>, <a href="https://www.mapame.com.au" target="_blank" rel="noopener">Ma Pa Me</a>, <a href="https://www.king-tea.co/" target="_blank" rel="noopener">King Tea</a>, and <a href="https://www.haihai.com.au" target="_blank" rel="noopener">Hai Hai</a> all serve non-vegan food alongside a clearly marked vegan selection — great when your group isn't all vegan. That's only a sample: the Vegan-friendly section of the <a href="food.html#vegan-friendly">Eat &amp; Drink page</a> lists all 40 places.</p>
       <p data-i18n="q35.p2">The size of the vegan selection varies: <a href="https://www.arrivedercipizza.com.au" target="_blank" rel="noopener">Arrivederci Pizzeria</a>, <a href="https://www.anticapizzeria.net.au" target="_blank" rel="noopener">Antica Pizzeria</a>, <a href="https://www.mapame.com.au" target="_blank" rel="noopener">Ma Pa Me</a>, and <a href="https://www.phatboybrisbane.com.au" target="_blank" rel="noopener">Phat Boy</a> have a dedicated vegan menu, while <a href="https://www.haihai.com.au" target="_blank" rel="noopener">Hai Hai</a> has a smaller set of vegan dishes — check each venue's page for what's on offer.</p>
       <p data-i18n="q35.p3">Places with even fewer vegan options, including restaurants and big chains, are in the "Few vegan options" section on the <a href="food.html#few-vegan-options">Eat &amp; Drink page</a>.</p>
     </div></div></div>
@@ -1311,7 +1310,7 @@ body{overflow-x:hidden}
       <svg class="accordion-arrow" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
     </button>
     <div class="accordion-body"><div class="accordion-inner"><div class="accordion-text">
-      <p data-i18n="q68.p1">The <a href="vegan-kit.html#docs">Documentaries section of our Vegan Kit</a> has the essentials. Dominion (filmed mainly in Australia), Earthlings, and Seaspiracy are the classic starting points, while Lucent, Pignorant, Seantience, Nightmares of Nature, and AI &amp; Animals go deeper into specific topics.</p>
+      <p data-i18n="q68.p1">The <a href="vegan-kit.html#docs">Documentaries section of our Vegan Kit</a> has the essentials. Dominion (filmed mainly in Australia), Earthlings, and Seaspiracy are the classic starting points, while Lucent, Pignorant, Seantience, Nightmares of Nature, AI &amp; Animals, and La otra cara de la naturaleza (in Spanish, on wild animal suffering) go deeper into specific topics.</p>
       <p data-i18n="q68.p2">They're not easy to watch — but they might be the most important films you'll ever see. Watch with a friend, and keep a plant-based snack handy for afterwards.</p>
     </div></div></div>
   </div>
@@ -1635,7 +1634,7 @@ const i18n={pt:{
   "q34.p1":"Mais de 20 locais do nosso diretório têm cardápio totalmente plant-based — entre eles <a href=\"nurcha.html\">Nurcha</a>, <a href=\"rosebed-and-finch.html\">Rosebed &amp; Finch</a>, <a href=\"tian-ran.html\">Tian Ran</a>, <a href=\"jing-si-books-and-cafe.html\">Jing Si Books &amp; Cafe</a>, <a href=\"jr-vegan-thai.html\">JR Vegan Thai</a>, <a href=\"kindest-cakery.html\">Kindest Cakery</a>, <a href=\"kindest-kitchen.html\">Kindest Kitchen</a>, <a href=\"vegan-restaurant.html\">Vegan Restaurant</a>, <a href=\"dickis.html\">Dicki's</a>, <a href=\"the-green-edge.html\">The Green Edge</a>, <a href=\"u-tong.html\">U-Tong</a>, <a href=\"el-planta.html\">El Planta</a>, <a href=\"veganyumm.html\">Veganyumm</a>, <a href=\"grassfed.html\">GrassFed</a>, <a href=\"loving-hut.html\">Loving Hut</a>, <a href=\"vegerama.html\">Vege Rama</a>, <a href=\"archie-am-pm.html\">Archie AM:PM</a>, <a href=\"doko-demo-v.html\">Doko Demo V</a>, <a href=\"izakaya-midori.html\">Izakaya Midori</a>, <a href=\"charlies-raw-squeeze.html\">Charlie's Raw Squeeze</a>, <a href=\"vega-cafe.html\">Vega Cafe</a> e <a href=\"cardamom-pod.html\">Cardamom Pod Brickworks</a>.",
   "q34.p2":"Para a lista completa e atualizada, filtre por \"100% Vegan\" na <a href=\"food.html\">página Eat &amp; Drink</a>.",
   "q35.type":"Cardápios mistos","q35.title":"Quais locais não são veganos mas são amigáveis para veganos em Brisbane?",
-  "q35.p1":"<a href=\"https://instagram.com/tea_master_vegetarian_cafe\" target=\"_blank\" rel=\"noopener\">Tea Master</a>, <a href=\"https://www.instagram.com/sweetandgreenpatisserie\" target=\"_blank\" rel=\"noopener\">Sweet &amp; Green</a>, <a href=\"https://netherworldarcade.com\" target=\"_blank\" rel=\"noopener\">Netherworld</a>, <a href=\"https://www.naimrestaurant.com.au\" target=\"_blank\" rel=\"noopener\">NAÏM</a>, <a href=\"https://all-day.com.au\" target=\"_blank\" rel=\"noopener\">All Day</a>, <a href=\"https://www.instagram.com/vege_me\" target=\"_blank\" rel=\"noopener\">Vegeme</a>, <a href=\"https://www.veganthairiffic.com.au\" target=\"_blank\" rel=\"noopener\">Vegan Thai-riffic</a>, <a href=\"https://www.phatboybrisbane.com.au\" target=\"_blank\" rel=\"noopener\">Phat Boy</a>, <a href=\"https://www.arrivedercipizza.com.au\" target=\"_blank\" rel=\"noopener\">Arrivederci Pizzeria</a>, <a href=\"https://www.anticapizzeria.net.au\" target=\"_blank\" rel=\"noopener\">Antica Pizzeria</a>, <a href=\"https://www.mapame.com.au\" target=\"_blank\" rel=\"noopener\">Ma Pa Me</a>, <a href=\"https://www.king-tea.co/\" target=\"_blank\" rel=\"noopener\">King Tea</a> e <a href=\"https://www.haihai.com.au\" target=\"_blank\" rel=\"noopener\">Hai Hai</a> servem comida não vegana ao lado de uma seleção vegana bem marcada — ótimo quando nem todo o grupo é vegano. É só uma amostra: a seção Vegan-friendly da <a href=\"food.html#vegan-friendly\">página Eat &amp; Drink</a> lista todos os 37 locais.",
+  "q35.p1":"<a href=\"https://instagram.com/tea_master_vegetarian_cafe\" target=\"_blank\" rel=\"noopener\">Tea Master</a>, <a href=\"https://www.instagram.com/sweetandgreenpatisserie\" target=\"_blank\" rel=\"noopener\">Sweet &amp; Green</a>, <a href=\"https://netherworldarcade.com\" target=\"_blank\" rel=\"noopener\">Netherworld</a>, <a href=\"https://www.naimrestaurant.com.au\" target=\"_blank\" rel=\"noopener\">NAÏM</a>, <a href=\"https://all-day.com.au\" target=\"_blank\" rel=\"noopener\">All Day</a>, <a href=\"https://www.instagram.com/vege_me\" target=\"_blank\" rel=\"noopener\">Vegeme</a>, <a href=\"https://www.veganthairiffic.com.au\" target=\"_blank\" rel=\"noopener\">Vegan Thai-riffic</a>, <a href=\"https://www.phatboybrisbane.com.au\" target=\"_blank\" rel=\"noopener\">Phat Boy</a>, <a href=\"https://www.arrivedercipizza.com.au\" target=\"_blank\" rel=\"noopener\">Arrivederci Pizzeria</a>, <a href=\"https://www.anticapizzeria.net.au\" target=\"_blank\" rel=\"noopener\">Antica Pizzeria</a>, <a href=\"https://www.mapame.com.au\" target=\"_blank\" rel=\"noopener\">Ma Pa Me</a>, <a href=\"https://www.king-tea.co/\" target=\"_blank\" rel=\"noopener\">King Tea</a> e <a href=\"https://www.haihai.com.au\" target=\"_blank\" rel=\"noopener\">Hai Hai</a> servem comida não vegana ao lado de uma seleção vegana bem marcada — ótimo quando nem todo o grupo é vegano. É só uma amostra: a seção Vegan-friendly da <a href=\"food.html#vegan-friendly\">página Eat &amp; Drink</a> lista todos os 40 locais.",
   "q35.p2":"O tamanho da seleção vegana varia: <a href=\"https://www.arrivedercipizza.com.au\" target=\"_blank\" rel=\"noopener\">Arrivederci Pizzeria</a>, <a href=\"https://www.anticapizzeria.net.au\" target=\"_blank\" rel=\"noopener\">Antica Pizzeria</a>, <a href=\"https://www.mapame.com.au\" target=\"_blank\" rel=\"noopener\">Ma Pa Me</a> e <a href=\"https://www.phatboybrisbane.com.au\" target=\"_blank\" rel=\"noopener\">Phat Boy</a> têm cardápio vegano dedicado, enquanto o <a href=\"https://www.haihai.com.au\" target=\"_blank\" rel=\"noopener\">Hai Hai</a> tem um conjunto menor de pratos veganos — confira a página de cada local para ver o que está disponível.",
   "q35.p3":"Locais com ainda menos opções veganas, incluindo restaurantes e grandes redes, estão na seção \"Poucas opções veganas\" da <a href=\"food.html#few-vegan-options\">página Eat &amp; Drink</a>.",
   "q38.type":"Sem glúten também","q38.title":"Existem restaurantes veganos em Brisbane com opções sem glúten?",
@@ -1727,7 +1726,7 @@ const i18n={pt:{
   "q67.p2":"E é bastante coisa: vegetais, leguminosas (feijões, lentilhas, grão-de-bico), grãos e sementes, oleaginosas, frutas, cogumelos, leites vegetais, tofu, seitan, alternativas à carne e ao queijo, massas, chocolate e sorvete — desde que sem ingredientes de origem animal. Não é monótono nem caro; só exige um pouco de força de vontade e criatividade.",
   "q67.p3":"Quer a lista completa por grupo alimentar? O texto <a href='https://vegpedia.com/textos-fundamentais/o-que-os-veganos-comem/' target='_blank' rel='noopener'>O que os veganos comem?</a>, do Vegpedia, traz tudo. Para ver isso em um prato de verdade, explore a página <a href='food.html'>Eat & Drink</a>.",
   "q68.type":"Sessão pipoca","q68.title":"Quais filmes e documentários veganos são essenciais?",
-  "q68.p1":"A <a href='vegan-kit.html#docs'>seção de Documentários do nosso Vegan Kit</a> traz o essencial. Dominion (filmado principalmente na Austrália), Earthlings e Seaspiracy são os pontos de partida clássicos, enquanto Lucent, Pignorant, Seantience, Nightmares of Nature e AI & Animals aprofundam temas específicos.",
+  "q68.p1":"A <a href='vegan-kit.html#docs'>seção de Documentários do nosso Vegan Kit</a> traz o essencial. Dominion (filmado principalmente na Austrália), Earthlings e Seaspiracy são os pontos de partida clássicos, enquanto Lucent, Pignorant, Seantience, Nightmares of Nature, AI & Animals e La otra cara de la naturaleza (em espanhol, sobre o sofrimento de animais selvagens) aprofundam temas específicos.",
   "q68.p2":"Não são fáceis de assistir — mas podem ser os filmes mais importantes que você vai ver na vida. Assista com um amigo e deixe um lanchinho plant-based à mão para depois.",
   "q69.type":"Vá mais fundo","q69.title":"Onde posso aprender mais sobre ética animal e veganismo na Austrália?",
   "q69.p1":"O Vegan Kit tem a seção <a href='vegan-kit.html#thinkers'>Pensadores Que Você Precisa Conhecer</a> (Peter Singer, Tom Regan, Gary L. Francione, Martha Nussbaum e outros) e a seção <a href='vegan-kit.html#ethics'>Ética Animal & Pesquisa</a>, com organizações como Sentience Institute e Animal Ethics.",

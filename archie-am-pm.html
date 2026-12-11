@@ -19,11 +19,11 @@
 <meta name="twitter:image" content="https://brisbaneveganguide.com/images/logo_archie_am_pm.jpg">
 <link rel="canonical" href="https://brisbaneveganguide.com/archie-am-pm.html">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
-<meta name="theme-color" content="#1a3a2a">
+<meta name="theme-color" content="#1f2d1a">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Boldonse&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,700;1,9..144,400&family=Albert+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=BBH+Hegarty&family=Archivo+Black&family=Cabin:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="common.css">
 <link rel="icon" type="image/svg+xml" href="icon-bvg.svg">
 <script src="partials.js"></script>
@@ -34,7 +34,7 @@
   }
 
   a, .back-link, .web-link, .explore-venues {
-    cursor: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'><g transform='translate(4,2) rotate(45 12 14)'><path d='M12 0C6.5 0 2 4.5 2 10c0 7.5 10 18 10 18s10-10.5 10-18C22 4.5 17.5 0 12 0z' fill='%23d4a847'/></g></svg>") 6 26, pointer;
+    cursor: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'><g transform='translate(4,2) rotate(45 12 14)'><path d='M12 0C6.5 0 2 4.5 2 10c0 7.5 10 18 10 18s10-10.5 10-18C22 4.5 17.5 0 12 0z' fill='%23ff5e4a'/></g></svg>") 6 26, pointer;
   }
 
   /* ── FULL-WIDTH HERO PHOTO ── */
@@ -60,7 +60,7 @@
   .venue-photo-overlay {
     position: absolute; bottom: 0; left: 0; right: 0;
     height: 55%;
-    background: linear-gradient(to top, rgba(26, 58, 42, 0.55), transparent);
+    background: linear-gradient(to top, rgba(var(--ink-rgb), 0.55), transparent);
   }
   .hero-back {
     position: absolute; top: 32px; left: 28px; z-index: 2;
@@ -70,12 +70,12 @@
     text-decoration: none;
     color: rgba(255,255,255,0.85);
     font-size: 13px; font-weight: 500;
-    background: rgba(26, 58, 42, 0.35);
+    background: rgba(var(--ink-rgb), 0.35);
     backdrop-filter: blur(8px);
     padding: 8px 16px; border-radius: 24px;
     transition: all 0.25s;
   }
-  .back-link:hover { background: rgba(26, 58, 42, 0.6); color: white; }
+  .back-link:hover { background: rgba(var(--ink-rgb), 0.6); color: white; }
   .back-link svg { transition: transform 0.25s; }
   .back-link:hover svg { transform: translateX(-3px); }
 
@@ -86,10 +86,10 @@
     background: linear-gradient(135deg, #d4a847, #e8c84a);
     color: var(--forest);
     padding: 8px 18px; border-radius: 30px;
-    font-family: 'Boldonse', system-ui;
+    font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;
     font-size: 11px; font-weight: 400;
     letter-spacing: 0.5px;
-    box-shadow: 0 4px 16px rgba(212, 168, 71, 0.4);
+    
   }
   .badge-popular svg { width: 14px; height: 14px; }
 
@@ -112,8 +112,8 @@
     grid-column: span 1;
     border-radius: 14px;
     overflow: hidden;
-    border: 1px solid rgba(42, 42, 40, 0.06);
-    box-shadow: 0 4px 20px rgba(26, 58, 42, 0.06);
+    border: none;
+    
     background: white;
     position: relative;
     aspect-ratio: 4 / 5;
@@ -140,7 +140,7 @@
     overflow: hidden;
     background: white;
     border: 3px solid white;
-    box-shadow: 0 0 0 1px rgba(42, 42, 40, 0.08), 0 4px 14px rgba(26, 58, 42, 0.12);
+    box-shadow: 0 0 0 1px rgba(var(--ink-rgb), 0.08);
   }
   .venue-logo img { width: 100%; height: 100%; object-fit: cover; display: block; }
   .venue-name-row {
@@ -149,7 +149,7 @@
     margin-bottom: 11px;
   }
   .venue-name {
-    font-family: 'Fraunces', serif;
+    font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;
     font-size: clamp(32px, 5vw, 48px);
     font-weight: 700; color: var(--forest);
     letter-spacing: -1.5px;
@@ -160,7 +160,7 @@
   .stars { display: inline-flex; gap: 3px; }
   .star-icon { width: 20px; height: 20px; }
   .venue-rating-number {
-    font-family: 'Fraunces', serif;
+    font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;
     font-size: 18px; font-weight: 700; color: var(--forest);
   }
   .venue-tags {
@@ -169,13 +169,13 @@
   }
   .tag {
     padding: 5px 14px;
-    background: rgba(74, 140, 92, 0.08);
+    background: rgba(var(--accent-rgb), 0.08);
     color: var(--moss);
     font-size: 11px; font-weight: 600;
     border-radius: 20px; letter-spacing: 0.3px;
     transition: background 0.25s;
   }
-  .tag:hover { background: rgba(74, 140, 92, 0.15); }
+  .tag:hover { background: rgba(var(--accent-rgb), 0.15); }
   .venue-desc {
     font-size: 15px; line-height: 1.75;
     color: var(--text-light); max-width: 720px;
@@ -189,14 +189,14 @@
 
   /* ── SECTION TITLE ── */
   .section-title {
-    font-family: 'Boldonse', system-ui;
+    font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;
     font-size: 14px; color: var(--forest);
     letter-spacing: 1px; margin-bottom: 20px;
     display: flex; align-items: center; gap: 10px;
   }
   .section-title::after {
     content: ''; flex: 1; height: 1px;
-    background: rgba(26, 58, 42, 0.08);
+    background: rgba(var(--ink-rgb), 0.08);
   }
 
   /* ── WWWW BLOCK ── */
@@ -209,14 +209,14 @@
   .wwww-card {
     background: white; border-radius: 14px;
     padding: 24px 20px;
-    border: 1px solid rgba(42, 42, 40, 0.06);
+    border: none;
     transition: all 0.3s ease;
     min-height: 200px;
     display: flex; flex-direction: column;
   }
   .wwww-card:hover {
     transform: translateY(-2px);
-    box-shadow: 0 8px 28px rgba(26, 58, 42, 0.07);
+    box-shadow: 4px 4px 0 var(--ink);
   }
   .wwww-link {
     text-decoration: none; color: inherit;
@@ -227,14 +227,14 @@
     display: flex; align-items: center; justify-content: center;
     margin-bottom: 14px; font-size: 20px;
   }
-  .wwww-icon.where { background: rgba(196, 113, 74, 0.1); }
-  .wwww-icon.web { background: rgba(58, 158, 143, 0.1); }
-  .wwww-icon.why { background: rgba(74, 140, 92, 0.1); }
-  .wwww-icon.what { background: rgba(212, 168, 71, 0.1); }
-  .wwww-icon.when { background: rgba(139, 115, 85, 0.1); }
-  .wwww-icon.words { background: rgba(45, 90, 61, 0.1); }
+  .wwww-icon.where { background: rgba(255, 94, 74, 0.1); }
+  .wwww-icon.web { background: rgba(var(--accent2-rgb), 0.1); }
+  .wwww-icon.why { background: rgba(var(--accent-rgb), 0.1); }
+  .wwww-icon.what { background: rgba(var(--accent2-rgb), 0.1); }
+  .wwww-icon.when { background: rgba(var(--ink-rgb), 0.1); }
+  .wwww-icon.words { background: rgba(var(--ink-rgb), 0.1); }
   .wwww-label {
-    font-family: 'Boldonse', system-ui;
+    font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;
     font-size: 11px; color: var(--sage);
     letter-spacing: 0.8px; margin-bottom: 8px;
   }
@@ -248,13 +248,13 @@
     width: 34px; height: 34px;
     text-decoration: none;
     color: var(--forest);
-    background: rgba(26, 58, 42, 0.08);
+    background: rgba(var(--ink-rgb), 0.08);
     border-radius: 50%; transition: all 0.25s ease;
   }
   .web-link:hover {
     background: var(--forest); color: var(--cream);
     transform: translateY(-2px);
-    box-shadow: 0 4px 14px rgba(26, 58, 42, 0.15);
+    box-shadow: 4px 4px 0 var(--ink);
   }
   .web-link svg { width: 16px; height: 16px; }
 
@@ -263,7 +263,7 @@
   .opinion-empty { padding: 22px 20px; text-align: center; color: var(--sage); font-size: 14px; }
   .opinion-list {
     background: white; border-radius: 14px;
-    border: 1px solid rgba(42, 42, 40, 0.06);
+    border: none;
     overflow: hidden;
   }
   .opinion-row {
@@ -274,9 +274,9 @@
     transition: background 0.2s;
   }
   .opinion-row:not(:last-child) {
-    border-bottom: 1px solid rgba(42, 42, 40, 0.04);
+    border-bottom: none;
   }
-  .opinion-row:hover { background: rgba(74, 140, 92, 0.02); }
+  .opinion-row:hover { background: rgba(var(--accent-rgb), 0.02); }
   .opinion-platform { display: flex; align-items: center; gap: 10px; }
   .opinion-link {
     text-decoration: none; color: inherit;
@@ -296,7 +296,7 @@
   .platform-icon {
     width: 28px; height: 28px; border-radius: 6px;
     display: flex; align-items: center; justify-content: center;
-    font-size: 14px; background: rgba(42, 42, 40, 0.04);
+    font-size: 14px; background: rgba(var(--ink-rgb), 0.04);
     flex-shrink: 0;
   }
   .platform-name { font-size: 14px; font-weight: 500; color: var(--text); }
@@ -310,7 +310,7 @@
     display: flex; align-items: center; gap: 4px;
   }
   .opinion-votes span {
-    font-family: 'Fraunces', serif;
+    font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;
     font-weight: 700;
     font-size: 14px;
     color: var(--text);
@@ -322,7 +322,7 @@
     display: flex; gap: 24px;
     margin-top: 14px;
     padding: 14px 20px;
-    background: rgba(45, 90, 61, 0.03);
+    background: rgba(var(--ink-rgb), 0.03);
     border-radius: 10px;
     flex-wrap: wrap;
   }
@@ -347,13 +347,13 @@
     display: flex; align-items: center; gap: 16px;
   }
   .final-label {
-    font-family: 'Boldonse', system-ui;
+    font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;
     font-size: 13px;
-    color: rgba(245, 240, 232, 0.6);
+    color: rgba(var(--paper-rgb), 0.6);
     letter-spacing: 0.8px;
   }
   .final-number {
-    font-family: 'Fraunces', serif;
+    font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;
     font-size: 42px; font-weight: 700;
     color: var(--gold); line-height: 1;
   }
@@ -361,15 +361,15 @@
   .final-stars .star-icon { width: 24px; height: 24px; }
   .final-meta {
     display: flex; align-items: center; gap: 8px;
-    font-size: 12px; color: rgba(245,240,232,0.4);
-    font-family: 'Albert Sans', sans-serif;
+    font-size: 12px; color: rgba(var(--paper-rgb), 0.72);
+    font-family: 'Cabin', sans-serif;
   }
   .final-meta svg { opacity: 0.4; }
   .total-votes {
-    font-family: 'Fraunces', serif;
+    font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;
     font-weight: 700;
     font-size: 13px;
-    color: rgba(245, 240, 232, 0.6);
+    color: rgba(var(--paper-rgb), 0.6);
   }
 
   /* ── METHODOLOGY ── */
@@ -377,7 +377,7 @@
     margin-top: 20px;
     background: white;
     border-radius: 14px;
-    border: 1px solid rgba(42, 42, 40, 0.06);
+    border: none;
     overflow: hidden;
   }
   .methodology-toggle {
@@ -385,7 +385,7 @@
     display: flex; align-items: center; justify-content: space-between;
     padding: 16px 24px;
     background: none; border: none;
-    font-family: 'Albert Sans', sans-serif;
+    font-family: 'Cabin', sans-serif;
     font-size: 13px; font-weight: 600;
     color: var(--text-light);
     letter-spacing: 0.2px;
@@ -408,7 +408,7 @@
   }
   .method-note {
     padding: 14px 16px;
-    background: rgba(212, 168, 71, 0.08);
+    background: rgba(var(--accent2-rgb), 0.08);
     border-radius: 10px;
     margin-bottom: 18px;
     font-size: 13px; line-height: 1.7;
@@ -419,7 +419,7 @@
   }
   .method-block:last-child { margin-bottom: 0; }
   .method-name {
-    font-family: 'Boldonse', system-ui;
+    font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;
     font-size: 11px;
     color: var(--forest);
     letter-spacing: 0.6px;
@@ -432,7 +432,7 @@
   .method-ratio {
     display: inline-flex;
     padding: 10px 16px;
-    background: rgba(74, 140, 92, 0.06);
+    background: rgba(var(--accent-rgb), 0.06);
     border-radius: 10px;
     margin-top: 12px;
   }
@@ -462,14 +462,14 @@
   }
   .explore-venues:hover {
     transform: translateY(-3px);
-    box-shadow: 0 12px 36px rgba(74, 140, 92, 0.25);
+    box-shadow: 4px 4px 0 var(--ink);
   }
   .explore-venues-left {
     display: flex; align-items: center; gap: 16px;
   }
   .explore-venues-emoji { font-size: 36px; flex-shrink: 0; }
   .explore-venues-title {
-    font-family: 'Fraunces', serif;
+    font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;
     font-size: 19px; font-weight: 700;
     margin-bottom: 3px;
   }
@@ -479,7 +479,7 @@
   }
   .explore-venues-cta {
     display: flex; align-items: center; gap: 8px;
-    font-family: 'Boldonse', system-ui;
+    font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;
     font-size: 12px;
     color: var(--gold);
     letter-spacing: 0.5px;
@@ -525,6 +525,7 @@
     .explore-venues-title { font-size: 17px; }
   }
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://brisbaneveganguide.com/"},{"@type":"ListItem","position":2,"name":"Eat \u0026 Drink","item":"https://brisbaneveganguide.com/food.html"},{"@type":"ListItem","position":3,"name":"Archie AM:PM","item":"https://brisbaneveganguide.com/archie-am-pm.html"}]},{"@type":"CafeOrCoffeeShop","@id":"https://brisbaneveganguide.com/archie-am-pm.html#business","name":"Archie AM:PM","description":"Archie AM:PM is a 100% vegan bistro-café in Carseldine, run by Meliora Support Services as a supported-employment workplace that pays disabled workers full award wages. Open Wednesday to Sunday under executive chef Kya Knights, it serves globally-inspired plant-based dishes — from smash burgers and loaded yiros to house-baked desserts and creative coffee.","url":"https://brisbaneveganguide.com/archie-am-pm.html","image":"https://brisbaneveganguide.com/images/logo_archie_am_pm.jpg","hasMap":"https://www.google.com/maps/search/Shop+23+735+Beams+Rd+Carseldine+QLD+4034","sameAs":["https://meliora.org.au/pages/archie-cafe","https://instagram.com/archieampm","https://facebook.com/archieampm/"],"foundingDate":"2024","founder":[{"@type":"Person","name":"Zacchary Bird"},{"@type":"Person","name":"Mel Gillard"}],"address":{"@type":"PostalAddress","streetAddress":"Shop 23, 735 Beams Rd","addressLocality":"Carseldine","addressRegion":"QLD","postalCode":"4034","addressCountry":"AU"}}]}</script>
 </head>
 <body>
 
@@ -867,7 +868,6 @@ function loadVenueData() {
     .then(function(data) {
       var venue = data.find(function(v) { return v.slug === VENUE_SLUG; });
       if (!venue) return;
-      injectVenueSchema(venue);
 
       var ol = document.getElementById('opinionList');
       var reviews = venue.reviews;
@@ -1008,58 +1008,6 @@ function loadVenueData() {
     });
 }
 
-// STRUCTURED DATA (JSON-LD, built from bvg_data.json)
-function injectVenueSchema(venue) {
-  var base = 'https://brisbaneveganguide.com';
-  var url = base + '/' + venue.slug + '.html';
-  var tags = venue.tags || [];
-  var has = function(t) { return tags.indexOf(t) !== -1; };
-  var closed = venue.badge === 'Closed';
-  var crumbs = {
-    '@type': 'BreadcrumbList',
-    itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: base + '/' },
-      { '@type': 'ListItem', position: 2, name: 'Eat & Drink', item: base + '/food.html' },
-      { '@type': 'ListItem', position: 3, name: venue.name, item: url }
-    ]
-  };
-  var graph = [crumbs];
-  if (!closed) {
-    var type = has('Food Truck') ? 'FoodEstablishment'
-      : has('Bakery') ? 'Bakery'
-      : (has('Caf\u00e9') || has('Juice Bar')) ? 'CafeOrCoffeeShop'
-      : 'Restaurant';
-    var cuisineTags = ['Thai', 'Chinese', 'Japanese', 'Mexican', 'Indian', 'Middle Eastern', 'Mediterranean', 'Pizza', 'Asian', 'Vegetarian'];
-    var cuisines = tags.filter(function(t) { return cuisineTags.indexOf(t) !== -1; });
-    var biz = {
-      '@type': type,
-      '@id': url + '#business',
-      name: venue.name,
-      description: venue.desc && venue.desc.en,
-      url: url
-    };
-    var logoEl = document.querySelector('.venue-logo img');
-    if (logoEl) biz.image = new URL(logoEl.getAttribute('src'), base + '/').href;
-    if (cuisines.length) biz.servesCuisine = cuisines;
-    if (venue.maps_url) biz.hasMap = venue.maps_url;
-    var sameAs = Object.keys(venue.web || {}).map(function(k) { return venue.web[k]; }).filter(Boolean);
-    if (sameAs.length) biz.sameAs = sameAs;
-    if (venue.founded) biz.foundingDate = String(venue.founded);
-    var founders = (venue.founders || []).filter(Boolean);
-    if (founders.length) biz.founder = founders.map(function(n) { return { '@type': 'Person', name: n }; });
-    var m = /^(.*),\s*([^,]+),\s*QLD\s*(\d{4})$/.exec(venue.address || '');
-    if (m) {
-      biz.address = { '@type': 'PostalAddress', streetAddress: m[1], addressLocality: m[2], addressRegion: 'QLD', postalCode: m[3], addressCountry: 'AU' };
-    } else {
-      biz.areaServed = 'South East Queensland, Australia';
-    }
-    graph.push(biz);
-  }
-  var s = document.createElement('script');
-  s.type = 'application/ld+json';
-  s.textContent = JSON.stringify({ '@context': 'https://schema.org', '@graph': graph });
-  document.head.appendChild(s);
-}
 // ── METHODOLOGY TOGGLE ──
 function toggleMethodology() {
   const btn = document.getElementById('methToggle');
