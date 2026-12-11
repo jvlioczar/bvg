@@ -286,6 +286,7 @@ function renderSiteFooter() {
 // The logo loads as the full name and then closes up into BVG (a short animation on every page).
 setTimeout(() => {
   document.querySelectorAll('.logo-collapse, .logo-space').forEach((el) => el.classList.add('collapsed'));
+  document.querySelectorAll('.nav-logo').forEach((el) => el.classList.add('is-collapsed'));
 }, 1800);
 
 document.addEventListener('DOMContentLoaded', initSiteVisitCounter);
@@ -330,6 +331,13 @@ window.addEventListener('scroll', () => {
   if (navbar) navbar.classList.toggle('scrolled', window.scrollY > 40);
 });
 
+// The two floating buttons (back to top, share) show once the page has been scrolled a little, and leave when the
+// footer comes up under them, so they never sit on top of its text.
+function siteFloatingButtonsShown() {
+  const footer = document.querySelector('footer');
+  return window.scrollY > 500 && !(footer && footer.getBoundingClientRect().top < window.innerHeight - 8);
+}
+
 // ── BACK TO TOP ──
 function initBackToTop() {
   if (document.getElementById('backToTop')) return;
@@ -340,9 +348,7 @@ function initBackToTop() {
   btn.innerHTML = '<svg width="18" height="18" viewBox="0 0 16 16" fill="none"><path d="M8 12.5V3.5M3.5 8L8 3.5 12.5 8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
   btn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
   document.body.appendChild(btn);
-  window.addEventListener('scroll', () => {
-    btn.classList.toggle('visible', window.scrollY > 500);
-  });
+  window.addEventListener('scroll', () => btn.classList.toggle('visible', siteFloatingButtonsShown()));
 }
 document.addEventListener('DOMContentLoaded', initBackToTop);
 
@@ -358,9 +364,7 @@ function initShareButton() {
   btn.innerHTML = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="10.6" x2="15.4" y2="6.4"/><line x1="8.6" y1="13.4" x2="15.4" y2="17.6"/></svg>';
   btn.addEventListener('click', shareCurrentPage);
   document.body.appendChild(btn);
-  window.addEventListener('scroll', () => {
-    btn.classList.toggle('visible', window.scrollY > 500);
-  });
+  window.addEventListener('scroll', () => btn.classList.toggle('visible', siteFloatingButtonsShown()));
 }
 
 function shareCurrentPage() {

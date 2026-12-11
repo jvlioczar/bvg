@@ -376,14 +376,8 @@ html[data-tabs-autohide] .nav.scrolled .nav-tabs {
   .nav-right { gap: 10px; }
   .hamburger { display: flex; }
   .nav-tabs { padding: 12px 16px; gap: 8px; }
-  /* full name must fit next to PT + menu buttons; once collapsed to BVG the text can grow */
-  .nav-logo { font-size: clamp(13px, 4vw, 20px); }
-  .logo-word, .logo-collapse { font-size: clamp(13px, 4vw, 20px); transition: font-size 0.8s cubic-bezier(0.4, 0, 0.2, 1), max-width 0.8s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.5s ease; }
-  .nav-logo:has(.logo-collapse.collapsed), .nav-logo:has(.logo-collapse.collapsed) .logo-word { font-size: clamp(22px, 6.8vw, 30px); }
-  .nav-logo:has(.logo-collapse.collapsed) .logo-pin { width: 20px; height: 28px; }
   .nav-top { gap: 8px; }
   .nav-right { gap: 8px; }
-  .logo-pin { width: 17px; height: 24px; margin-right: 7px; }
   .mobile-menu .nav-search { width: 100%; margin-left: 0; }
   .mobile-menu {
     display: flex; position: fixed; top: 0; right: -100%;
@@ -670,6 +664,28 @@ body .page-header > .page-tagline { justify-self: start; }
 .logo-word { transition: margin-left 0.8s cubic-bezier(0.4, 0, 0.2, 1); }
 .nav-logo:has(.logo-collapse.collapsed) .logo-word:nth-child(8) { margin-left: calc(-0.07em + 1px); }
 
+/* ── LOGO ON PHONES AND SMALL TABLETS (the header with the menu button) ──
+   The full name stays on one line, as large as fits beside the two buttons, and grows as it closes up into BVG.
+   The numbers are widths in this typeface: pin, gap and the three words take 15.11em, plus the two 6px word gaps;
+   the header keeps 151px for its side padding, the gap and the buttons (3px of it spare). */
+@media (max-width: 900px) {
+  .nav-logo { --logo-size: min(30px, calc((100vw - 151px) / 15.11)); font-size: var(--logo-size); }
+  .nav-logo.is-collapsed { --logo-size: clamp(22px, 6.8vw, 30px); }
+  .logo-word, .logo-collapse { font-size: var(--logo-size); }
+  /* the pin keeps its proportion to the letters (20 x 28px beside BVG on a phone) */
+  .logo-pin { width: 0.786em; height: 1.107em; margin-right: 0.3em; font-size: var(--logo-size); }
+  .logo-pin, .logo-word, .logo-collapse, .logo-space {
+    transition: font-size 0.8s cubic-bezier(0.4, 0, 0.2, 1), max-width 0.8s cubic-bezier(0.4, 0, 0.2, 1),
+      width 0.8s cubic-bezier(0.4, 0, 0.2, 1), height 0.8s cubic-bezier(0.4, 0, 0.2, 1),
+      margin 0.8s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.5s ease;
+  }
+  /* each closing part starts from its own width, so the name closes up at the same pace as the letters grow
+     and never pushes the buttons */
+  .nav-logo > :nth-child(3):not(.collapsed) { max-width: 5.36em; }
+  .nav-logo > :nth-child(6):not(.collapsed) { max-width: 3.37em; }
+  .nav-logo > :nth-child(9):not(.collapsed) { max-width: 2.79em; }
+}
+
 /* top header: Contribute / About as flat buttons, same style as the site's other buttons */
 .nav-meta { gap: 6px; }
 .nav-meta a:not([aria-label="Instagram"]) {
@@ -727,12 +743,13 @@ body .nav-search-input, body .social-btn, body .web-link { border-radius: 10px !
   .nav-tab .ico { width: 18px; height: 18px; }
 }
 
-/* mobile sub-header: only the coloured squares with the section icons (names stay as tooltips / aria-labels) */
+/* mobile sub-header: only the coloured blocks with the section icons (names stay as tooltips / aria-labels);
+   the seven blocks share the width of the screen, so they are wider than tall (up to 64px each on a tablet) */
 @media (max-width: 900px) {
-  .nav-tabs { gap: 8px; padding: 10px 16px; justify-content: center; }
-  .nav-tab { width: 40px; height: 40px; padding: 0; justify-content: center; border-radius: 10px; gap: 0; }
+  .nav-tabs { gap: 6px; padding: 10px 16px; justify-content: center; }
+  .nav-tab { flex: 1 1 0; min-width: 0; max-width: 64px; height: 38px; padding: 0; justify-content: center; border-radius: 10px; gap: 0; }
   .nav-tab .nav-tab-label { display: none; }
-  .nav-tab .ico { width: 24px; height: 24px; }
+  .nav-tab .ico { width: 20px; height: 20px; }
 }
 
 /* tighter leading for the BBH Hegarty titles (capitals only, so they can sit closer together) */
@@ -748,7 +765,10 @@ html[lang^="pt"] body .section-title, html[lang^="pt"] body .explore-card-title,
 /* pull quotes: title font, normal case, left aligned, tighter leading */
 body .about-highlight, body .short-version { text-transform: none; text-align: left; line-height: 1.25; }
 /* quotations break into lines of similar length (no short last line) */
-.about-highlight, .short-version, #wordsCard .wwww-value { text-wrap: balance; }
+.about-highlight, .short-version, #wordsCard .wwww-value, .hero-sub { text-wrap: balance; }
+/* home subtitle: "in Brisbane and surrounds" stays together, and on a phone it is the second line */
+.hero-sub span { white-space: nowrap; }
+@media (max-width: 599px) { .hero-sub span { display: block; } }
 
 /* floating buttons (share, back to top): flatter rectangles instead of squares */
 body .back-to-top, body .share-fab { width: 56px; height: 36px; border-radius: 10px; }

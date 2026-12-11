@@ -12,6 +12,7 @@
 <meta property="og:description" content="Apoie o Brisbane Vegan Guide — compartilhe o projeto, sugira conteúdo, faça uma parceria ou ajude a manter este guia independente no ar.">
 <meta property="og:url" content="https://brisbaneveganguide.com/pt/contribute.html">
 <meta property="og:image" content="https://brisbaneveganguide.com/images/og-image-pt.png">
+<meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Brisbane Vegan Guide - mapa ilustrado de Brisbane">
@@ -108,6 +109,7 @@
     font-size: 17px; font-weight: 700;
     color: var(--forest);
   }
+  .pix-entry:empty { display: none; }
   .payid-note {
     font-size: 12px; color: var(--text-light);
     font-style: italic;
@@ -329,13 +331,15 @@
           </div>
         </div>
         <div class="about-text">
-          <p data-i18n="way4.p2">Se quiser ajudar a cobrir esses custos, você pode fazer uma doação via PayID:</p>
+          <p data-i18n="way4.p2">Se quiser ajudar a cobrir esses custos, você pode fazer uma doação via PayID (Austrália) ou Pix (Brasil):</p>
         </div>
         <div class="payid-box">
           <div>
             <div class="payid-label">PAYID</div>
             <div class="payid-value">gdayjulio@gmail.com</div>
           </div>
+          <!-- Pix, for donations from Brazil: only the Portuguese page fills this in -->
+          <div class="pix-entry" data-i18n="way4.pix"><div class="payid-label">PIX</div><div class="payid-value">juliocesarprava@gmail.com</div></div>
         </div>
         <div class="about-text">
           <p data-i18n="way4.p3">Toda contribuição, grande ou pequena, volta diretamente para manter este guia vivo e em constante melhoria.</p>
@@ -434,7 +438,8 @@ const i18n = {
     "way4.stat1": "por ano, só do domínio",
     "way4.stat2": "horas de pesquisa e organização antes do lançamento",
     "way4.stat3": "horas contínuas para manter cada informação atualizada",
-    "way4.p2": "Se quiser ajudar a cobrir esses custos, você pode fazer uma doação via PayID:",
+    "way4.p2": "Se quiser ajudar a cobrir esses custos, você pode fazer uma doação via PayID (Austrália) ou Pix (Brasil):",
+    "way4.pix": "<div class=\"payid-label\">PIX</div><div class=\"payid-value\">juliocesarprava@gmail.com</div>",
     "way4.p3": "Toda contribuição, grande ou pequena, volta diretamente para manter este guia vivo e em constante melhoria.",
     "way5.title": "Tem um projeto digital ou gráfico em mente?",
     "way5.p1": "Além de manter este guia, também aceitamos trabalhos de design e desenvolvimento — sites, identidade visual, ilustração e muito mais. Se você tem um projeto que gostaria de tirar do papel, entre em contato e vamos conversar sobre como podemos ajudar.",

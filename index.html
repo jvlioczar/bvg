@@ -11,6 +11,7 @@
 <meta property="og:description" content="Your compass to vegan living in Brisbane and surrounds — discover the best vegan restaurants, cafés, community groups, and people in one bilingual guide.">
 <meta property="og:url" content="https://brisbaneveganguide.com/">
 <meta property="og:image" content="https://brisbaneveganguide.com/images/og-image.png">
+<meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Brisbane Vegan Guide - illustrated map of Brisbane">
@@ -508,7 +509,7 @@
     .hero-index a { min-height: 92px; border-radius: 22px; padding: 12px 14px; font-size: 14px; }
     .hero-index a:nth-child(-n+3) { min-height: 108px; font-size: 15px; }
     .tile-ico .ico { width: 40px; height: 40px; }
-    .hero-illustration { width: 230px; height: auto; }
+    .hero-illustration { width: min(320px, 80vw); height: auto; }   /* the map at 80% of the phone's width */
     .section { padding: 48px 20px; }
     /* on phones the "see all" button comes after the cards */
     .section:has(> .section-header) { display: flex; flex-direction: column; }
@@ -589,7 +590,7 @@
       <img src="images/bvg_illustration_home.svg" width="320" height="251" fetchpriority="high" alt="Illustrated map of Brisbane with vegan spots marked">
     </div>
     <h1><span class="hero-word">Brisbane</span> <span class="hero-word accent">Vegan</span> <span class="hero-word">Guide</span></h1>
-    <p class="hero-sub" data-i18n="hero.subtitle">Your compass to vegan living in Brisbane&nbsp;and&nbsp;surrounds</p>
+    <p class="hero-sub" data-i18n="hero.subtitle">Your compass to vegan living <span>in Brisbane and surrounds</span></p>
     <p class="hero-desc" data-i18n="hero.description">Discover the best vegan-friendly cafés, restaurants, sanctuaries, organisations, and inspiring people shaping the compassionate community of Brisbane — Meanjin.</p>
     <div class="hero-index">
       <a href="food.html"><span data-i18n="food.label">Eat & Drink</span></a>
@@ -831,7 +832,7 @@ const i18n = {
   pt: {
     "nav.home": "Início", "nav.food": "Comida", "nav.community": "Comunidade",
     "nav.people": "Pessoas", "nav.kit": "Kit Vegano", "nav.map": "Mapa Vegano", "nav.hire": "Contrate um Vegano", "nav.about": "Sobre",
-    "hero.subtitle": "Sua bússola para a vida vegana em Brisbane e região",
+    "hero.subtitle": "Sua bússola para a vida vegana <span>em Brisbane e região</span>",
     "hero.description": "Descubra os melhores cafés e restaurantes vegan-friendly, santuários, organizações e pessoas inspiradoras que moldam a comunidade compassiva de Brisbane — Meanjin.",
     "meta.desc": "Sua bússola para a vida vegana em Brisbane e região — descubra os melhores restaurantes e cafés veganos, grupos e pessoas em um guia bilíngue.",
     "hero.scroll": "Explorar",
