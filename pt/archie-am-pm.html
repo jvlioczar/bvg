@@ -136,13 +136,8 @@
        - All data-i18n keys need PT translations
        ============================================================ -->
 
-  <!-- VENUE HERO PHOTO -->
+  <!-- VENUE HERO: logo, name and rating, with a link to the venue's photos on Google Maps -->
   <div class="venue-hero">
-    <div class="venue-photo">
-      <!-- VENUE_PHOTO: filename must match the logo's naming pattern (logo_X.jpg → venue_X.jpg). Green gradient shows until the file exists. -->
-      <img class="venue-photo-img" data-src="../images/venue_archie_am_pm.jpg" alt="Archie AM:PM" style="display:none">
-    </div>
-    <div class="venue-photo-overlay"></div>
     <!-- Back -->
     <div class="hero-back">
       <a href="food.html" class="back-link">
@@ -155,6 +150,19 @@
       <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
       <span id="badgeText"></span>
     </div>
+    <div class="venue-hero-inner">
+      <div class="venue-title">
+        <div class="venue-logo"><img src="../images/thumbs/logo_archie_am_pm.jpg" alt="Archie AM:PM logo" width="64" height="64" onerror="siteThumbFailed(this)||(this.parentNode.style.display='none')"></div>
+        <div class="venue-name-row">
+          <h1 class="venue-name">Archie AM:PM</h1>
+          <div class="venue-stars-row">
+            <div class="stars" id="mainStars"></div>
+            <span class="venue-rating-number" data-i18n="rating.value">8,0</span>
+          </div>
+        </div>
+      </div>
+    <a class="hero-photos" href="https://www.google.com/maps/search/?api=1&amp;query=Archie+AM%3APM%2C+Shop+23+735+Beams+Rd+Carseldine+QLD+4034" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M9.2 3.5h5.6c.7 0 1.3.4 1.6 1l.8 1.5h2.3a3 3 0 0 1 3 3v8.5a3 3 0 0 1-3 3H4.5a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3h2.3l.8-1.5c.3-.6.9-1 1.6-1zM12 8.6a4.4 4.4 0 1 0 0 8.8 4.4 4.4 0 0 0 0-8.8zm0 2.4a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/></svg><span data-i18n="photos">Fotos no Google Maps</span><svg class="hero-photos-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 3h8v8M13 3L3 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </div>
   </div>
 
   <!-- HEADER -->
@@ -163,16 +171,6 @@
 
       <!-- LEFT: Text content -->
       <div class="venue-intro-text">
-        <div class="venue-title">
-          <div class="venue-logo"><img src="../images/thumbs/logo_archie_am_pm.jpg" alt="Archie AM:PM logo" width="64" height="64" onerror="siteThumbFailed(this)||(this.parentNode.style.display='none')"></div>
-          <div class="venue-name-row">
-            <h1 class="venue-name">Archie AM:PM</h1>
-            <div class="venue-stars-row">
-              <div class="stars" id="mainStars"></div>
-              <span class="venue-rating-number" data-i18n="rating.value">8,0</span>
-            </div>
-          </div>
-        </div>
         <div class="venue-tags">
           <span class="tag tag-vegan" data-en="100% Vegan">100% Vegano</span>
           <span class="tag" data-en="Bistro">Bistrô</span>
@@ -384,6 +382,7 @@ const i18n = {
   en: {
     "meta.desc": "Archie AM:PM is a plant-based social-enterprise café in Carseldine, Brisbane, serving bagels, pizzas and burgers.",
     "back": "Back to Eat & Drink",
+    "photos": "Photos on Google Maps",
     "desc": "Archie AM:PM is a 100% vegan bistro-café in Carseldine, run by Meliora Support Services as a supported-employment workplace that pays workers with disability full award wages. Under executive chef Kya Knights, it serves globally inspired plant-based dishes — from smash burgers and loaded yiros to house-baked desserts and creative coffee.",
     "wwww.title": "6W",
     "wwww.where": "Where",
@@ -433,6 +432,7 @@ const i18n = {
   pt: {
     "meta.desc": "O Archie AM:PM é um café de empreendimento social à base de plantas em Carseldine, Brisbane, com bagels, pizzas e hambúrgueres.",
     "back": "Volte para a seção Coma & Beba",
+    "photos": "Fotos no Google Maps",
     "desc": "O Archie AM:PM é um bistrô-café 100% vegano em Carseldine, administrado pela Meliora Support Services como um espaço de emprego apoiado que paga salário integral a trabalhadores com deficiência. Sob o comando da chef executiva Kya Knights, serve pratos à base de plantas com influências de várias partes do mundo — de hambúrgueres smash a yiros recheados, além de sobremesas caseiras e cafés criativos.",
     "wwww.title": "6W",
     "wwww.where": "Onde",

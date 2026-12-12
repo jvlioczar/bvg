@@ -136,13 +136,8 @@
        - All data-i18n keys need PT translations
        ============================================================ -->
 
-  <!-- VENUE HERO PHOTO -->
+  <!-- VENUE HERO: logo, name and rating, with a link to the venue's photos on Google Maps -->
   <div class="venue-hero">
-    <div class="venue-photo">
-      <!-- VENUE_PHOTO: filename must match the logo's naming pattern (logo_X.jpg → venue_X.jpg). Green gradient shows until the file exists. -->
-      <img class="venue-photo-img" data-src="../images/venue_sweet_nectar.jpg" alt="Sweet Nectar" style="display:none">
-    </div>
-    <div class="venue-photo-overlay"></div>
     <!-- Back -->
     <div class="hero-back">
       <a href="food.html" class="back-link">
@@ -155,6 +150,18 @@
       <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
       <span id="badgeText"></span>
     </div>
+    <div class="venue-hero-inner">
+      <div class="venue-title">
+        <div class="venue-logo"><img src="../images/thumbs/logo_sweet_nectar.jpg" alt="Sweet Nectar logo" width="64" height="64" onerror="siteThumbFailed(this)||(this.parentNode.style.display='none')"></div>
+        <div class="venue-name-row">
+          <h1 class="venue-name">Sweet Nectar</h1>
+          <div class="venue-stars-row">
+            <div class="stars" id="mainStars"></div>
+            <span class="venue-rating-number" data-i18n="rating.value">8,0</span>
+          </div>
+        </div>
+      </div>
+    </div>
   </div>
 
   <!-- HEADER -->
@@ -163,16 +170,6 @@
 
       <!-- LEFT: Text content -->
       <div class="venue-intro-text">
-        <div class="venue-title">
-          <div class="venue-logo"><img src="../images/thumbs/logo_sweet_nectar.jpg" alt="Sweet Nectar logo" width="64" height="64" onerror="siteThumbFailed(this)||(this.parentNode.style.display='none')"></div>
-          <div class="venue-name-row">
-            <h1 class="venue-name">Sweet Nectar</h1>
-            <div class="venue-stars-row">
-              <div class="stars" id="mainStars"></div>
-              <span class="venue-rating-number" data-i18n="rating.value">8,0</span>
-            </div>
-          </div>
-        </div>
         <div class="venue-tags">
           <span class="tag tag-vegan" data-en="100% Vegan">100% Vegano</span>
           <span class="tag" data-en="Wholesale">Atacado</span>

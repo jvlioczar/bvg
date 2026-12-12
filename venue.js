@@ -275,11 +275,27 @@ function loadVenueData() {
     });
 }
 
+// Opens to the real height of its content (a fixed max-height cut the end of it on phones), then lets go of the
+// limit so a language switch or a narrower window can't cut it either.
 function toggleMethodology() {
   const btn = document.getElementById('methToggle');
   const body = document.getElementById('methBody');
-  btn.classList.toggle('open');
-  body.classList.toggle('open');
+  const opening = !body.classList.contains('open');
+  btn.classList.toggle('open', opening);
+  btn.setAttribute('aria-expanded', opening ? 'true' : 'false');
+  if (opening) {
+    body.style.maxHeight = '0px';
+    body.classList.add('open');
+    body.style.maxHeight = body.scrollHeight + 'px';
+    clearTimeout(body._methTimer);
+    body._methTimer = setTimeout(function () { if (body.classList.contains('open')) body.style.maxHeight = 'none'; }, 450);
+  } else {
+    clearTimeout(body._methTimer);
+    body.style.maxHeight = body.scrollHeight + 'px';
+    void body.offsetHeight;   // start the closing animation from the current height
+    body.classList.remove('open');
+    body.style.maxHeight = '';
+  }
 }
 
 siteRevealOnScroll('.anim', 0.08);

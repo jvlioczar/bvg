@@ -136,13 +136,8 @@
        - All data-i18n keys need PT translations
        ============================================================ -->
 
-  <!-- VENUE HERO PHOTO -->
+  <!-- VENUE HERO: logo, name and rating, with a link to the venue's photos on Google Maps -->
   <div class="venue-hero">
-    <div class="venue-photo">
-      <!-- VENUE_PHOTO: filename must match the logo's naming pattern (logo_X.jpg → venue_X.jpg). Green gradient shows until the file exists. -->
-      <img class="venue-photo-img" data-src="../images/venue_you_came_again.jpg" alt="You Came Again" style="display:none">
-    </div>
-    <div class="venue-photo-overlay"></div>
     <!-- Back -->
     <div class="hero-back">
       <a href="food.html" class="back-link">
@@ -155,6 +150,19 @@
       <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
       <span id="badgeText"></span>
     </div>
+    <div class="venue-hero-inner">
+      <div class="venue-title">
+        <div class="venue-logo"><img src="../images/thumbs/logo_you_came_again.jpg" alt="You Came Again logo" width="64" height="64" onerror="siteThumbFailed(this)||(this.parentNode.style.display='none')"></div>
+        <div class="venue-name-row">
+          <h1 class="venue-name">You Came Again</h1>
+          <div class="venue-stars-row">
+            <div class="stars" id="mainStars"></div>
+            <span class="venue-rating-number" data-i18n="rating.value">8,2</span>
+          </div>
+        </div>
+      </div>
+    <a class="hero-photos" href="https://www.google.com/maps/search/?api=1&amp;query=You+Came+Again%2C+245+Boundary+Street+South+Brisbane+QLD+4101" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M9.2 3.5h5.6c.7 0 1.3.4 1.6 1l.8 1.5h2.3a3 3 0 0 1 3 3v8.5a3 3 0 0 1-3 3H4.5a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3h2.3l.8-1.5c.3-.6.9-1 1.6-1zM12 8.6a4.4 4.4 0 1 0 0 8.8 4.4 4.4 0 0 0 0-8.8zm0 2.4a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/></svg><span data-i18n="photos">Fotos no Google Maps</span><svg class="hero-photos-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 3h8v8M13 3L3 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </div>
   </div>
 
   <!-- HEADER -->
@@ -163,16 +171,6 @@
 
       <!-- LEFT: Text content -->
       <div class="venue-intro-text">
-        <div class="venue-title">
-          <div class="venue-logo"><img src="../images/thumbs/logo_you_came_again.jpg" alt="You Came Again logo" width="64" height="64" onerror="siteThumbFailed(this)||(this.parentNode.style.display='none')"></div>
-          <div class="venue-name-row">
-            <h1 class="venue-name">You Came Again</h1>
-            <div class="venue-stars-row">
-              <div class="stars" id="mainStars"></div>
-              <span class="venue-rating-number" data-i18n="rating.value">8,2</span>
-            </div>
-          </div>
-        </div>
         <div class="venue-tags">
           <span class="tag tag-vegan" data-en="100% Vegan">100% Vegano</span>
           <span class="tag" data-en="Tapas">Tapas</span>
@@ -382,6 +380,7 @@ const i18n = {
   en: {
     "meta.desc": "You Came Again was one of Brisbane's first vegan tapas bars, in West End — now closed. See what it offered on Brisbane Vegan Guide.",
     "back": "Back to Eat & Drink",
+    "photos": "Photos on Google Maps",
     "desc": "You Came Again was one of Brisbane's first vegan tapas bars, in West End, known for small plates like cheese platters and patatas bravas, paired with cocktails and wine. The venue has since permanently closed.",
     "wwww.title": "6W",
     "wwww.where": "Where",
@@ -430,6 +429,7 @@ const i18n = {
   pt: {
     "meta.desc": "O You Came Again foi um dos primeiros bares de tapas veganos de Brisbane, em West End — hoje encerrado. Veja o que ele oferecia no Brisbane Vegan Guide.",
     "back": "Volte para a seção Coma & Beba",
+    "photos": "Fotos no Google Maps",
     "desc": "O You Came Again foi um dos primeiros bares de tapas veganos de Brisbane, em West End, conhecido por porções pequenas como tábuas de queijo e patatas bravas, com coquetéis e vinhos. O local encerrou as atividades de forma permanente.",
     "wwww.title": "6W",
     "wwww.where": "Onde",

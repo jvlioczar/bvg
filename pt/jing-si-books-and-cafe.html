@@ -136,13 +136,8 @@
        - All data-i18n keys need PT translations
        ============================================================ -->
 
-  <!-- VENUE HERO PHOTO -->
+  <!-- VENUE HERO: logo, name and rating, with a link to the venue's photos on Google Maps -->
   <div class="venue-hero">
-    <div class="venue-photo">
-      <!-- VENUE_PHOTO: filename must match the logo's naming pattern (logo_X.jpg → venue_X.jpg). Green gradient shows until the file exists. -->
-      <img class="venue-photo-img" data-src="../images/venue_jing_si_books_and_cafe.jpg" alt="Jing Si Books & Cafe" style="display:none">
-    </div>
-    <div class="venue-photo-overlay"></div>
     <!-- Back -->
     <div class="hero-back">
       <a href="food.html" class="back-link">
@@ -155,6 +150,19 @@
       <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
       <span id="badgeText"></span>
     </div>
+    <div class="venue-hero-inner">
+      <div class="venue-title">
+        <div class="venue-logo"><img src="../images/thumbs/logo_jing_si_books_and_cafe.jpg" alt="Jing Si Books & Cafe logo" width="64" height="64" onerror="siteThumbFailed(this)||(this.parentNode.style.display='none')"></div>
+        <div class="venue-name-row">
+          <h1 class="venue-name">Jing Si Books & Cafe</h1>
+          <div class="venue-stars-row">
+            <div class="stars" id="mainStars"></div>
+            <span class="venue-rating-number" data-i18n="rating.value">8,3</span>
+          </div>
+        </div>
+      </div>
+    <a class="hero-photos" href="https://www.google.com/maps/search/?api=1&amp;query=Jing+Si+Books+%26+Cafe%2C+Suite+3+60+Rosebank+Square+Salisbury+QLD+4107" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M9.2 3.5h5.6c.7 0 1.3.4 1.6 1l.8 1.5h2.3a3 3 0 0 1 3 3v8.5a3 3 0 0 1-3 3H4.5a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3h2.3l.8-1.5c.3-.6.9-1 1.6-1zM12 8.6a4.4 4.4 0 1 0 0 8.8 4.4 4.4 0 0 0 0-8.8zm0 2.4a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/></svg><span data-i18n="photos">Fotos no Google Maps</span><svg class="hero-photos-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 3h8v8M13 3L3 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </div>
   </div>
 
   <!-- HEADER -->
@@ -163,16 +171,6 @@
 
       <!-- LEFT: Text content -->
       <div class="venue-intro-text">
-        <div class="venue-title">
-          <div class="venue-logo"><img src="../images/thumbs/logo_jing_si_books_and_cafe.jpg" alt="Jing Si Books & Cafe logo" width="64" height="64" onerror="siteThumbFailed(this)||(this.parentNode.style.display='none')"></div>
-          <div class="venue-name-row">
-            <h1 class="venue-name">Jing Si Books & Cafe</h1>
-            <div class="venue-stars-row">
-              <div class="stars" id="mainStars"></div>
-              <span class="venue-rating-number" data-i18n="rating.value">8,3</span>
-            </div>
-          </div>
-        </div>
         <div class="venue-tags">
           <span class="tag tag-vegan" data-en="100% Vegan">100% Vegano</span>
           <span class="tag" data-en="Café">Cafeteria</span>
@@ -383,6 +381,7 @@ const i18n = {
   en: {
     "meta.desc": "Jing Si Books & Cafe is a fully vegan café, bookstore and community space in Salisbury, Brisbane, run by Tzu Chi — with rice bowls, dumplings and pastries.",
     "back": "Back to Eat & Drink",
+    "photos": "Photos on Google Maps",
     "desc": "Jing Si Books & Cafe is a fully vegan café, bookstore and community space in Salisbury, in Brisbane's south, run by Tzu Chi Brisbane as a place of peace and quiet. The café serves light meals like rice bowls, dumplings, soups and salads, pastries and desserts — mud cakes, Danish pastries and vegan croissants — plus smoothies and a signature range of teas and lattes, including turmeric, black sesame, multi-grain, black rice and hojicha.",
     "wwww.title": "6W",
     "wwww.where": "Where",
@@ -431,6 +430,7 @@ const i18n = {
   pt: {
     "meta.desc": "O Jing Si Books & Cafe é um café, livraria e espaço comunitário totalmente vegano em Salisbury, Brisbane, mantido pela fundação Tzu Chi.",
     "back": "Volte para a seção Coma & Beba",
+    "photos": "Fotos no Google Maps",
     "desc": "O Jing Si Books & Cafe é um café, livraria e espaço comunitário totalmente vegano em Salisbury, no sul de Brisbane, mantido pela fundação Tzu Chi em Brisbane como um lugar de paz e silêncio. O café serve refeições leves como rice bowls, dumplings, sopas e saladas, além de doces e salgados — mud cakes, danishes e croissants veganos — e ainda smoothies e uma linha própria de chás e lattes, como cúrcuma, gergelim preto, multigrãos, arroz preto e hojicha.",
     "wwww.title": "6W",
     "wwww.where": "Onde",

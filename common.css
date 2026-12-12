@@ -588,20 +588,14 @@ body .venue-tags .tag { text-transform: uppercase; letter-spacing: 0.04em; }
 .method-more{display:inline-block;margin-top:14px;font-size:13px;font-weight:700;color:var(--accent-deep);text-decoration:none}
 .method-more:hover{text-decoration:underline}
 
-/* ── VENUE PAGES: flat colour cover (the photo, when there is one, sits on top) ── */
-body .venue-hero { border: none; }
-body .venue-photo { background: var(--soft); position: relative; overflow: hidden; }
-body .venue-photo-img { position: relative; z-index: 1; }
-body .venue-photo-overlay { background: none; }
+/* ── VENUE PAGES: flat colour band with the venue's logo, name and rating ── */
+body .venue-hero { border: none; background: var(--soft); }
 body .back-link {
   background: var(--paper); color: var(--ink); font-weight: 700;
   border: none; border-radius: 10px; backdrop-filter: none;
   transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
 }
 body .back-link:hover { background: var(--accent2); color: var(--ink); transform: translate(-2px, -2px); box-shadow: 3px 3px 0 var(--ink); }
-/* no cover photo yet (the <img> hides itself on error): keep the coloured band short */
-body .venue-hero:has(.venue-photo-img[style*="none"]) { height: 220px; min-height: 0; }
-@media (max-width: 768px) { body .venue-hero:has(.venue-photo-img[style*="none"]) { aspect-ratio: auto; height: 170px; } }
 
 /* search result landing: flash the card */
 @keyframes searchFlash { 0%, 100% { box-shadow: 0 0 0 0 transparent; } 25%, 75% { box-shadow: 0 0 0 6px var(--accent2); } }
@@ -718,6 +712,27 @@ body .page-header > .page-tagline { justify-self: start; }
 .lang-btn { border-radius: 10px; padding: 9px 14px; transition: transform 0.2s ease, box-shadow 0.2s ease; }
 .lang-btn, .lang-btn:hover { background: var(--brand-ink); color: var(--lime); }
 .lang-btn:hover { transform: translate(-2px, -2px); box-shadow: 4px 4px 0 #fff; }
+/* phones and tablets: the menu button is the dark one (it matters more), the language button the light one;
+   both the same height, the menu button a flat rectangle */
+@media (max-width: 900px) {
+  .lang-btn, .lang-btn:hover { background: #fff; color: var(--brand-ink); }
+  .lang-btn:hover { box-shadow: 4px 4px 0 var(--brand-ink); }
+  .hamburger {
+    background: var(--brand-ink); height: 32px; width: 48px; padding: 0;
+    align-items: center; justify-content: center; gap: 4px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .hamburger span { width: 20px; height: 2.5px; background: var(--lime); }
+  .hamburger.open span:nth-child(1) { transform: translateY(6.5px) rotate(45deg); }
+  .hamburger.open span:nth-child(3) { transform: translateY(-6.5px) rotate(-45deg); }
+}
+/* the lift on hover only where there is a mouse (on a touch screen it would stay stuck after the tap) */
+@media (max-width: 900px) and (hover: hover) {
+  .hamburger:hover { transform: translate(-2px, -2px); box-shadow: 4px 4px 0 #fff; }
+}
+@media (max-width: 900px) and (hover: none) {
+  .lang-btn:hover { transform: none; box-shadow: none; }
+}
 
 /* one button shape site-wide: slightly squared corners (10px) */
 body .explore-card-cta, body .section-cta, body .back-link, body .filter-btn, body .filter-chip,

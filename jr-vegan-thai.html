@@ -135,13 +135,8 @@
        - All data-i18n keys need PT translations
        ============================================================ -->
 
-  <!-- VENUE HERO PHOTO -->
+  <!-- VENUE HERO: logo, name and rating, with a link to the venue's photos on Google Maps -->
   <div class="venue-hero">
-    <div class="venue-photo">
-      <!-- VENUE_PHOTO: filename must match the logo's naming pattern (logo_X.jpg → venue_X.jpg). Green gradient shows until the file exists. -->
-      <img class="venue-photo-img" data-src="images/venue_jr_vegan_thai.jpg" alt="JR Vegan Thai" style="display:none">
-    </div>
-    <div class="venue-photo-overlay"></div>
     <!-- Back -->
     <div class="hero-back">
       <a href="https://brisbaneveganguide.com/food.html" class="back-link">
@@ -154,6 +149,19 @@
       <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
       <span id="badgeText"></span>
     </div>
+    <div class="venue-hero-inner">
+      <div class="venue-title">
+        <div class="venue-logo avatar-initials" aria-hidden="true">JR</div>
+        <div class="venue-name-row">
+          <h1 class="venue-name">JR Vegan Thai</h1>
+          <div class="venue-stars-row">
+            <div class="stars" id="mainStars"></div>
+            <span class="venue-rating-number" data-i18n="rating.value">8.0</span>
+          </div>
+        </div>
+      </div>
+    <a class="hero-photos" href="https://www.google.com/maps/search/?api=1&amp;query=JR+Vegan+Thai%2C+25+Howard+Street+Nambour+QLD+4560" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M9.2 3.5h5.6c.7 0 1.3.4 1.6 1l.8 1.5h2.3a3 3 0 0 1 3 3v8.5a3 3 0 0 1-3 3H4.5a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3h2.3l.8-1.5c.3-.6.9-1 1.6-1zM12 8.6a4.4 4.4 0 1 0 0 8.8 4.4 4.4 0 0 0 0-8.8zm0 2.4a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/></svg><span data-i18n="photos">Photos on Google Maps</span><svg class="hero-photos-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 3h8v8M13 3L3 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </div>
   </div>
 
   <!-- HEADER -->
@@ -162,16 +170,6 @@
 
       <!-- LEFT: Text content -->
       <div class="venue-intro-text">
-        <div class="venue-title">
-          <div class="venue-logo avatar-initials" aria-hidden="true">JR</div>
-          <div class="venue-name-row">
-            <h1 class="venue-name">JR Vegan Thai</h1>
-            <div class="venue-stars-row">
-              <div class="stars" id="mainStars"></div>
-              <span class="venue-rating-number" data-i18n="rating.value">8.0</span>
-            </div>
-          </div>
-        </div>
         <div class="venue-tags">
           <span class="tag tag-vegan">100% Vegan</span>
           <span class="tag">Thai</span>
@@ -361,6 +359,7 @@ const i18n = {
   en: {
     "meta.desc": "JR Vegan Thai is a 100% vegan Thai kitchen in Nambour on the Sunshine Coast, serving stir-fries, curries and noodles cooked without garlic or onion.",
     "back": "Back to Eat & Drink",
+    "photos": "Photos on Google Maps",
     "desc": "JR Vegan Thai is a small, fully vegan Thai kitchen at 25 Howard Street in Nambour, on the Sunshine Coast, serving stir-fries, curries and noodle dishes cooked without garlic or onion. It has been open since early 2024. Payment is cash only, and since the owner mainly works at local markets and uses the space as a kitchen, it is best to call ahead.",
     "wwww.title": "6W",
     "wwww.where": "Where",
@@ -409,6 +408,7 @@ const i18n = {
   pt: {
     "meta.desc": "O JR Vegan Thai é uma cozinha tailandesa 100% vegana em Nambour, na Sunshine Coast, com salteados, curries e macarrões preparados sem alho nem cebola.",
     "back": "Volte para a seção Coma & Beba",
+    "photos": "Fotos no Google Maps",
     "desc": "O JR Vegan Thai é uma pequena cozinha tailandesa totalmente vegana na 25 Howard Street, em Nambour, na Sunshine Coast, com salteados, curries e macarrões preparados sem alho nem cebola. Funciona desde o início de 2024. O pagamento é somente em dinheiro e, como o(a) dono(a) trabalha principalmente em feiras locais e usa o espaço como cozinha, é melhor ligar antes.",
     "wwww.title": "6W",
     "wwww.where": "Onde",
