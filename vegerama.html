@@ -147,10 +147,6 @@
         <div class="venue-logo"><img src="images/thumbs/logo_vegerama.jpg" alt="Vege Rama logo" width="64" height="64" onerror="siteThumbFailed(this)||(this.parentNode.style.display='none')"></div>
         <div class="venue-name-row">
           <h1 class="venue-name">Vege Rama</h1>
-          <div class="venue-stars-row">
-            <div class="stars" id="mainStars"></div>
-            <span class="venue-rating-number" data-i18n="rating.value">8.5</span>
-          </div>
         </div>
       </div>
     </div>
@@ -162,7 +158,13 @@
 
       <!-- LEFT: Text content -->
       <div class="venue-intro-text">
-        <a class="hero-photos" href="https://www.google.com/maps/place/Vege+Rama+-+Adelaide+St/data=!4m7!3m6!1s0x6b915a1cdfabfb0d:0xf5b596624d541638!8m2!3d-27.4668841!4d153.0273524!10e5!16s%2Fg%2F1tr7czsc" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M9.2 3.5h5.6c.7 0 1.3.4 1.6 1l.8 1.5h2.3a3 3 0 0 1 3 3v8.5a3 3 0 0 1-3 3H4.5a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3h2.3l.8-1.5c.3-.6.9-1 1.6-1zM12 8.6a4.4 4.4 0 1 0 0 8.8 4.4 4.4 0 0 0 0-8.8zm0 2.4a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/></svg><span data-i18n="photos">Photos on Google Maps</span><svg class="hero-photos-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 3h8v8M13 3L3 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="venue-rating-row">
+          <div class="venue-stars-row">
+            <div class="stars" id="mainStars"></div>
+            <span class="venue-rating-number" data-i18n="rating.value">8.5</span>
+          </div>
+          <a class="hero-photos" href="https://www.google.com/maps/place/Vege+Rama+-+Adelaide+St/data=!4m7!3m6!1s0x6b915a1cdfabfb0d:0xf5b596624d541638!8m2!3d-27.4668841!4d153.0273524!10e5!16s%2Fg%2F1tr7czsc" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M9.2 3.5h5.6c.7 0 1.3.4 1.6 1l.8 1.5h2.3a3 3 0 0 1 3 3v8.5a3 3 0 0 1-3 3H4.5a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3h2.3l.8-1.5c.3-.6.9-1 1.6-1zM12 8.6a4.4 4.4 0 1 0 0 8.8 4.4 4.4 0 0 0 0-8.8zm0 2.4a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/></svg><span data-i18n="photos">Photos</span><span class="vh" data-i18n="photos.where"> on Google Maps</span><svg class="hero-photos-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 3h8v8M13 3L3 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
         <div class="venue-tags">
           <span class="tag tag-vegan">100% Vegan</span>
           <span class="tag">Counter Service</span>
@@ -373,7 +375,8 @@ const VENUE_SLUG = "vegerama";
 const i18n = {
   en: {
     "meta.desc": "Vege Rama is a 100% vegan eatery in Brisbane's CBD, with dishes from several cuisines — from masala dosa to lasagne — and a hot selection that changes daily.",
-    "photos": "Photos on Google Maps",
+    "photos": "Photos",
+    "photos.where": " on Google Maps",
     "desc": "Vege Rama is a 100% vegan eatery on Adelaide Street in Brisbane's CBD. Fully vegan since it opened in November 2012, the store builds its menu around family recipes reinterpreted as Indian-inspired specialities, gourmet salads, warm bakes, plant-based burgers and dosas — chosen at the counter from a hot selection that changes daily — plus a full dessert case of raw tarts, cheesecakes and cold-pressed juice.",
     "wwww.title": "6W",
     "wwww.where": "Where",
@@ -422,7 +425,8 @@ const i18n = {
   },
   pt: {
     "meta.desc": "O Vege Rama é um restaurante 100% vegano no centro de Brisbane, com pratos de várias cozinhas — do masala dosa à lasanha — e uma seleção quente que muda todo dia.",
-    "photos": "Fotos no Google Maps",
+    "photos": "Fotos",
+    "photos.where": " no Google Maps",
     "desc": "O Vege Rama é um restaurante 100% vegano na Adelaide Street, no centro de Brisbane. Totalmente vegana desde a abertura, em novembro de 2012, a loja monta seu cardápio a partir de receitas de família reinterpretadas em especialidades de inspiração indiana, saladas gourmet, assados quentes, hambúrgueres à base de plantas e dosas — escolhidos no balcão, de uma seleção de pratos quentes que muda a cada dia — além de uma vitrine completa de tortas cruas, cheesecakes e suco prensado a frio.",
     "wwww.title": "6W",
     "wwww.where": "Onde",

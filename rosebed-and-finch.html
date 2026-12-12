@@ -147,10 +147,6 @@
         <div class="venue-logo"><img src="images/thumbs/logo_rosebed_and_finch.jpg" alt="Rosebed & Finch logo" width="64" height="64" onerror="siteThumbFailed(this)||(this.parentNode.style.display='none')"></div>
         <div class="venue-name-row">
           <h1 class="venue-name">Rosebed & Finch</h1>
-          <div class="venue-stars-row">
-            <div class="stars" id="mainStars"></div>
-            <span class="venue-rating-number no-rating" data-i18n="rating.value">No rating yet</span>
-          </div>
         </div>
       </div>
     </div>
@@ -162,7 +158,13 @@
 
       <!-- LEFT: Text content -->
       <div class="venue-intro-text">
-        <a class="hero-photos" href="https://www.google.com/maps/place/Rosebed+%26+Finch/data=!4m7!3m6!1s0x6b9383bd9b3247d1:0x7851fe9ea99e021a!8m2!3d-26.7254654!4d152.958083!10e5!16s%2Fg%2F11mwy4qqp1" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M9.2 3.5h5.6c.7 0 1.3.4 1.6 1l.8 1.5h2.3a3 3 0 0 1 3 3v8.5a3 3 0 0 1-3 3H4.5a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3h2.3l.8-1.5c.3-.6.9-1 1.6-1zM12 8.6a4.4 4.4 0 1 0 0 8.8 4.4 4.4 0 0 0 0-8.8zm0 2.4a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/></svg><span data-i18n="photos">Photos on Google Maps</span><svg class="hero-photos-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 3h8v8M13 3L3 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="venue-rating-row">
+          <div class="venue-stars-row">
+            <div class="stars" id="mainStars"></div>
+            <span class="venue-rating-number no-rating" data-i18n="rating.value">No rating yet</span>
+          </div>
+          <a class="hero-photos" href="https://www.google.com/maps/place/Rosebed+%26+Finch/data=!4m7!3m6!1s0x6b9383bd9b3247d1:0x7851fe9ea99e021a!8m2!3d-26.7254654!4d152.958083!10e5!16s%2Fg%2F11mwy4qqp1" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M9.2 3.5h5.6c.7 0 1.3.4 1.6 1l.8 1.5h2.3a3 3 0 0 1 3 3v8.5a3 3 0 0 1-3 3H4.5a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3h2.3l.8-1.5c.3-.6.9-1 1.6-1zM12 8.6a4.4 4.4 0 1 0 0 8.8 4.4 4.4 0 0 0 0-8.8zm0 2.4a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/></svg><span data-i18n="photos">Photos</span><span class="vh" data-i18n="photos.where"> on Google Maps</span><svg class="hero-photos-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 3h8v8M13 3L3 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
         <div class="venue-tags">
           <span class="tag tag-vegan">100% Vegan</span>
           <span class="tag">Café</span>
@@ -371,7 +373,8 @@ const VENUE_SLUG = "rosebed-and-finch";
 const i18n = {
   en: {
     "meta.desc": "Rosebed & Finch is a raw, vegan, gluten-free garden café, bakery and caterer in Eudlo on the Sunshine Coast, with coffees, desserts and plant-based meals.",
-    "photos": "Photos on Google Maps",
+    "photos": "Photos",
+    "photos.where": " on Google Maps",
     "desc": "Rosebed & Finch is a raw, vegan, gluten-free catering and baking business in Eudlo, on the Sunshine Coast, run from a garden studio beside the family home. It makes ready-made plant-based meals, coffees, grab-and-go desserts and a small savoury range — all coeliac-safe, free from refined sugar and seed oils, and made from scratch with local and seasonal produce — plus custom cakes, workshops and a self-serve garden pantry.",
     "wwww.title": "6W",
     "wwww.where": "Where",
@@ -419,7 +422,8 @@ const i18n = {
   },
   pt: {
     "meta.desc": "A Rosebed & Finch é um café-jardim e confeitaria cru, vegano e sem glúten em Eudlo, na Sunshine Coast, com cafés, sobremesas e refeições à base de plantas.",
-    "photos": "Fotos no Google Maps",
+    "photos": "Fotos",
+    "photos.where": " no Google Maps",
     "desc": "A Rosebed & Finch é um negócio de catering e confeitaria crua, vegana e sem glúten em Eudlo, na Sunshine Coast, que funciona em um estúdio no jardim, ao lado da casa da família. Faz refeições à base de plantas prontas, cafés, sobremesas para levar e uma pequena linha de salgados — tudo seguro para celíacos, sem açúcar refinado nem óleos de sementes, feito do zero com ingredientes locais e sazonais — além de bolos personalizados, oficinas e uma despensa de autoatendimento no jardim.",
     "wwww.title": "6W",
     "wwww.where": "Onde",

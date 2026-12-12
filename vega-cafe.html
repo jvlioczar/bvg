@@ -147,10 +147,6 @@
         <div class="venue-logo"><img src="images/thumbs/logo_vega_cafe.jpg" alt="Vega Cafe logo" width="64" height="64" onerror="siteThumbFailed(this)||(this.parentNode.style.display='none')"></div>
         <div class="venue-name-row">
           <h1 class="venue-name">Vega Cafe</h1>
-          <div class="venue-stars-row">
-            <div class="stars" id="mainStars"></div>
-            <span class="venue-rating-number" data-i18n="rating.value">8.9</span>
-          </div>
         </div>
       </div>
     </div>
@@ -162,7 +158,13 @@
 
       <!-- LEFT: Text content -->
       <div class="venue-intro-text">
-        <a class="hero-photos" href="https://www.google.com/maps/place/Vega+cafe/data=!4m7!3m6!1s0x6b91595f70fa8b95:0x3515d1ec87de5e52!8m2!3d-27.4607103!4d153.0227917!10e5!16s%2Fg%2F11kb5lbkwf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M9.2 3.5h5.6c.7 0 1.3.4 1.6 1l.8 1.5h2.3a3 3 0 0 1 3 3v8.5a3 3 0 0 1-3 3H4.5a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3h2.3l.8-1.5c.3-.6.9-1 1.6-1zM12 8.6a4.4 4.4 0 1 0 0 8.8 4.4 4.4 0 0 0 0-8.8zm0 2.4a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/></svg><span data-i18n="photos">Photos on Google Maps</span><svg class="hero-photos-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 3h8v8M13 3L3 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="venue-rating-row">
+          <div class="venue-stars-row">
+            <div class="stars" id="mainStars"></div>
+            <span class="venue-rating-number" data-i18n="rating.value">8.9</span>
+          </div>
+          <a class="hero-photos" href="https://www.google.com/maps/place/Vega+cafe/data=!4m7!3m6!1s0x6b91595f70fa8b95:0x3515d1ec87de5e52!8m2!3d-27.4607103!4d153.0227917!10e5!16s%2Fg%2F11kb5lbkwf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M9.2 3.5h5.6c.7 0 1.3.4 1.6 1l.8 1.5h2.3a3 3 0 0 1 3 3v8.5a3 3 0 0 1-3 3H4.5a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3h2.3l.8-1.5c.3-.6.9-1 1.6-1zM12 8.6a4.4 4.4 0 1 0 0 8.8 4.4 4.4 0 0 0 0-8.8zm0 2.4a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/></svg><span data-i18n="photos">Photos</span><span class="vh" data-i18n="photos.where"> on Google Maps</span><svg class="hero-photos-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 3h8v8M13 3L3 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
         <div class="venue-tags">
           <span class="tag tag-vegan tag-vegan-99">99% Vegan</span>
           <span class="tag">Café</span>
@@ -374,7 +376,8 @@ const VENUE_SLUG = "vega-cafe";
 const i18n = {
   en: {
     "meta.desc": "Vega Cafe in Spring Hill, Brisbane, serves vegan brunch by day and a Thai-inspired menu by night — loaded rice noodles, murtabah and vegan omelettes.",
-    "photos": "Photos on Google Maps",
+    "photos": "Photos",
+    "photos.where": " on Google Maps",
     "desc": "Vega Cafe is a plant-based café in Spring Hill serving Thai-inspired comfort food with a creative twist — think loaded rice noodles, stuffed murtabah and vegan omelettes — plus desserts and coffee. The whole menu is vegan, with cow's milk available on request.",
     "wwww.title": "6W",
     "wwww.where": "Where",
@@ -422,7 +425,8 @@ const i18n = {
   },
   pt: {
     "meta.desc": "O Vega Cafe, em Spring Hill, Brisbane, serve brunch vegano de dia e cardápio de inspiração tailandesa à noite — macarrão de arroz, murtabah e omeletes veganas.",
-    "photos": "Fotos no Google Maps",
+    "photos": "Fotos",
+    "photos.where": " no Google Maps",
     "desc": "O Vega Cafe é um café à base de plantas em Spring Hill com comida reconfortante de inspiração tailandesa e um toque criativo — pense em macarrão de arroz caprichado, murtabah recheado e omeletes veganas — além de sobremesas e café. Todo o cardápio é vegano, com leite de vaca disponível a pedido.",
     "wwww.title": "6W",
     "wwww.where": "Onde",

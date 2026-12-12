@@ -147,10 +147,6 @@
         <div class="venue-logo"><img src="images/thumbs/logo_jing_si_books_and_cafe.jpg" alt="Jing Si Books & Cafe logo" width="64" height="64" onerror="siteThumbFailed(this)||(this.parentNode.style.display='none')"></div>
         <div class="venue-name-row">
           <h1 class="venue-name">Jing Si Books & Cafe</h1>
-          <div class="venue-stars-row">
-            <div class="stars" id="mainStars"></div>
-            <span class="venue-rating-number" data-i18n="rating.value">8.3</span>
-          </div>
         </div>
       </div>
     </div>
@@ -162,7 +158,13 @@
 
       <!-- LEFT: Text content -->
       <div class="venue-intro-text">
-        <a class="hero-photos" href="https://www.google.com/maps/place/Jing+Si+Books+%26+Cafe+(Brisbane)+%E9%9D%9C%E6%80%9D%E6%9B%B8%E8%BB%92/data=!4m7!3m6!1s0x6b914527f0fc36fb:0xc8e94c4880565bf0!8m2!3d-27.5555018!4d153.0422318!10e5!16s%2Fg%2F11jzqnwqvv" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M9.2 3.5h5.6c.7 0 1.3.4 1.6 1l.8 1.5h2.3a3 3 0 0 1 3 3v8.5a3 3 0 0 1-3 3H4.5a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3h2.3l.8-1.5c.3-.6.9-1 1.6-1zM12 8.6a4.4 4.4 0 1 0 0 8.8 4.4 4.4 0 0 0 0-8.8zm0 2.4a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/></svg><span data-i18n="photos">Photos on Google Maps</span><svg class="hero-photos-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 3h8v8M13 3L3 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="venue-rating-row">
+          <div class="venue-stars-row">
+            <div class="stars" id="mainStars"></div>
+            <span class="venue-rating-number" data-i18n="rating.value">8.3</span>
+          </div>
+          <a class="hero-photos" href="https://www.google.com/maps/place/Jing+Si+Books+%26+Cafe+(Brisbane)+%E9%9D%9C%E6%80%9D%E6%9B%B8%E8%BB%92/data=!4m7!3m6!1s0x6b914527f0fc36fb:0xc8e94c4880565bf0!8m2!3d-27.5555018!4d153.0422318!10e5!16s%2Fg%2F11jzqnwqvv" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M9.2 3.5h5.6c.7 0 1.3.4 1.6 1l.8 1.5h2.3a3 3 0 0 1 3 3v8.5a3 3 0 0 1-3 3H4.5a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3h2.3l.8-1.5c.3-.6.9-1 1.6-1zM12 8.6a4.4 4.4 0 1 0 0 8.8 4.4 4.4 0 0 0 0-8.8zm0 2.4a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/></svg><span data-i18n="photos">Photos</span><span class="vh" data-i18n="photos.where"> on Google Maps</span><svg class="hero-photos-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 3h8v8M13 3L3 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
         <div class="venue-tags">
           <span class="tag tag-vegan">100% Vegan</span>
           <span class="tag">Café</span>
@@ -372,7 +374,8 @@ const VENUE_SLUG = "jing-si-books-and-cafe";
 const i18n = {
   en: {
     "meta.desc": "Jing Si Books & Cafe is a fully vegan café, bookstore and community space in Salisbury, Brisbane, run by Tzu Chi — with rice bowls, dumplings and pastries.",
-    "photos": "Photos on Google Maps",
+    "photos": "Photos",
+    "photos.where": " on Google Maps",
     "desc": "Jing Si Books & Cafe is a fully vegan café, bookstore and community space in Salisbury, in Brisbane's south, run by Tzu Chi Brisbane as a place of peace and quiet. The café serves light meals like rice bowls, dumplings, soups and salads, pastries and desserts — mud cakes, Danish pastries and vegan croissants — plus smoothies and a signature range of teas and lattes, including turmeric, black sesame, multi-grain, black rice and hojicha.",
     "wwww.title": "6W",
     "wwww.where": "Where",
@@ -420,7 +423,8 @@ const i18n = {
   },
   pt: {
     "meta.desc": "O Jing Si Books & Cafe é um café, livraria e espaço comunitário totalmente vegano em Salisbury, Brisbane, mantido pela fundação Tzu Chi.",
-    "photos": "Fotos no Google Maps",
+    "photos": "Fotos",
+    "photos.where": " no Google Maps",
     "desc": "O Jing Si Books & Cafe é um café, livraria e espaço comunitário totalmente vegano em Salisbury, no sul de Brisbane, mantido pela fundação Tzu Chi em Brisbane como um lugar de paz e silêncio. O café serve refeições leves como rice bowls, dumplings, sopas e saladas, além de doces e salgados — mud cakes, danishes e croissants veganos — e ainda smoothies e uma linha própria de chás e lattes, como cúrcuma, gergelim preto, multigrãos, arroz preto e hojicha.",
     "wwww.title": "6W",
     "wwww.where": "Onde",

@@ -148,10 +148,6 @@
         <div class="venue-logo"><img src="../images/thumbs/logo_dickis_new_farm.jpg" alt="Dicki's logo" width="64" height="64" onerror="siteThumbFailed(this)||(this.parentNode.style.display='none')"></div>
         <div class="venue-name-row">
           <h1 class="venue-name">Dicki's</h1>
-          <div class="venue-stars-row">
-            <div class="stars" id="mainStars"></div>
-            <span class="venue-rating-number" data-i18n="rating.value">9,2</span>
-          </div>
         </div>
       </div>
     </div>
@@ -163,7 +159,13 @@
 
       <!-- LEFT: Text content -->
       <div class="venue-intro-text">
-        <a class="hero-photos" href="https://www.google.com/maps/place/Dicki's+New+Farm/data=!4m7!3m6!1s0x6b915989db057fd5:0x11cb7b4b1877d55b!8m2!3d-27.4674709!4d153.0463829!10e5!16s%2Fg%2F11gfgnwfv1" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M9.2 3.5h5.6c.7 0 1.3.4 1.6 1l.8 1.5h2.3a3 3 0 0 1 3 3v8.5a3 3 0 0 1-3 3H4.5a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3h2.3l.8-1.5c.3-.6.9-1 1.6-1zM12 8.6a4.4 4.4 0 1 0 0 8.8 4.4 4.4 0 0 0 0-8.8zm0 2.4a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/></svg><span data-i18n="photos">Fotos no Google Maps</span><svg class="hero-photos-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 3h8v8M13 3L3 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="venue-rating-row">
+          <div class="venue-stars-row">
+            <div class="stars" id="mainStars"></div>
+            <span class="venue-rating-number" data-i18n="rating.value">9,2</span>
+          </div>
+          <a class="hero-photos" href="https://www.google.com/maps/place/Dicki's+New+Farm/data=!4m7!3m6!1s0x6b915989db057fd5:0x11cb7b4b1877d55b!8m2!3d-27.4674709!4d153.0463829!10e5!16s%2Fg%2F11gfgnwfv1" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M9.2 3.5h5.6c.7 0 1.3.4 1.6 1l.8 1.5h2.3a3 3 0 0 1 3 3v8.5a3 3 0 0 1-3 3H4.5a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3h2.3l.8-1.5c.3-.6.9-1 1.6-1zM12 8.6a4.4 4.4 0 1 0 0 8.8 4.4 4.4 0 0 0 0-8.8zm0 2.4a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/></svg><span data-i18n="photos">Fotos</span><span class="vh" data-i18n="photos.where"> no Google Maps</span><svg class="hero-photos-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 3h8v8M13 3L3 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
         <div class="venue-tags">
           <span class="tag tag-vegan" data-en="100% Vegan">100% Vegano</span>
           <span class="tag" data-en="Café">Cafeteria</span>
@@ -375,7 +377,8 @@ const VENUE_SLUG = "dickis";
 const i18n = {
   en: {
     "meta.desc": "Dicki's is a 100% vegan café in New Farm, Brisbane, with speciality coffee, all-day breakfast and a dog-friendly balcony.",
-    "photos": "Photos on Google Maps",
+    "photos": "Photos",
+    "photos.where": " on Google Maps",
     "desc": "Dicki's is a 100% vegan café on Brunswick Street in New Farm, serving speciality coffee, all-day breakfast and lunch. Its comfort-food menu leans on mock-meat classics — Breaky Burritos, 'Duck' Toasties, satay wraps and smash burgers — alongside custom cakes, smoothies and a relaxed, dog-friendly balcony.",
     "wwww.title": "6W",
     "wwww.where": "Where",
@@ -424,7 +427,8 @@ const i18n = {
   },
   pt: {
     "meta.desc": "O Dicki's é um café 100% vegano em New Farm, Brisbane, com café especial, café da manhã o dia todo e uma varanda onde cães são bem-vindos.",
-    "photos": "Fotos no Google Maps",
+    "photos": "Fotos",
+    "photos.where": " no Google Maps",
     "desc": "O Dicki's é um café 100% vegano na Brunswick Street, em New Farm, com café especial, café da manhã e almoço o dia todo. Seu cardápio de comfort food aposta em clássicos à base de \"carnes\" vegetais — Breaky Burrito, \"Duck\" Toastie, wraps de satay e smash burgers — além de bolos personalizados, smoothies e uma varanda descontraída, onde cães são bem-vindos.",
     "wwww.title": "6W",
     "wwww.where": "Onde",

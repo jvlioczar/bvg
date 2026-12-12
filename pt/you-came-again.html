@@ -148,10 +148,6 @@
         <div class="venue-logo"><img src="../images/thumbs/logo_you_came_again.jpg" alt="You Came Again logo" width="64" height="64" onerror="siteThumbFailed(this)||(this.parentNode.style.display='none')"></div>
         <div class="venue-name-row">
           <h1 class="venue-name">You Came Again</h1>
-          <div class="venue-stars-row">
-            <div class="stars" id="mainStars"></div>
-            <span class="venue-rating-number" data-i18n="rating.value">8,2</span>
-          </div>
         </div>
       </div>
     </div>
@@ -163,7 +159,13 @@
 
       <!-- LEFT: Text content -->
       <div class="venue-intro-text">
-        <a class="hero-photos" href="https://www.google.com/maps/place/You+Came+Again/data=!4m7!3m6!1s0x6b9151eec2cbab23:0xcc8dbf36d4759ea!8m2!3d-27.4832028!4d153.0115339!10e5!16s%2Fg%2F11fjz3x8cn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M9.2 3.5h5.6c.7 0 1.3.4 1.6 1l.8 1.5h2.3a3 3 0 0 1 3 3v8.5a3 3 0 0 1-3 3H4.5a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3h2.3l.8-1.5c.3-.6.9-1 1.6-1zM12 8.6a4.4 4.4 0 1 0 0 8.8 4.4 4.4 0 0 0 0-8.8zm0 2.4a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/></svg><span data-i18n="photos">Fotos no Google Maps</span><svg class="hero-photos-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 3h8v8M13 3L3 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="venue-rating-row">
+          <div class="venue-stars-row">
+            <div class="stars" id="mainStars"></div>
+            <span class="venue-rating-number" data-i18n="rating.value">8,2</span>
+          </div>
+          <a class="hero-photos" href="https://www.google.com/maps/place/You+Came+Again/data=!4m7!3m6!1s0x6b9151eec2cbab23:0xcc8dbf36d4759ea!8m2!3d-27.4832028!4d153.0115339!10e5!16s%2Fg%2F11fjz3x8cn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M9.2 3.5h5.6c.7 0 1.3.4 1.6 1l.8 1.5h2.3a3 3 0 0 1 3 3v8.5a3 3 0 0 1-3 3H4.5a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3h2.3l.8-1.5c.3-.6.9-1 1.6-1zM12 8.6a4.4 4.4 0 1 0 0 8.8 4.4 4.4 0 0 0 0-8.8zm0 2.4a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/></svg><span data-i18n="photos">Fotos</span><span class="vh" data-i18n="photos.where"> no Google Maps</span><svg class="hero-photos-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 3h8v8M13 3L3 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
         <div class="venue-tags">
           <span class="tag tag-vegan" data-en="100% Vegan">100% Vegano</span>
           <span class="tag" data-en="Tapas">Tapas</span>
@@ -372,7 +374,8 @@ const VENUE_SLUG = "you-came-again";
 const i18n = {
   en: {
     "meta.desc": "You Came Again was one of Brisbane's first vegan tapas bars, in West End — now closed. See what it offered on Brisbane Vegan Guide.",
-    "photos": "Photos on Google Maps",
+    "photos": "Photos",
+    "photos.where": " on Google Maps",
     "desc": "You Came Again was one of Brisbane's first vegan tapas bars, in West End, known for small plates like cheese platters and patatas bravas, paired with cocktails and wine. The venue has since permanently closed.",
     "wwww.title": "6W",
     "wwww.where": "Where",
@@ -420,7 +423,8 @@ const i18n = {
   },
   pt: {
     "meta.desc": "O You Came Again foi um dos primeiros bares de tapas veganos de Brisbane, em West End — hoje encerrado. Veja o que ele oferecia no Brisbane Vegan Guide.",
-    "photos": "Fotos no Google Maps",
+    "photos": "Fotos",
+    "photos.where": " no Google Maps",
     "desc": "O You Came Again foi um dos primeiros bares de tapas veganos de Brisbane, em West End, conhecido por porções pequenas como tábuas de queijo e patatas bravas, com coquetéis e vinhos. O local encerrou as atividades de forma permanente.",
     "wwww.title": "6W",
     "wwww.where": "Onde",

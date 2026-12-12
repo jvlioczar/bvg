@@ -538,6 +538,9 @@ body .venue-tags .tag { text-transform: uppercase; letter-spacing: 0.04em; }
 .wwww-card .web-link svg { width: 15px; height: 15px; }
 .wwww-card .web-link svg.glyph { width: 19px; height: 19px; }
 /* Initials avatar, used instead of a logo when a venue has none (e.g. JR Vegan Thai). */
+/* venue logos (venue pages, Eat & Drink cards, the venue cards on the home page, the "more venues"
+   suggestions): rounded squares, like the section icon tiles; other logos stay round */
+body .venue-logo, body .suggest-logo, html[data-theme="food"] .card-logo, .card[data-venue-slug] .card-logo { border-radius: 24%; }
 .card-logo.avatar-initials, .venue-logo.avatar-initials {
   display: flex; align-items: center; justify-content: center;
   background: var(--accent); color: var(--ink);

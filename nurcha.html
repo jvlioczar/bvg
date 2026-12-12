@@ -147,10 +147,6 @@
         <div class="venue-logo"><img src="images/thumbs/logo_nurcha.jpg" alt="Nurcha logo" width="64" height="64" onerror="siteThumbFailed(this)||(this.parentNode.style.display='none')"></div>
         <div class="venue-name-row">
           <h1 class="venue-name">Nurcha</h1>
-          <div class="venue-stars-row">
-            <div class="stars" id="mainStars"></div>
-            <span class="venue-rating-number" data-i18n="rating.value">8.9</span>
-          </div>
         </div>
       </div>
     </div>
@@ -162,7 +158,13 @@
 
       <!-- LEFT: Text content -->
       <div class="venue-intro-text">
-        <a class="hero-photos" href="https://www.google.com/maps/place/Nurcha+Kawana/data=!4m7!3m6!1s0x6b939fd2346d7187:0xc593cc40d0a8d44f!8m2!3d-26.7365983!4d153.1196569!10e5!16s%2Fg%2F11frp41khc" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M9.2 3.5h5.6c.7 0 1.3.4 1.6 1l.8 1.5h2.3a3 3 0 0 1 3 3v8.5a3 3 0 0 1-3 3H4.5a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3h2.3l.8-1.5c.3-.6.9-1 1.6-1zM12 8.6a4.4 4.4 0 1 0 0 8.8 4.4 4.4 0 0 0 0-8.8zm0 2.4a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/></svg><span data-i18n="photos">Photos on Google Maps</span><svg class="hero-photos-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 3h8v8M13 3L3 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="venue-rating-row">
+          <div class="venue-stars-row">
+            <div class="stars" id="mainStars"></div>
+            <span class="venue-rating-number" data-i18n="rating.value">8.9</span>
+          </div>
+          <a class="hero-photos" href="https://www.google.com/maps/place/Nurcha+Kawana/data=!4m7!3m6!1s0x6b939fd2346d7187:0xc593cc40d0a8d44f!8m2!3d-26.7365983!4d153.1196569!10e5!16s%2Fg%2F11frp41khc" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M9.2 3.5h5.6c.7 0 1.3.4 1.6 1l.8 1.5h2.3a3 3 0 0 1 3 3v8.5a3 3 0 0 1-3 3H4.5a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3h2.3l.8-1.5c.3-.6.9-1 1.6-1zM12 8.6a4.4 4.4 0 1 0 0 8.8 4.4 4.4 0 0 0 0-8.8zm0 2.4a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/></svg><span data-i18n="photos">Photos</span><span class="vh" data-i18n="photos.where"> on Google Maps</span><svg class="hero-photos-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 3h8v8M13 3L3 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
         <div class="venue-tags">
           <span class="tag tag-vegan">100% Vegan</span>
           <span class="tag">Café</span>
@@ -372,7 +374,8 @@ const VENUE_SLUG = "nurcha";
 const i18n = {
   en: {
     "meta.desc": "Nurcha is a fully vegan café and lifestyle store in Birtinya on the Sunshine Coast, with a changing menu of bagels, açaí bowls, curries, pizzas and more.",
-    "photos": "Photos on Google Maps",
+    "photos": "Photos",
+    "photos.where": " on Google Maps",
     "desc": "Nurcha is a plant-based hub in Birtinya, on the Sunshine Coast, pairing a fully vegan café with a lifestyle store of vegan groceries, eco-friendly products and giftware. The café serves a changing menu — breakfast and brunch plates like bagels, avocado dishes and açaí bowls, plus all-day curries, dahl, pizzas, nachos and burgers — with gluten-free options, a kids' menu and outdoor seating.",
     "wwww.title": "6W",
     "wwww.where": "Where",
@@ -420,7 +423,8 @@ const i18n = {
   },
   pt: {
     "meta.desc": "O Nurcha é um café totalmente vegano com loja em Birtinya, na Sunshine Coast, com cardápio variável de bagels, açaí bowls, curries, pizzas e mais.",
-    "photos": "Fotos no Google Maps",
+    "photos": "Fotos",
+    "photos.where": " no Google Maps",
     "desc": "O Nurcha é um espaço dedicado ao estilo de vida à base de plantas em Birtinya, na Sunshine Coast, que reúne um café totalmente vegano e uma loja de estilo de vida com mercearia vegana, produtos ecológicos e presentes. O café serve um cardápio que muda — pratos de café da manhã e brunch como bagels, pratos com abacate e açaí bowls, além de curries, dahl, pizzas, nachos e hambúrgueres o dia todo — com opções sem glúten, cardápio infantil e área externa.",
     "wwww.title": "6W",
     "wwww.where": "Onde",

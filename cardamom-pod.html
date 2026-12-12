@@ -147,10 +147,6 @@
         <div class="venue-logo"><img src="images/thumbs/logo_cardamom_pod_brickworks.jpg" alt="Cardamom Pod Brickworks logo" width="64" height="64" onerror="siteThumbFailed(this)||(this.parentNode.style.display='none')"></div>
         <div class="venue-name-row">
           <h1 class="venue-name">Cardamom Pod Brickworks</h1>
-          <div class="venue-stars-row">
-            <div class="stars" id="mainStars"></div>
-            <span class="venue-rating-number" data-i18n="rating.value">8.6</span>
-          </div>
         </div>
       </div>
     </div>
@@ -162,7 +158,13 @@
 
       <!-- LEFT: Text content -->
       <div class="venue-intro-text">
-        <a class="hero-photos" href="https://www.google.com/maps/place/The+Cardamom+Pod/data=!4m7!3m6!1s0x6b91055ed2274919:0xc3169d6dc2528595!8m2!3d-27.9809126!4d153.4099364!10e5!16s%2Fg%2F11c43tb7pj" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M9.2 3.5h5.6c.7 0 1.3.4 1.6 1l.8 1.5h2.3a3 3 0 0 1 3 3v8.5a3 3 0 0 1-3 3H4.5a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3h2.3l.8-1.5c.3-.6.9-1 1.6-1zM12 8.6a4.4 4.4 0 1 0 0 8.8 4.4 4.4 0 0 0 0-8.8zm0 2.4a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/></svg><span data-i18n="photos">Photos on Google Maps</span><svg class="hero-photos-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 3h8v8M13 3L3 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="venue-rating-row">
+          <div class="venue-stars-row">
+            <div class="stars" id="mainStars"></div>
+            <span class="venue-rating-number" data-i18n="rating.value">8.6</span>
+          </div>
+          <a class="hero-photos" href="https://www.google.com/maps/place/The+Cardamom+Pod/data=!4m7!3m6!1s0x6b91055ed2274919:0xc3169d6dc2528595!8m2!3d-27.9809126!4d153.4099364!10e5!16s%2Fg%2F11c43tb7pj" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M9.2 3.5h5.6c.7 0 1.3.4 1.6 1l.8 1.5h2.3a3 3 0 0 1 3 3v8.5a3 3 0 0 1-3 3H4.5a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3h2.3l.8-1.5c.3-.6.9-1 1.6-1zM12 8.6a4.4 4.4 0 1 0 0 8.8 4.4 4.4 0 0 0 0-8.8zm0 2.4a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/></svg><span data-i18n="photos">Photos</span><span class="vh" data-i18n="photos.where"> on Google Maps</span><svg class="hero-photos-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 3h8v8M13 3L3 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
         <div class="venue-tags">
           <span class="tag tag-vegan tag-vegan-99">99% Vegan</span>
           <span class="tag">Café</span>
@@ -373,7 +375,8 @@ const VENUE_SLUG = "cardamom-pod";
 const i18n = {
   en: {
     "meta.desc": "Cardamom Pod Brickworks is a plant-based café on the Gold Coast with an Indian-inspired menu — açaí bowls, pancakes and curries.",
-    "photos": "Photos on Google Maps",
+    "photos": "Photos",
+    "photos.where": " on Google Maps",
     "desc": "Cardamom Pod Brickworks is a plant-based café at The Brickworks in Southport, on the Gold Coast, serving breakfast and brunch. Its Indian-inspired menu spans loaded açaí bowls, speciality pancakes and French toast, curries and bowls, alongside gourmet coffee and cold-pressed juices — the whole menu is vegan, and the only non-vegan item is cow's milk, available on request for coffee.",
     "wwww.title": "6W",
     "wwww.where": "Where",
@@ -422,7 +425,8 @@ const i18n = {
   },
   pt: {
     "meta.desc": "O Cardamom Pod Brickworks é um café à base de plantas na Gold Coast com cardápio de inspiração indiana — açaí bowls, panquecas e curries.",
-    "photos": "Fotos no Google Maps",
+    "photos": "Fotos",
+    "photos.where": " no Google Maps",
     "desc": "O Cardamom Pod Brickworks é um café à base de plantas no The Brickworks, em Southport, na Gold Coast, que serve café da manhã e brunch. Seu cardápio de inspiração indiana traz açaí bowls recheados, panquecas e rabanadas especiais, curries e bowls, além de café gourmet e sucos prensados a frio — todo o cardápio é vegano, e o único item não vegano é o leite de vaca, disponível a pedido para o café.",
     "wwww.title": "6W",
     "wwww.where": "Onde",
