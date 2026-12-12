@@ -25,6 +25,17 @@ a, .back-link, .web-link {
 .venue-rating-row { display: flex; flex-wrap: wrap; align-items: stretch; gap: 10px; margin-bottom: 16px; }
 .venue-rating-row .venue-stars-row { background: #fff; border-radius: 10px; padding: 7px 12px; gap: 7px; }
 .venue-rating-row .stars { gap: 1px; }   /* stars close together, to save room */
+/* the rating stars pop in one by one, quickly, as the page opens */
+.venue-rating-row .star-icon { animation: starIn 0.32s cubic-bezier(0.2, 0.9, 0.3, 1.4) both; }
+.venue-rating-row .star-icon:nth-child(1) { animation-delay: 0.45s; }
+.venue-rating-row .star-icon:nth-child(2) { animation-delay: 0.53s; }
+.venue-rating-row .star-icon:nth-child(3) { animation-delay: 0.61s; }
+.venue-rating-row .star-icon:nth-child(4) { animation-delay: 0.69s; }
+.venue-rating-row .star-icon:nth-child(5) { animation-delay: 0.77s; }
+/* and the rating number comes in after the stars */
+.venue-rating-row .venue-rating-number { animation: rateIn 0.35s cubic-bezier(0.2, 0.9, 0.3, 1.3) 0.95s both; }
+@keyframes rateIn { from { opacity: 0; transform: translateX(-8px) scale(0.6); } to { opacity: 1; transform: none; } }
+@keyframes starIn { from { opacity: 0; transform: scale(0.2) rotate(-40deg); } to { opacity: 1; transform: none; } }
 .venue-rating-row .venue-rating-number { font-size: 17px; line-height: 1; color: var(--ink); }
 .hero-photos {
   display: inline-flex; align-items: center; gap: 7px; flex-shrink: 0;

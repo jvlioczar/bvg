@@ -410,6 +410,13 @@
     border-bottom: none;
   }
   .hero-illustration { width: 320px; height: auto; margin-bottom: 8px; }
+  .hero-main { display: flex; flex-direction: column; align-items: center; width: 100%; }
+  /* computers: map, title and description fill the first screen (window height minus the 74px top bar and the hero padding,
+     which already makes room for the row of section tabs), the map grows with the window; the tiles come below the fold */
+  @media (min-width: 901px) {
+    .hero-main { min-height: calc(100vh - 74px - 96px); min-height: calc(100svh - 74px - 96px); justify-content: center; padding-bottom: 24px; }
+    .hero-illustration { width: clamp(320px, calc((100svh - 74px) * 0.5), 560px); margin-bottom: 14px; }
+  }
   .hero-illustration img { width: 100%; height: auto; display: block; transform: translateX(-4%); /* optical centring: the pins weigh on the right */ }
   .hero h1 {
     font-size: clamp(22px, 4.3vw, 58px); line-height: 1; letter-spacing: -0.01em;
@@ -426,6 +433,58 @@
   .hero-word:nth-child(2) { animation-delay: 0.18s; }
   .hero-word:nth-child(3) { animation-delay: 0.36s; }
   @keyframes heroRise { from { opacity: 0; transform: translateY(0.7em); } to { opacity: 1; transform: none; } }
+  /* opening: the hero starts all light green (the giant map), the title rises over the green,
+     then the map shrinks into its place while the green clears; then the pins and the section tabs come down */
+  .hero::after {
+    content: ''; display: block; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+    background: var(--lime); animation: heroGreen 0.75s ease-in 0.65s both;
+  }
+  .hero-illustration { position: relative; z-index: 2; animation: none; }
+  .hero-illustration img { transform-origin: 50% 50%; animation: heroMap 1s cubic-bezier(0.7, 0, 0.2, 1) 0.5s both; }
+  .hero h1 { position: relative; z-index: 3; }   /* the title stays in front of the green and of the map */
+  .hero-word { animation-duration: 0.8s; animation-delay: 0.1s; }
+  .hero-word:nth-child(2) { animation-delay: 0.2s; }
+  .hero-word:nth-child(3) { animation-delay: 0.3s; }
+  @keyframes heroGreen { from { opacity: 1; } to { opacity: 0; } }
+  /* the row of section tabs (computers) is see-through during the opening, so the green and the giant map pass under it
+     exactly as in the hero; the tabs come down into it afterwards */
+  html[data-home] .nav { animation: navClear 1.5s step-end both; }
+  html[data-home] .nav-tab { animation: tabDown 0.55s cubic-bezier(0.12, 0.8, 0.25, 1) both; }
+  html[data-home] .nav-tab:nth-child(1) { animation-delay: 1.55s; }
+  html[data-home] .nav-tab:nth-child(2) { animation-delay: 1.6s; }
+  html[data-home] .nav-tab:nth-child(3) { animation-delay: 1.65s; }
+  html[data-home] .nav-tab:nth-child(4) { animation-delay: 1.7s; }
+  html[data-home] .nav-tab:nth-child(5) { animation-delay: 1.75s; }
+  html[data-home] .nav-tab:nth-child(6) { animation-delay: 1.8s; }
+  html[data-home] .nav-tab:nth-child(7) { animation-delay: 1.85s; }
+  @keyframes navClear { from { background-color: transparent; } to { background-color: var(--paper); } }
+  @keyframes tabDown { from { opacity: 0; transform: translateY(-60px); } 30% { opacity: 1; } to { opacity: 1; transform: none; } }
+  @keyframes heroMap {
+    from { transform: translateX(-4%) scale(9); }
+    to   { transform: translateX(-4%) scale(1); }
+  }
+  /* then the vegan spots come down from above one by one: fast at first, slowing down as they park on the map */
+  .hero-pins { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; transform: translateX(-4%); pointer-events: none; }
+  .hero-pins use { transform-box: fill-box; transform-origin: 50% 100%; animation: heroPin 0.75s cubic-bezier(0.12, 0.8, 0.25, 1) both; }
+  .hero-pins use:nth-of-type(1) { animation-delay: 1.50s; }
+  .hero-pins use:nth-of-type(2) { animation-delay: 1.56s; }
+  .hero-pins use:nth-of-type(3) { animation-delay: 1.62s; }
+  .hero-pins use:nth-of-type(4) { animation-delay: 1.68s; }
+  .hero-pins use:nth-of-type(5) { animation-delay: 1.74s; }
+  .hero-pins use:nth-of-type(6) { animation-delay: 1.80s; }
+  .hero-pins use:nth-of-type(7) { animation-delay: 1.86s; }
+  .hero-pins use:nth-of-type(8) { animation-delay: 1.92s; }
+  .hero-pins use:nth-of-type(9) { animation-delay: 1.98s; }
+  @keyframes heroPin {
+    from { opacity: 0; transform: translateY(-1000px); }
+    8%   { opacity: 1; }
+    to   { opacity: 1; transform: none; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .hero::after { display: none; }
+    html[data-home] .nav, html[data-home] .nav-tab { animation: none; }
+    .hero-illustration img, .hero-word, .hero-pins use { animation: none; }
+  }
   /* same type as the pull quotes (title font, normal case, italic), centred */
   .hero-sub {
     font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: none; font-weight: 700; font-style: italic;
@@ -590,12 +649,28 @@
 
   <!-- HERO -->
   <section class="hero" id="top">
+    <!-- the first screen: map, title and description (the section tiles come below it) -->
+    <div class="hero-main">
     <div class="hero-illustration">
-      <img src="../images/bvg_illustration_home.svg" width="320" height="251" fetchpriority="high" alt="Illustrated map of Brisbane with vegan spots marked">
+      <img src="../images/bvg_illustration_home_map.svg" width="320" height="251" fetchpriority="high" alt="Illustrated map of Brisbane with vegan spots marked">
+      <!-- the vegan spots, drawn over the map so they can drop in one by one after the map settles -->
+      <svg class="hero-pins" viewBox="117 18 1017 799" aria-hidden="true" focusable="false">
+        <defs><symbol id="heroPin" viewBox="-1 -1 73.3 101"><path d="M35.58,95.98c-10.67-11.66-19.5-23.61-26.55-37.12-3.98-7.64-6.62-15.12-6.85-23.99C3.15,17.63,16.89,3.23,34.48,2.68c18.06-.56,33.01,13.65,34.34,31.34.08,8.4-2.18,15.61-5.83,22.91-7.03,14.22-16.25,26.61-27.42,39.05Z" fill="#1f8a4c" stroke="#1f8a4c" stroke-width="5" stroke-linejoin="round"/></symbol></defs>
+        <use href="#heroPin" x="874.7" y="259.9" width="35.6" height="49.1"/>
+        <use href="#heroPin" x="383.7" y="408.9" width="35.6" height="49.1"/>
+        <use href="#heroPin" x="725.7" y="350.9" width="35.6" height="49.1"/>
+        <use href="#heroPin" x="694.7" y="612.9" width="35.6" height="49.1"/>
+        <use href="#heroPin" x="493.8" y="353.0" width="33.3" height="46.0"/>
+        <use href="#heroPin" x="979.8" y="392.5" width="34.5" height="47.5"/>
+        <use href="#heroPin" x="612.8" y="419.0" width="33.3" height="46.0"/>
+        <use href="#heroPin" x="827.7" y="564.9" width="35.6" height="49.1"/>
+        <use href="#heroPin" x="869.7" y="439.9" width="35.6" height="49.1"/>
+      </svg>
     </div>
     <h1><span class="hero-word">Brisbane</span> <span class="hero-word accent">Vegan</span> <span class="hero-word">Guide</span></h1>
     <p class="hero-sub" data-i18n="hero.subtitle">Sua bússola para a vida vegana <span>em Brisbane e região</span></p>
     <p class="hero-desc" data-i18n="hero.description">Descubra os melhores cafés e restaurantes vegan-friendly, santuários, organizações e pessoas inspiradoras que moldam a comunidade compassiva de Brisbane — Meanjin.</p>
+    </div>
     <div class="hero-index">
       <a href="food.html"><span data-i18n="food.label">Coma &amp; Beba</span></a>
       <a href="community.html"><span data-i18n="groups.label">Comunidade</span></a>

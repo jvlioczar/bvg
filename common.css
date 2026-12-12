@@ -1001,3 +1001,17 @@ body .wwww-card > :not(.wwww-icon):not(.wwww-label) { grid-column: 1 / -1; margi
   display: flex; align-items: center; justify-content: center;
 }
 .about-hero-content { text-align: center; position: relative; z-index: 2; padding: 0 40px; }
+
+/* page titles (section pages, venues, About and the other info pages, 404) come in from the left:
+   fast at first, slowing down as they park in place. The home page keeps its own opening. */
+body .page-title, body .venue-name, body .about-hero h1, body .nf h1 {
+  animation: titleIn 0.9s cubic-bezier(0.12, 0.8, 0.25, 1) both;
+}
+/* the section icon and the venue logo come in after the title has parked, so the title never crosses them */
+body .page-header > .page-icon, body .venue-hero .venue-logo { animation: iconIn 0.45s cubic-bezier(0.2, 0.9, 0.3, 1.25) 0.7s both; }
+@keyframes iconIn { from { opacity: 0; transform: scale(0.4); } to { opacity: 1; transform: none; } }
+@keyframes titleIn {
+  from { opacity: 0; transform: translateX(-50vw); }
+  25%  { opacity: 1; }
+  to   { opacity: 1; transform: none; }
+}
