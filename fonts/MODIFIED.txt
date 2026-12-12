@@ -3,4 +3,6 @@ released under the SIL Open Font License 1.1 (see OFL-BBH-Hegarty.txt).
 
 Changes made for Brisbane Vegan Guide, December 2026: accented Latin letters were added (grave, acute, circumflex, tilde, dieresis
 and macron on the vowels, c-cedilla and n-tilde, upper and lower case), with kerning copied from the unaccented letters.
+Also December 2026: the slanted cuts at the ends of strokes (C, G, J, S, &, 2, 3, 5, 6, 9, $ and others) were made straight,
+and every corner was given a small rounding (radius 30 units on the 1000-unit em).
 The other three font files are unmodified subsets of Archivo Black and Cabin.
