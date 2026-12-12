@@ -138,13 +138,6 @@
 
   <!-- VENUE HERO: logo, name and rating, with a link to the venue's photos on Google Maps -->
   <div class="venue-hero">
-    <!-- Back -->
-    <div class="hero-back">
-      <a href="food.html" class="back-link">
-        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M10 12L6 8l4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        <span data-i18n="back">Volte para a seção Coma &amp; Beba</span>
-      </a>
-    </div>
     <!-- Badge (off by default — shows automatically if bvg_data.json sets a "badge" for this venue) -->
     <div class="badge-popular" id="badgePopular" style="display:none;">
       <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
@@ -161,7 +154,6 @@
           </div>
         </div>
       </div>
-    <a class="hero-photos" href="https://www.google.com/maps/search/?api=1&amp;query=Charlie's+Raw+Squeeze%2C+51+Old+Cleveland+Road+Greenslopes+QLD+4120" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M9.2 3.5h5.6c.7 0 1.3.4 1.6 1l.8 1.5h2.3a3 3 0 0 1 3 3v8.5a3 3 0 0 1-3 3H4.5a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3h2.3l.8-1.5c.3-.6.9-1 1.6-1zM12 8.6a4.4 4.4 0 1 0 0 8.8 4.4 4.4 0 0 0 0-8.8zm0 2.4a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/></svg><span data-i18n="photos">Fotos no Google Maps</span><svg class="hero-photos-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 3h8v8M13 3L3 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
     </div>
   </div>
 
@@ -171,6 +163,7 @@
 
       <!-- LEFT: Text content -->
       <div class="venue-intro-text">
+        <a class="hero-photos" href="https://www.google.com/maps/place/Charlies+Raw+Squeeze+Greenslopes/data=!4m7!3m6!1s0x6b915a449395a883:0x5788076006919665!8m2!3d-27.4988278!4d153.0456556!10e5!16s%2Fg%2F11bwd2kq_5" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M9.2 3.5h5.6c.7 0 1.3.4 1.6 1l.8 1.5h2.3a3 3 0 0 1 3 3v8.5a3 3 0 0 1-3 3H4.5a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3h2.3l.8-1.5c.3-.6.9-1 1.6-1zM12 8.6a4.4 4.4 0 1 0 0 8.8 4.4 4.4 0 0 0 0-8.8zm0 2.4a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/></svg><span data-i18n="photos">Fotos no Google Maps</span><svg class="hero-photos-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 3h8v8M13 3L3 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         <div class="venue-tags">
           <span class="tag tag-vegan" data-en="100% Vegan">100% Vegano</span>
           <span class="tag" data-en="Juice Bar">Bar de Sucos</span>
@@ -382,7 +375,6 @@ const VENUE_SLUG = "charlies-raw-squeeze";
 const i18n = {
   en: {
     "meta.desc": "Charlie's Raw Squeeze is a Brisbane juice bar chain serving fresh juices, smoothies, açaí and nice cream, all plant-based.",
-    "back": "Back to Eat & Drink",
     "photos": "Photos on Google Maps",
     "desc": "Charlie's Raw Squeeze is a Brisbane juice-bar chain with four locations — Greenslopes, Clayfield, Clontarf and Wynnum. The Greenslopes store serves açaí bowls, fresh juices and smoothies alongside smashed avo toast, falafel wraps and burgers, plus moofins and coffee for an easy, everyday menu.",
     "wwww.title": "6W",
@@ -431,7 +423,6 @@ const i18n = {
   },
   pt: {
     "meta.desc": "O Charlie's Raw Squeeze é uma rede de bares de sucos de Brisbane com sucos frescos, smoothies, açaí e nice cream, tudo à base de plantas.",
-    "back": "Volte para a seção Coma & Beba",
     "photos": "Fotos no Google Maps",
     "desc": "O Charlie's Raw Squeeze é uma rede de sucos de Brisbane com quatro unidades — Greenslopes, Clayfield, Clontarf e Wynnum. A loja de Greenslopes serve açaí bowls, sucos frescos e smoothies, além de torradas com abacate, wraps de falafel e hambúrgueres, moofins e café, num cardápio simples para o dia a dia.",
     "wwww.title": "6W",

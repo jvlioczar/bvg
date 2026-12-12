@@ -138,13 +138,6 @@
 
   <!-- VENUE HERO: logo, name and rating, with a link to the venue's photos on Google Maps -->
   <div class="venue-hero">
-    <!-- Back -->
-    <div class="hero-back">
-      <a href="food.html" class="back-link">
-        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M10 12L6 8l4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        <span data-i18n="back">Volte para a seção Coma &amp; Beba</span>
-      </a>
-    </div>
     <!-- Badge (off by default — shows automatically if bvg_data.json sets a "badge" for this venue) -->
     <div class="badge-popular" id="badgePopular" style="display:none;">
       <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
@@ -161,7 +154,6 @@
           </div>
         </div>
       </div>
-    <a class="hero-photos" href="https://www.google.com/maps/search/?api=1&amp;query=Vegan+Restaurant%2C+209+Boundary+Street+West+End+QLD+4101" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M9.2 3.5h5.6c.7 0 1.3.4 1.6 1l.8 1.5h2.3a3 3 0 0 1 3 3v8.5a3 3 0 0 1-3 3H4.5a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3h2.3l.8-1.5c.3-.6.9-1 1.6-1zM12 8.6a4.4 4.4 0 1 0 0 8.8 4.4 4.4 0 0 0 0-8.8zm0 2.4a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/></svg><span data-i18n="photos">Fotos no Google Maps</span><svg class="hero-photos-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 3h8v8M13 3L3 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
     </div>
   </div>
 
@@ -171,6 +163,7 @@
 
       <!-- LEFT: Text content -->
       <div class="venue-intro-text">
+        <a class="hero-photos" href="https://www.google.com/maps/place/Vegan+Restaurant+West+End/data=!4m7!3m6!1s0x6b91510c4fa0e7df:0xbe87659f4acace8b!8m2!3d-27.4812899!4d153.0119092!10e5!16s%2Fg%2F11h7fm0wxk" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M9.2 3.5h5.6c.7 0 1.3.4 1.6 1l.8 1.5h2.3a3 3 0 0 1 3 3v8.5a3 3 0 0 1-3 3H4.5a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3h2.3l.8-1.5c.3-.6.9-1 1.6-1zM12 8.6a4.4 4.4 0 1 0 0 8.8 4.4 4.4 0 0 0 0-8.8zm0 2.4a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/></svg><span data-i18n="photos">Fotos no Google Maps</span><svg class="hero-photos-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 3h8v8M13 3L3 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         <div class="venue-tags">
           <span class="tag tag-vegan" data-en="100% Vegan">100% Vegano</span>
           <span class="tag" data-en="Chinese">Chinês</span>
@@ -381,7 +374,6 @@ const VENUE_SLUG = "vegan-restaurant";
 const i18n = {
   en: {
     "meta.desc": "Vegan Restaurant is a vegan Chinese takeaway in West End, Brisbane — honey chicken, BBQ buns and sweet and sour pork, 100% plant-based.",
-    "back": "Back to Eat & Drink",
     "photos": "Photos on Google Maps",
     "desc": "Vegan Restaurant is a 100% vegan Chinese takeaway in West End, serving mock-meat classics like honey 'chicken', sweet & sour 'pork' and stuffed BBQ buns alongside combination fried rice, with online ordering for pickup.",
     "wwww.title": "6W",
@@ -430,7 +422,6 @@ const i18n = {
   },
   pt: {
     "meta.desc": "O Vegan Restaurant é um restaurante chinês vegano para levar em West End, Brisbane — 'frango' ao mel, pães BBQ e 'porco' agridoce, 100% à base de plantas.",
-    "back": "Volte para a seção Coma & Beba",
     "photos": "Fotos no Google Maps",
     "desc": "O Vegan Restaurant é um restaurante chinês 100% vegano para levar, em West End, com clássicos à base de substitutos de carne como \"frango\" ao mel, \"porco\" agridoce e pães BBQ recheados, além de arroz combinado, com pedidos online para retirada.",
     "wwww.title": "6W",
