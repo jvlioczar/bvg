@@ -13,7 +13,7 @@ a, .back-link, .web-link {
   width: 100%;
   position: relative;
   margin-top: 48px;
-  padding: 40px 0 36px;
+  padding: 100px 0 64px;   /* the top 20px sit under the fixed header: 80px show above the logo */
 }
 .venue-hero-inner {
   max-width: 960px; margin: 0 auto; padding: 0 40px;
@@ -396,14 +396,18 @@ a, .back-link, .web-link {
   flex-shrink: 0;
 }
 .methodology-toggle.open svg { transform: rotate(180deg); }
+/* The side padding stays on when closed (it adds no height), so the text never rewraps as the block
+   opens; the space at the bottom is an ::after, which the max-height clips like the rest of the content
+   (bottom padding would show the top of the content before the block had grown). */
 .methodology-body {
   max-height: 0;
   overflow: hidden;
-  transition: max-height 0.4s ease;   /* the padding comes in at once, so venue.js can measure the full height */
+  padding: 0 24px;
+  transition: max-height 0.4s ease;
 }
+.methodology-body::after { content: ""; display: block; height: 24px; }
 .methodology-body.open {
   max-height: none;   /* venue.js sets the height it opens to */
-  padding: 0 24px 24px;
 }
 .method-note {
   padding: 14px 16px;
@@ -459,7 +463,7 @@ a, .back-link, .web-link {
   .wwww-grid { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 768px) {
-  .venue-hero { padding: 28px 0 26px; }
+  .venue-hero { padding: 60px 0 44px; }   /* tablets; phones below */
   .venue-hero-inner { padding: 0 20px; flex-direction: column; align-items: flex-start; }
   .venue-header { padding: 20px 20px 0; }
   .venue-intro { grid-template-columns: 1fr; }
@@ -479,6 +483,12 @@ a, .back-link, .web-link {
   }
   .final-rating-left { flex-direction: column; }
   .update-dates { flex-direction: column; gap: 10px; }
+}
+@media (min-width: 769px) and (max-width: 900px) {
+  .venue-hero { padding-top: 80px; }   /* the header is shorter here, so the band is hardly covered */
+}
+@media (max-width: 480px) {
+  .venue-hero { padding: 44px 0 32px; }
 }
 @media (max-width: 360px) {
   .venue-name { font-size: 28px; letter-spacing: -1px; }
