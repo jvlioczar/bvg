@@ -1037,7 +1037,12 @@ body .page-header > .page-icon.again-b .late { animation: lateInB 0.45s cubic-be
 @keyframes lateIn  { from { opacity: 0; transform: translate(var(--lx, 0px), var(--ly, 0px)) scale(var(--lsx, 0), var(--lsy, 0)); } to { opacity: 1; transform: none; } }
 @keyframes lateInA { from { opacity: 0; transform: translate(var(--lx, 0px), var(--ly, 0px)) scale(var(--lsx, 0), var(--lsy, 0)); } to { opacity: 1; transform: none; } }
 @keyframes lateInB { from { opacity: 0; transform: translate(var(--lx, 0px), var(--ly, 0px)) scale(var(--lsx, 0), var(--lsy, 0)); } to { opacity: 1; transform: none; } }
+/* the section tabs at the top and the section tiles of the home hero play the same details only on mouse-over (partials.js) */
+.nav-tab.again-a .late, .hero-index a.again-a .late, .nav-tab.again-b .late, .hero-index a.again-b .late { transform-box: fill-box; }
+.nav-tab.again-a .late, .hero-index a.again-a .late { animation: lateInA 0.45s cubic-bezier(0.2, 0.9, 0.3, 1.25) calc(0.05s + var(--ld, 0s)) both; }
+.nav-tab.again-b .late, .hero-index a.again-b .late { animation: lateInB 0.45s cubic-bezier(0.2, 0.9, 0.3, 1.25) calc(0.05s + var(--ld, 0s)) both; }
 @media (prefers-reduced-motion: reduce) {
+  .nav-tab .late, .hero-index a .late,
   body .page-header > .page-icon .late, body .page-header > .page-icon.again-a, body .page-header > .page-icon.again-b { animation: none; }
 }
 @keyframes titleIn {

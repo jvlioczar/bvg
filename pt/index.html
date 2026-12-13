@@ -446,10 +446,6 @@
   .hero-word:nth-child(2) { animation-delay: 0.2s; }
   .hero-word:nth-child(3) { animation-delay: 0.3s; }
   @keyframes heroGreen { from { opacity: 1; } to { opacity: 0; } }
-  /* the strip between the top bar and the hero (on narrow windows the bar is shorter than the 74px kept for it)
-     goes green with the hero and clears with it */
-  html[data-home] { animation: stripGreen 0.75s ease-in 0.65s both; }
-  @keyframes stripGreen { from { background-color: var(--lime); } to { background-color: var(--paper); } }
   /* the row of section tabs (computers) is see-through during the opening, so the green and the giant map pass under it
      exactly as in the hero; the tabs come down into it afterwards */
   html[data-home] .nav { animation: navClear 1.5s step-end both; }
@@ -486,7 +482,7 @@
   }
   @media (prefers-reduced-motion: reduce) {
     .hero::after { display: none; }
-    html[data-home], html[data-home] .nav, html[data-home] .nav-tab { animation: none; }
+    html[data-home] .nav, html[data-home] .nav-tab { animation: none; }
     .hero-illustration img, .hero-word, .hero-pins use { animation: none; }
   }
   /* same type as the pull quotes (title font, normal case, italic), centred */
@@ -561,9 +557,11 @@
   .explore-card:nth-child(4) { --c: var(--c-hire); }
   .explore-card-emoji { display: none; }
   .explore-card .tile-ico { margin-bottom: 14px; }
-  /* phones and tablets: no tab row under the header here (../common.css), so the hero starts that much higher */
-  @media (max-width: 900px) { html[data-home] .hero { padding-top: 38px; } }
-  @media (max-width: 768px) { html[data-home] .hero { padding-top: 26px; } }
+  /* phones and tablets: no tab row under the header here (../common.css), so the hero starts that much higher.
+     The top bar is also shorter here (60px) than the 74px kept for it on the other pages; the home keeps just 60px, so there is
+     no strip between the bar and the hero during the opening, and the hero padding grows by the same 14px (content stays put) */
+  @media (max-width: 900px) { html[data-home] { padding-top: 60px; } html[data-home] .hero { padding-top: 52px; } }
+  @media (max-width: 768px) { html[data-home] .hero { padding-top: 40px; } }
   .explore-card-title { font-weight: 400; font-size: 22px; color: var(--brand-ink); }
   .explore-card-desc { opacity: 1; color: var(--brand-ink); font-size: 14px; line-height: 1.55; }
   .explore-card-cta { color: var(--brand-ink); font-weight: 700; background: rgba(255,255,255,0.65); border-radius: 999px; padding: 6px 14px; align-self: flex-start; }

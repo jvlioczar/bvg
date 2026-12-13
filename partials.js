@@ -760,6 +760,15 @@ document.addEventListener('DOMContentLoaded', () => {
       tile.classList.add(next);
     });
   }
+  // mouse-over a section tab (top bar) or a section tile of the home hero: its icon plays its details again
+  document.addEventListener('mouseover', (e) => {
+    const el = e.target.closest && e.target.closest('.nav-tab, .hero-index a');
+    if (!el || el.contains(e.relatedTarget) || !el.querySelector('.late')) return;
+    if (el.getAnimations({ subtree: true }).some((a) => a.playState === 'running' && /^lateIn/.test(a.animationName || ''))) return;
+    const next = el.classList.contains('again-a') ? 'again-b' : 'again-a';   // a new animation name restarts it
+    el.classList.remove('again-a', 'again-b');
+    el.classList.add(next);
+  });
   document.querySelectorAll('.hero-index a, .explore-card[href]').forEach((a) => {
     const th = themeOfHref(a.getAttribute('href'));
     if (!th || a.querySelector('.tile-ico')) return;
