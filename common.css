@@ -1021,6 +1021,25 @@ body .page-title, body .venue-name, body .about-hero h1, body .nf h1 {
 /* the section icon and the venue logo come in after the title has parked, so the title never crosses them */
 body .page-header > .page-icon, body .venue-hero .venue-logo { animation: iconIn 0.45s cubic-bezier(0.2, 0.9, 0.3, 1.25) 0.7s both; }
 @keyframes iconIn { from { opacity: 0; transform: scale(0.4); } to { opacity: 1; transform: none; } }
+/* the details of the section icon (the white parts: leaves, the people at the back, the speech bubble, the band and clasp)
+   come in once the tile has landed; each part can set where it grows from (transform-origin), a start offset (--lx, --ly),
+   a start scale (--lsx, --lsy) and an extra delay (--ld). Hovering the title plays the icon again (partials.js). */
+body .page-header > .page-icon .late {
+  transform-box: fill-box; transform-origin: 50% 50%;
+  animation: lateIn 0.45s cubic-bezier(0.2, 0.9, 0.3, 1.25) calc(1.05s + var(--ld, 0s)) both;
+}
+body .page-header > .page-icon.again-a { animation: iconAgainA 0.45s cubic-bezier(0.2, 0.9, 0.3, 1.25) both; }
+body .page-header > .page-icon.again-b { animation: iconAgainB 0.45s cubic-bezier(0.2, 0.9, 0.3, 1.25) both; }
+body .page-header > .page-icon.again-a .late { animation: lateInA 0.45s cubic-bezier(0.2, 0.9, 0.3, 1.25) calc(0.32s + var(--ld, 0s)) both; }
+body .page-header > .page-icon.again-b .late { animation: lateInB 0.45s cubic-bezier(0.2, 0.9, 0.3, 1.25) calc(0.32s + var(--ld, 0s)) both; }
+@keyframes iconAgainA { from { opacity: 0; transform: scale(0.4); } to { opacity: 1; transform: none; } }
+@keyframes iconAgainB { from { opacity: 0; transform: scale(0.4); } to { opacity: 1; transform: none; } }
+@keyframes lateIn  { from { opacity: 0; transform: translate(var(--lx, 0px), var(--ly, 0px)) scale(var(--lsx, 0), var(--lsy, 0)); } to { opacity: 1; transform: none; } }
+@keyframes lateInA { from { opacity: 0; transform: translate(var(--lx, 0px), var(--ly, 0px)) scale(var(--lsx, 0), var(--lsy, 0)); } to { opacity: 1; transform: none; } }
+@keyframes lateInB { from { opacity: 0; transform: translate(var(--lx, 0px), var(--ly, 0px)) scale(var(--lsx, 0), var(--lsy, 0)); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) {
+  body .page-header > .page-icon .late, body .page-header > .page-icon.again-a, body .page-header > .page-icon.again-b { animation: none; }
+}
 @keyframes titleIn {
   from { opacity: 0; transform: translateX(-50vw); }
   25%  { opacity: 1; }
