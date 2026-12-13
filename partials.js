@@ -79,6 +79,20 @@ function siteThemeOf(file) {
   if (page.home) document.documentElement.setAttribute('data-home', '');
 })();
 
+// While the page is still settling (web fonts swapping in, the opening animations), the page height moves by a few pixels,
+// and phones flash their scroll bar for every change. On touch screens the bar stays hidden until the fonts are in and the
+// opening is over (common.css, html.settling); computers keep their bar, which takes room in the layout.
+(function hideScrollBarWhileSettling() {
+  const root = document.documentElement;
+  root.classList.add('settling');
+  const minTime = new Promise((ok) => setTimeout(ok, root.hasAttribute('data-home') ? 2600 : 1600));
+  const loaded = new Promise((ok) => (document.readyState === 'complete' ? ok() : addEventListener('load', ok, { once: true })));
+  const fonts = document.fonts ? document.fonts.ready : Promise.resolve();
+  const done = () => root.classList.remove('settling');
+  Promise.all([minTime, loaded, fonts]).then(done, done);
+  setTimeout(done, 8000);   /* never longer than this, even on a very slow connection */
+})();
+
 // Portuguese labels for the header and footer, applied when the visitor switches language (see applySiteChromeLang).
 const SITE_NAV_PT = {
   'food.html': 'Coma & Beba', 'community.html': 'Comunidade', 'people.html': 'Pessoas',

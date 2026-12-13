@@ -135,6 +135,11 @@ a, button, summary, select, label[for], [onclick], [role="button"], [role="optio
 /* the canvas behind the fixed top bar is painted in the bar's green, so a phone never shows a light hairline above or
    under the bar while its address bar moves or the page bounces; the rest of the page keeps the page colour */
 html { background: var(--paper) linear-gradient(var(--lime), var(--lime)) 0 0 / 100% 56px no-repeat; }
+/* touch screens: no scroll bar while the page settles (see partials.js), so it does not flash during the opening */
+@media (hover: none) and (pointer: coarse) {
+  html.settling { scrollbar-width: none; }
+  html.settling::-webkit-scrollbar { display: none; }
+}
 body {
   background: var(--paper);
   font-family: 'Cabin', sans-serif;
@@ -673,9 +678,10 @@ body .page-header > .page-tagline { justify-self: start; }
 /* ── LOGO ON PHONES AND SMALL TABLETS (the header with the menu button) ──
    The full name stays on one line, as large as fits beside the two buttons, and grows as it closes up into BVG.
    The numbers are widths in this typeface: pin, gap and the three words take 15.11em, plus the two 6px word gaps;
-   the header keeps 151px for its side padding, the gap and the buttons (3px of it spare). */
+   the header keeps 158px for its side padding (32), the gap (8), the buttons (103) and the two word gaps (12), with 3px spare,
+   so the full name never pushes the language and menu buttons. */
 @media (max-width: 900px) {
-  .nav-logo { --logo-size: min(30px, calc((100vw - 151px) / 15.11)); font-size: var(--logo-size); }
+  .nav-logo { --logo-size: min(30px, calc((100vw - 158px) / 15.11)); font-size: var(--logo-size); }
   .nav-logo.is-collapsed { --logo-size: clamp(22px, 6.8vw, 30px); }
   .logo-word, .logo-collapse { font-size: var(--logo-size); }
   /* the pin keeps its proportion to the letters (20 x 28px beside BVG on a phone) */
