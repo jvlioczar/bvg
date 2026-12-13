@@ -132,6 +132,9 @@ a, button, summary, select, label[for], [onclick], [role="button"], [role="optio
   cursor: var(--cur-link);
 }
 
+/* the canvas behind the fixed top bar is painted in the bar's green, so a phone never shows a light hairline above or
+   under the bar while its address bar moves or the page bounces; the rest of the page keeps the page colour */
+html { background: var(--paper) linear-gradient(var(--lime), var(--lime)) 0 0 / 100% 56px no-repeat; }
 body {
   background: var(--paper);
   font-family: 'Cabin', sans-serif;

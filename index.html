@@ -47,6 +47,7 @@
     background: var(--cream);
     min-height: 100vh;
     overflow-x: hidden;
+    overflow-x: clip;   /* clips the same way without making the page a scroll box of its own (phones could flash its scroll bar) */
   }
 
   /* ── HERO ── */
@@ -57,7 +58,7 @@
     justify-content: center; align-items: center;
     text-align: center;
     padding: 55px 40px 60px;
-    position: relative; overflow: hidden;
+    position: relative; overflow: hidden; overflow: clip;   /* the giant map of the opening is cut here, without a scroll box */
   }
   .hero::before {
     content: '';
@@ -423,7 +424,7 @@
   }
   .hero h1 .accent {
     display: inline-block; font-style: normal; font-weight: 400; color: var(--ink);
-    background: var(--accent); border-radius: 18px;
+    background: var(--accent); border-radius: 0.31em;   /* in proportion to the title: 18px at the 58px desktop size, the same shape on phones */
     padding: 0 0.12em; margin: 0.04em 0;
   }
   /* the three words of the title rise into place one after the other */
@@ -561,6 +562,29 @@
      no strip between the bar and the hero during the opening, and the hero padding grows by the same 14px (content stays put) */
   @media (max-width: 900px) { html[data-home] { padding-top: 60px; } html[data-home] .hero { padding-top: 52px; } }
   @media (max-width: 768px) { html[data-home] .hero { padding-top: 40px; } }
+  /* phones and tablets, like computers: map, title, subtitle and description fill the first screen (window height minus the
+     60px top bar and the hero padding) and sit in its middle, so there is air above the map; the tiles start below the fold.
+     The map grows with the screen (a bit bigger than before), with more room around the title and a larger subtitle */
+  @media (max-width: 900px) {
+    html[data-home] .hero { padding-top: 0; }
+    html[data-home] .hero-main {
+      min-height: calc(100vh - 60px); min-height: calc(100svh - 60px);
+      justify-content: center; padding: 28px 0 32px;
+    }
+    html[data-home] .hero-illustration { width: clamp(220px, min(86vw, calc((100svh - 60px) * 0.45)), 520px); margin-bottom: 24px; }
+    html[data-home] .hero h1 { margin-bottom: 30px; }
+    html[data-home] .hero-sub { font-size: clamp(18px, 4.8vw, 23px); line-height: 1.22; margin-bottom: 28px; }
+  }
+  /* tablets: the same, scaled up so the first screen is not left empty */
+  @media (min-width: 600px) and (max-width: 900px) {
+    html[data-home] .hero-illustration { width: clamp(220px, min(72vw, calc((100svh - 60px) * 0.5)), 600px); margin-bottom: 30px; }
+    html[data-home] .hero h1 { margin-bottom: 34px; }
+    html[data-home] .hero-sub { font-size: clamp(23px, 3vw, 26px); margin-bottom: 30px; }
+    html[data-home] .hero-desc { font-size: 19px; max-width: 580px; }
+    html[data-home] .hero-sub span { display: block; }   /* two clean lines, as on phones, instead of a ragged break */
+  }
+  @media (min-width: 600px) and (max-width: 768px) { html[data-home] .hero h1 { font-size: clamp(42px, 7vw, 54px); } }
+  @media (min-width: 769px) and (max-width: 900px) { html[data-home] .hero h1 { font-size: 5vw; } }
   .explore-card-title { font-weight: 400; font-size: 22px; color: var(--brand-ink); }
   .explore-card-desc { opacity: 1; color: var(--brand-ink); font-size: 14px; line-height: 1.55; }
   .explore-card-cta { color: var(--brand-ink); font-weight: 700; background: rgba(255,255,255,0.65); border-radius: 999px; padding: 6px 14px; align-self: flex-start; }
