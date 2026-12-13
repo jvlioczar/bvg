@@ -948,6 +948,17 @@ body .wwww-card > :not(.wwww-icon):not(.wwww-label) { grid-column: 1 / -1; margi
 .accordion-text p{margin-bottom:12px}
 .accordion-text p:last-child{margin-bottom:0}
 .about-hero-emoji { font-size: 48px; margin-bottom: 16px; }
+/* the page icon above the title on About, Contribute, Privacy and Site map (same family as the section and 6W icons) */
+.about-hero-icon {
+  --ic-b: var(--accent);
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 76px; height: 76px; margin-bottom: 18px; border-radius: 24%;
+  background: var(--accent); color: var(--brand-ink);
+  animation: iconIn 0.45s cubic-bezier(0.2, 0.9, 0.3, 1.25) 0.7s both;
+}
+.about-hero-icon .ico { width: 48px; height: 48px; }
+@media (max-width: 600px) { .about-hero-icon { width: 60px; height: 60px; } .about-hero-icon .ico { width: 38px; height: 38px; } }
+@media (prefers-reduced-motion: reduce) { .about-hero-icon { animation: none; } }
 .about-hero h1 {
   font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;
   font-size: clamp(36px, 5vw, 56px);

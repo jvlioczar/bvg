@@ -446,6 +446,10 @@
   .hero-word:nth-child(2) { animation-delay: 0.2s; }
   .hero-word:nth-child(3) { animation-delay: 0.3s; }
   @keyframes heroGreen { from { opacity: 1; } to { opacity: 0; } }
+  /* the strip between the top bar and the hero (on narrow windows the bar is shorter than the 74px kept for it)
+     goes green with the hero and clears with it */
+  html[data-home] { animation: stripGreen 0.75s ease-in 0.65s both; }
+  @keyframes stripGreen { from { background-color: var(--lime); } to { background-color: var(--paper); } }
   /* the row of section tabs (computers) is see-through during the opening, so the green and the giant map pass under it
      exactly as in the hero; the tabs come down into it afterwards */
   html[data-home] .nav { animation: navClear 1.5s step-end both; }
@@ -482,7 +486,7 @@
   }
   @media (prefers-reduced-motion: reduce) {
     .hero::after { display: none; }
-    html[data-home] .nav, html[data-home] .nav-tab { animation: none; }
+    html[data-home], html[data-home] .nav, html[data-home] .nav-tab { animation: none; }
     .hero-illustration img, .hero-word, .hero-pins use { animation: none; }
   }
   /* same type as the pull quotes (title font, normal case, italic), centred */
