@@ -603,20 +603,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/site-map.html"/>
   </url>
   <url>
-    <loc>https://brisbaneveganguide.com/brand-and-mascots.html</loc>
-    <lastmod>2026-12-15</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/brand-and-mascots.html"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/brand-and-mascots.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/brand-and-mascots.html"/>
-  </url>
-  <url>
-    <loc>https://brisbaneveganguide.com/pt/brand-and-mascots.html</loc>
-    <lastmod>2026-12-15</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/brand-and-mascots.html"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/brand-and-mascots.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/brand-and-mascots.html"/>
-  </url>
-  <url>
     <loc>https://brisbaneveganguide.com/vegan-uni.html</loc>
     <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/vegan-uni.html"/>
@@ -629,5 +615,19 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/vegan-uni.html"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/vegan-uni.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/vegan-uni.html"/>
+  </url>
+  <url>
+    <loc>https://brisbaneveganguide.com/brand.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/brand.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/brand.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/brand.html"/>
+  </url>
+  <url>
+    <loc>https://brisbaneveganguide.com/pt/brand.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/brand.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/brand.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/brand.html"/>
   </url>
 </urlset>

@@ -10,10 +10,10 @@ const SITE_NAV_LINKS = [
   { href: 'food.html', label: 'Eat & Drink', theme: 'food', color: '#ff6b57' },
   { href: 'community.html', label: 'Community', theme: 'community', color: '#8aa6f0' },
   { href: 'people.html', label: 'People', theme: 'people', color: '#f4a8d0' },
-  { href: 'vegan-kit.html', label: 'Vegan Kit', theme: 'kit', color: '#4fd68f' },
   { href: 'vegan-map.html', label: 'Vegan Map', theme: 'map', color: '#6fd6e4' },
   { href: 'vegan-finder.html', label: 'Vegan Finder', theme: 'finder', color: '#ffe04d' },
   { href: 'hire-a-vegan.html', label: 'Hire a Vegan', theme: 'hire', color: '#a98ff2' },
+  { href: 'vegan-kit.html', label: 'Vegan Kit', theme: 'kit', color: '#4fd68f' },
   { href: 'vegan-uni.html', label: 'Vegan Uni', theme: 'uni', color: '#ffa04a' },
 ];
 
@@ -26,7 +26,7 @@ const SITE_ICONS = {
   map: '<path class="a" d="M3 11l14-5 14 5 14-5v31l-14 5-14-5-14 5z"/><g class="late" style="--ly:-14px;--lsx:.8;--lsy:.8;transform-origin:50% 100%"><path class="b" d="M24 12a7 7 0 0 1 7 7c0 5-7 13-7 13s-7-8-7-13a7 7 0 0 1 7-7z"/><circle class="a" cx="24" cy="19" r="2.6"/></g>',
   finder: '<circle cx="20" cy="20" r="13" fill="none" stroke="currentColor" stroke-width="6"/><path d="M30.5 30.5L43 43" stroke="currentColor" stroke-width="7" stroke-linecap="round"/><path class="b late" style="transform-origin:0% 100%" d="M13 27c0-8 5-13 14-13 0 8-5 13-14 13z"/>',
   hire: '<path d="M17 14v-3a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v3" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><rect class="a" x="4" y="14" width="40" height="28" rx="5"/><path class="b late" style="--lsy:1" d="M4 26h40v3H4z"/><g class="late" style="--ld:.2s"><rect class="a" x="19.5" y="22.5" width="9" height="9" rx="2.5"/><rect class="b" x="22" y="25" width="4" height="4" rx="1"/></g>',
-  uni: '<path class="a" d="M24 7L2 17.5 24 28l22-10.5z"/><path class="b" d="M11 23v8.5c0 4.4 5.8 8 13 8s13-3.6 13-8V23l-13 6.2z"/><g class="late" style="transform-origin:85% 40%"><path d="M41 19.5v11" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle class="a" cx="41" cy="33" r="3.2"/></g>',
+  uni: '<path class="b late" style="transform-origin:50% 0%;--lsx:1" d="M11 23v8.5c0 4.4 5.8 8 13 8s13-3.6 13-8V23l-13 6.2z"/><path class="a" d="M24 7L2 17.5 24 28l22-10.5z"/><g class="late" style="--ld:.2s;transform-origin:50% 0%;--lsx:1"><path d="M41 19.5v11" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle class="a" cx="41" cy="33" r="3.2"/></g>',
 };
 function siteIcon(theme, size) {
   const body = SITE_ICONS[theme];
@@ -70,11 +70,11 @@ function siteThumbFailed(img) {
 // Privacy use the default (brand) theme. The build also writes it into the page's <html> tag (bvg-tools/site-chrome.js).
 function siteThemeOf(file) {
   const hit = SITE_NAV_LINKS.find((l) => l.href === file);
-  const brandPages = ['index.html', 'about.html', 'contribute.html', 'privacy.html', 'site-map.html', 'brand-and-mascots.html', '404.html', 'groups.html'];
+  const brandPages = ['index.html', 'about.html', 'contribute.html', 'privacy.html', 'site-map.html', 'brand.html', '404.html', 'groups.html'];
   return {
     theme: hit ? hit.theme : (brandPages.indexOf(file) !== -1 ? 'brand' : 'food'),
     // pages outside the seven sections (home, About, Contribute, Privacy, Site map): the tab row hides once the page is scrolled (see common.css)
-    tabsAutohide: ['index.html', 'about.html', 'contribute.html', 'privacy.html', 'site-map.html', 'brand-and-mascots.html'].indexOf(file) !== -1,
+    tabsAutohide: ['index.html', 'about.html', 'contribute.html', 'privacy.html', 'site-map.html', 'brand.html'].indexOf(file) !== -1,
     // the home page has the sections in its hero, so on phones and tablets it has no tab row at all (see common.css)
     home: file === 'index.html',
   };
@@ -113,12 +113,12 @@ const siteNavLabel = (link, lang) => (lang === 'pt' ? SITE_NAV_PT[link.href] : l
 const SITE_CHROME_TEXT = {
   en: {
     skip: 'Skip to content', search: 'Search venues, people, answers…', searchLabel: 'Search the site', clear: 'Clear search',
-    langLabel: 'Switch language (EN/PT)', otherLang: 'PT', siteMap: 'Site Map', brand: 'Brand & Mascots', views: 'views', tagline: 'A better world for the animals',
+    langLabel: 'Switch language (EN/PT)', otherLang: 'PT', siteMap: 'Site Map', brand: 'Brand', views: 'views', tagline: 'A better world for the animals',
     privacy: 'Privacy Policy', created: 'Created by', top: 'Back to top', share: 'Share this page', copied: 'Link copied!',
   },
   pt: {
     skip: 'Pular para o conteúdo', search: 'Buscar locais, pessoas, respostas…', searchLabel: 'Buscar no site', clear: 'Limpar a busca',
-    langLabel: 'Mudar idioma (EN/PT)', otherLang: 'EN', siteMap: 'Mapa do Site', brand: 'Marca e Mascotes', views: 'visualizações', tagline: 'Um mundo melhor para os animais',
+    langLabel: 'Mudar idioma (EN/PT)', otherLang: 'EN', siteMap: 'Mapa do Site', brand: 'Marca', views: 'visualizações', tagline: 'Um mundo melhor para os animais',
     privacy: 'Política de Privacidade', created: 'Criado por', top: 'Voltar ao topo', share: 'Compartilhar esta página', copied: 'Link copiado!',
   },
 };
@@ -171,7 +171,7 @@ const SITE_TITLE_PT = {
   'about': 'Sobre o Projeto | Brisbane Vegan Guide',
   'privacy': 'Política de Privacidade | Brisbane Vegan Guide',
   'site-map': 'Mapa do Site | Brisbane Vegan Guide',
-  'brand-and-mascots': 'Marca e Mascotes | Brisbane Vegan Guide',
+  'brand': 'Marca | Brisbane Vegan Guide',
   '404': 'Página não encontrada | Brisbane Vegan Guide',
   'archie-am-pm': 'Archie AM:PM — Bistrô-Café à Base de Plantas em Carseldine | Brisbane Vegan Guide',
   'cardamom-pod': 'Cardamom Pod Brickworks — Café Vegano na Gold Coast | Brisbane Vegan Guide',
@@ -323,7 +323,7 @@ function renderSiteFooter(lang = SITE_LANG) {
       <span class="sep">|</span>
       <a href="site-map.html">${T.siteMap}</a>
       <span class="sep">|</span>
-      <a href="brand-and-mascots.html">${T.brand.replace('&', '&amp;')}</a>
+      <a href="brand.html">${T.brand.replace('&', '&amp;')}</a>
       <span class="sep">|</span>
       <span id="footerVisits" style="display:none;">🐾 <span id="siteVisitCount">···</span> <span>${T.views}</span></span>
       <span class="sep" id="footerVisitsSep" style="display:none;">|</span>

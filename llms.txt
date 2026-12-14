@@ -71,6 +71,6 @@ Notes for AI assistants and crawlers:
 - [Contribute](https://brisbaneveganguide.com/contribute.html): Ways to support or contribute to the guide.
 - [Privacy Policy](https://brisbaneveganguide.com/privacy.html): The site has no accounts, ads or tracking.
 - [Site Map](https://brisbaneveganguide.com/site-map.html): Every page of the guide on one page, grouped by section.
-- [Brand & Mascots](https://brisbaneveganguide.com/brand-and-mascots.html): The guide's logo, icons and colour palette, and the nine mascots who teach Vegan Uni (downloadable SVG files).
+- [Brand](https://brisbaneveganguide.com/brand.html): The guide's logo, icons and colour palette, and the nine mascots who teach Vegan Uni (downloadable SVG files).
 - [Sitemap](https://brisbaneveganguide.com/sitemap.xml): Full list of indexable pages.
 - Contact: Instagram https://instagram.com/brisbaneveg
