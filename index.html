@@ -30,9 +30,45 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 <meta property="og:image:alt" content="Brisbane Vegan Guide - illustrated map of Brisbane">
 <meta property="og:locale" content="en_AU">
 <meta property="og:locale:alternate" content="pt_BR">
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -49,6 +85,30 @@
 <link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/">
 <link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/">
 <link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -605,9 +665,12 @@
   .explore-card:nth-child(5) > .explore-card-cta { justify-self: start; align-self: end; }
   .explore-card:nth-child(5) > .explore-cast { grid-column: 3; grid-row: 1 / span 3; align-self: center; display: flex; }
   .explore-cast img { width: 96px; height: 96px; margin-left: -18px; }
-  @media (max-width: 1100px) { .explore-cast img:nth-child(n+4) { display: none; } }
+  .explore-cast img { position: relative; }
+  .explore-cast img.lead { z-index: 1; }   /* Joy, the guide, in front of the other two */
+  .explore-cast img.face-right { transform: scaleX(-1); }   /* Rocco: his three-quarter drawing looks left, turned to look right, framing Joy with Pipo, who looks left */
   @media (max-width: 768px) {
     .explore-card:nth-child(5) { display: flex; }
+    .explore-card:nth-child(5) > .explore-card-cta { align-self: flex-start; }   /* left, as on the other cards, then the teachers */
     .explore-card:nth-child(5) > .explore-cast { order: 9; margin-top: 12px; }
     .explore-cast img { width: 72px; height: 72px; }
   }
@@ -958,7 +1021,7 @@
         <div class="explore-card-title" data-i18n="explore.uni.title">Vegan Uni</div>
         <div class="explore-card-desc" data-i18n="explore.uni.desc">A free course in 50 short lessons, taught by our mascots: from what veganism is to the cutting edge of animal ethics. About three minutes a lesson.</div>
         <span class="explore-card-cta" data-i18n="explore.uni.cta">Start learning →</span>
-        <div class="explore-cast" aria-hidden="true"><img src="images/mascots/pig.svg" alt="" width="96" height="96" loading="lazy"><img src="images/mascots/girl.svg" alt="" width="96" height="96" loading="lazy"><img src="images/mascots/sheep.svg" alt="" width="96" height="96" loading="lazy"><img src="images/mascots/shrimp.svg" alt="" width="96" height="96" loading="lazy"><img src="images/mascots/rooster.svg" alt="" width="96" height="96" loading="lazy"></div>
+        <div class="explore-cast" aria-hidden="true"><img src="images/mascots/pig.svg" alt="" width="96" height="96" loading="lazy"><img src="images/mascots/girl-front.svg" alt="" width="96" height="96" loading="lazy" class="lead"><img src="images/mascots/rooster.svg" alt="" width="96" height="96" loading="lazy" class="face-right"></div>
       </a>
 
     </div>
