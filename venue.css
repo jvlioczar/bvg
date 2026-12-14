@@ -71,7 +71,7 @@ a, .back-link, .web-link {
   display: inline-flex; align-items: center; gap: 6px;
   background: var(--star);
   color: var(--forest);
-  padding: 8px 18px; border-radius: 30px;
+  padding: 8px 18px; border-radius: 10px;
   font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase;
   font-size: 11px; font-weight: 400;
   letter-spacing: 0.5px;
@@ -279,6 +279,8 @@ a, .back-link, .web-link {
   border-bottom: none;
 }
 .opinion-row:hover { background: rgba(var(--accent-rgb), 0.02); }
+.opinion-row-link-only .opinion-votes{opacity:.35}
+.opinion-row-link-only .opinion-stars{opacity:.35;font-size:11px;color:var(--sage)}
 .opinion-platform { display: flex; align-items: center; gap: 10px; }
 .opinion-link {
   text-decoration: none; color: inherit;

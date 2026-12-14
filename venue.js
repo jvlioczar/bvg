@@ -1,49 +1,67 @@
-// Venue pages: ratings, votes, tags and badge from bvg_data.json, and the page texts in the page language.
-// Each page declares, before loading this file:  VENUE_SLUG (its record in bvg_data.json)  and  i18n = { en, pt }.
-function createStar(type) {
-  const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
-  svg.setAttribute("viewBox", "0 0 24 24");
-  svg.setAttribute("class", "star-icon");
-  const d = "M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z";
-
-  if (type === 'full') {
-    const p = document.createElementNS("http://www.w3.org/2000/svg", "path");
-    p.setAttribute("d", d); p.setAttribute("fill", "var(--star)");
-    svg.appendChild(p);
-  } else if (type === 'half') {
-    const id = "h" + Math.random().toString(36).substr(2,5);
-    const defs = document.createElementNS("http://www.w3.org/2000/svg", "defs");
-    const cp = document.createElementNS("http://www.w3.org/2000/svg", "clipPath");
-    cp.setAttribute("id", id);
-    const r = document.createElementNS("http://www.w3.org/2000/svg", "rect");
-    r.setAttribute("x","0"); r.setAttribute("y","0");
-    r.setAttribute("width","12"); r.setAttribute("height","24");
-    cp.appendChild(r); defs.appendChild(cp); svg.appendChild(defs);
-    const bg = document.createElementNS("http://www.w3.org/2000/svg", "path");
-    bg.setAttribute("d", d); bg.setAttribute("fill", "var(--star-empty)");
-    svg.appendChild(bg);
-    const fg = document.createElementNS("http://www.w3.org/2000/svg", "path");
-    fg.setAttribute("d", d); fg.setAttribute("fill", "var(--star)");
-    fg.setAttribute("clip-path", "url(#"+id+")");
-    svg.appendChild(fg);
-  } else {
-    const p = document.createElementNS("http://www.w3.org/2000/svg", "path");
-    p.setAttribute("d", d); p.setAttribute("fill", "var(--star-empty)");
-    svg.appendChild(p);
-  }
-  return svg;
-}
-
-function renderStars(el, rating) {
-  el.innerHTML = '';
-  const full = Math.floor(rating);
-  const hasHalf = (rating % 1) >= 0.25 && (rating % 1) < 0.75;
-  const extra = (rating % 1) >= 0.75 ? 1 : 0;
-  for (let i = 0; i < full + extra; i++) el.appendChild(createStar('full'));
-  if (hasHalf) el.appendChild(createStar('half'));
-  const rem = 5 - (full + extra) - (hasHalf ? 1 : 0);
-  for (let i = 0; i < rem; i++) el.appendChild(createStar('empty'));
-}
+// Venue pages: ratings, votes, tags and badge from bvg_data.json, in the page language (SITE_LANG, see partials.js).
+// Each page declares, before loading this file:  VENUE_SLUG (its record in bvg_data.json)  and  i18n = { pt: {...} }, the
+// Portuguese of its own texts. The texts every venue page shares are below; bvg-tools/build-pt.js reads them too.
+const VENUE_TEXT = {
+  en: {
+    "wwww.title": "6W",
+    "wwww.where": "Where",
+    "wwww.web": "Web",
+    "wwww.when": "When",
+    "wwww.why": "Why",
+    "wwww.what": "What to order",
+    "wwww.words": "Words from the owner",
+    "wwww.words.value": "\"The owner of this venue will leave a personal message here soon — stay tuned!\"",
+    "opinion.title": "Public Opinion",
+    "opinion.empty": "No public reviews yet",
+    "opinion.linkonly": "link only",
+    "update.last": "Last update:",
+    "update.next": "Next update:",
+    "final.label": "Final Rating",
+    "meth.toggle": "How is the Final Rating calculated?",
+    "meth.note": "⚡ Before you panic: a lower score does not mean a bad place to eat! Newer spots or those with fewer reviews get their score pulled towards 3.5 — our \"we're not sure yet\" zone, not a judgment. Think of it as the rating being cautious, not critical. As more people review, the score relaxes and reflects reality. And no venue is shown below 8.0/10, so if you see an 8.0, go for it — your taste buds won't regret it.",
+    "meth.prior": "A \"safety net\" average — it pulls each platform's rating towards 3.5/5 when there are few reviews, and releases the pull as the review count grows. This keeps new entries with only a handful of reviews from sitting at artificially perfect scores.",
+    "meth.wilson": "A \"confidence floor\" for the rating — it factors in statistical uncertainty and returns a safe minimum score, calculated directly from the observed rating so the Prior is never counted twice. With few reviews it drops more; with many reviews it nearly matches the raw average.",
+    "meth.ratio": "Each platform's score is <strong>30% Prior</strong> + <strong>70% Wilson</strong>. The platforms are then averaged using their Review Confidence as weights, and converted to a 0–10 scale with a published minimum of <strong>8.0/10</strong>. That 0–10 result is the score you see; a more precise version of it works behind the scenes to rank venues.",
+    "meth.conf": "How much each platform counts. Confidence rises quickly at low review volumes and levels off at 99% from 5,000 reviews (7.7% at 100 reviews, 58.4% at 1,000, 86.2% at 2,000): more reviews mean more credibility, but with diminishing returns. Hover over the rating to see the confidence for this venue's total number of reviews.",
+    "meth.more": "Read the full explanation →",
+    "sug.title": "Suggestions",
+    "sug.desc": "You might also like:",
+    "sug.more": "View venue",
+    "sug.back.title": "Back to the Eat & Drink page",
+    "sug.back.desc": "and see other vegan and vegan-friendly places",
+    "sug.back.btn": "See all places",
+  },
+  pt: {
+    "wwww.title": "6W",
+    "wwww.where": "Onde",
+    "wwww.web": "Web",
+    "wwww.when": "Quando",
+    "wwww.why": "Por quê",
+    "wwww.what": "O que pedir",
+    "wwww.words": "Palavras do(a) dono(a)",
+    "wwww.words.value": "\"O(a) dono(a) deste local irá deixar um recado pessoal aqui em breve — fique de olho!\"",
+    "opinion.title": "Opinião Pública",
+    "opinion.empty": "Ainda sem avaliações públicas",
+    "opinion.linkonly": "somente link",
+    "update.last": "Última atualização:",
+    "update.next": "Próxima atualização:",
+    "final.label": "Nota Final",
+    "meth.toggle": "Como a Nota Final é calculada?",
+    "meth.note": "⚡ Calma, não surta: uma nota mais baixa não significa que o lugar seja ruim! Lugares mais novos ou com poucas avaliações têm a nota puxada para 3,5 — a nossa zona de \"ainda não temos certeza\", não um julgamento. Pense na nota sendo cautelosa, não crítica. Conforme mais pessoas avaliam, a nota relaxa e reflete a realidade. E nenhum local aparece com menos de 8,0/10, então se você vir um 8,0, pode ir tranquilo — suas papilas gustativas não vão se arrepender.",
+    "meth.prior": "Uma média \"com rede de segurança\" — puxa a nota de cada plataforma para perto de 3,5/5 quando há poucas avaliações, e solta esse puxão conforme o número de avaliações cresce. Isso impede que locais novos com poucas avaliações fiquem com notas artificialmente perfeitas.",
+    "meth.wilson": "Um \"piso de confiança\" da nota — considera a incerteza estatística e dá uma nota mínima segura, calculada direto da nota observada, para que o Prior nunca seja contado duas vezes. Com poucas avaliações, cai mais; com muitas, quase encosta na média real.",
+    "meth.ratio": "A pontuação de cada plataforma é <strong>30% Prior</strong> + <strong>70% Wilson</strong>. Depois as plataformas são combinadas usando a Confiança das avaliações como peso, e convertidas para a escala de 0 a 10 com mínimo publicado de <strong>8,0/10</strong>. Esse resultado de 0 a 10 é a nota que você vê; uma versão mais precisa dela trabalha nos bastidores para ordenar os locais.",
+    "meth.conf": "Quanto cada plataforma pesa. A confiança sobe rápido com poucas avaliações e estabiliza em 99% a partir de 5.000 avaliações (7,7% com 100 avaliações, 58,4% com 1.000, 86,2% com 2.000): mais avaliações significam mais credibilidade, mas com retornos decrescentes. Passe o mouse sobre a nota para ver a confiança para o total de avaliações deste local.",
+    "meth.more": "Leia a explicação completa →",
+    "sug.title": "Sugestões",
+    "sug.desc": "Você também pode gostar de:",
+    "sug.more": "Ver local",
+    "sug.back.title": "Volte para a página Coma & Beba",
+    "sug.back.desc": "e veja outros locais veganos e vegan-friendly",
+    "sug.back.btn": "Ver todos os locais",
+  },
+};
+const venueText = (key) => (SITE_LANG === 'pt' && i18n.pt[key]) || VENUE_TEXT[SITE_LANG][key];
 
 // ── ICONS (48x48, drawn like the section icons in partials.js: .a = main shape, .b = detail) ──
 // The 6W cards: "where" is the pin of the site icon (icon-bvg.svg); the balloon of "words" is the one inside the People icon, enlarged.
@@ -78,205 +96,114 @@ document.querySelectorAll('.wwww-icon').forEach(function(tile) {
 // The card that leads back to the Eat & Drink page carries that section's icon.
 document.querySelectorAll('.suggest-back-icon').forEach(function(el) { el.innerHTML = siteIcon('food'); });
 
-// ── LOAD DATA FROM bvg_data.json ──
-
+// ── PUBLIC OPINION ──
 const platformNames = {
   google: "Google Reviews", facebook: "Facebook", happycow: "HappyCow", uber_eats: "Uber Eats", doordash: "DoorDash",
   tripadvisor: "Tripadvisor", yelp: "Yelp", opentable: "OpenTable", wanderlog: "Wanderlog"
 };
-function platformMeta(key) {
-  return { name: platformNames[key] || key, icon: venueIcon(PLATFORM_ICONS[key] || PLATFORM_ICONS.other) };
-}
+const LINK_ARROW = '<svg class="link-arrow" width="12" height="12" viewBox="0 0 16 16" fill="none"><path d="M5 3h8v8M13 3L3 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 
+// A platform's own rating scale (5, 10 or 100) as stars out of 5.
 function toFiveStars(rating, scale) {
-  if (scale === 5) return rating;
   if (scale === 10) return rating / 2;
   if (scale === 100) return rating / 20;
   return rating;
 }
 
-let totalVotes = 0;
-let totalVotesCapped = false; // true when a capped platform count ("500+") is part of the total
-let votesLoaded = false;      // the total is only written once bvg_data.json has loaded
-let finalRatingValue = null;  // published 0-10 rating; null = no rating yet (venue without votes)
-
-// ── NUMBER FORMATTING (follows the page language: 8.6 / 1,517 in English, 8,6 / 1.517 in Portuguese) ──
-function numLocale(lang) { return (lang || currentLang) === 'pt' ? 'pt-BR' : 'en-AU'; }
-function fmtInt(n, lang) { return Number(n).toLocaleString(numLocale(lang)); }
-function fmtRating(n, lang) { return Number(n).toLocaleString(numLocale(lang), { minimumFractionDigits: 1, maximumFractionDigits: 1 }); }
-function votesWord() { return currentLang === 'pt' ? 'votos' : 'votes'; }
-// Uber Eats and DoorDash only publish capped review counts ("500+", "4,000+"),
-// so a round count from them (100 or more, multiple of 100) is shown with a "+". The stored number is not changed.
-function isCappedVotes(key, votes) {
-  return (key === 'uber_eats' || key === 'doordash') && typeof votes === 'number' && votes >= 100 && votes % 100 === 0;
+function platformCell(key, url) {
+  const inner = '<div class="platform-icon">' + venueIcon(PLATFORM_ICONS[key] || PLATFORM_ICONS.other) + '</div>' +
+    '<span class="platform-name">' + (platformNames[key] || key) + '</span>';
+  return url
+    ? '<a href="' + url + '" target="_blank" rel="noopener" class="opinion-platform opinion-link">' + inner + LINK_ARROW + '</a>'
+    : '<div class="opinion-platform">' + inner + '</div>';
 }
-function fmtVotes(n, capped) { return fmtInt(n) + (capped ? '+' : ''); }
 
-// Vote counts (each platform and the total) in the current language
-function renderVotes() {
-  document.querySelectorAll('.votes-num').forEach(function(el) {
-    el.textContent = fmtVotes(Number(el.getAttribute('data-votes')), el.getAttribute('data-capped') === '1');
+// One row per platform with votes, then the platforms we only link to.
+function renderOpinions(venue, votes) {
+  const ol = document.getElementById('opinionList');
+  const rows = votes.counted.map(function(r) {
+    const capped = siteCappedVotes(r.key, r.votes);
+    return '<div class="opinion-row">' + platformCell(r.key, r.url) +
+      '<div class="opinion-votes"><span class="votes-num">' + siteFmtVotes(r.votes, capped) + '</span> <em class="votes-label">' + SITE_VENUE_TEXT.votes + '</em></div>' +
+      '<div class="opinion-stars">' + starsHTML(toFiveStars(r.rating, r.scale)) + '</div></div>';
   });
-  document.querySelectorAll('.votes-label').forEach(function(el) { el.textContent = votesWord(); });
-  var tv = document.getElementById('totalVotes');
-  if (tv && votesLoaded) tv.textContent = fmtVotes(totalVotes, totalVotesCapped) + ' ' + votesWord();
+  Object.keys(venue.reviews || {}).forEach(function(key) {
+    const r = venue.reviews[key];
+    if (key === 'bvg' || !r.url || votes.counted.some(function(c) { return c.key === key; })) return;
+    rows.push('<div class="opinion-row opinion-row-link-only">' + platformCell(key, r.url) +
+      '<div class="opinion-votes">—</div><div class="opinion-stars">' + venueText('opinion.linkonly') + '</div></div>');
+  });
+  ol.innerHTML = rows.length ? rows.join('') : '<div class="opinion-empty">' + venueText('opinion.empty') + '</div>';
 }
 
-// Rating number and stars (top of page and Final Rating block) in the current language.
-// A venue without votes shows "No rating yet" and no stars.
-function renderRating() {
-  var has = finalRatingValue !== null;
-  i18n.en["rating.value"] = has ? fmtRating(finalRatingValue, 'en') : i18n.en["rating.none"];
-  i18n.pt["rating.value"] = has ? fmtRating(finalRatingValue, 'pt') : i18n.pt["rating.none"];
+// Rating number and stars (top of the page and Final Rating block); a venue without votes shows "No rating yet".
+function renderRating(rating) {
   document.querySelectorAll('.venue-rating-number, .final-number').forEach(function(el) {
-    el.textContent = i18n[currentLang]["rating.value"];
-    el.classList.toggle('no-rating', !has);
+    el.textContent = rating === null ? SITE_VENUE_TEXT.noRating : siteFmtRating(rating);
+    el.classList.toggle('no-rating', rating === null);
   });
   ['mainStars', 'finalStars'].forEach(function(id) {
-    var el = document.getElementById(id);
+    const el = document.getElementById(id);
     if (!el) return;
-    el.innerHTML = '';
-    el.style.display = has ? '' : 'none';
-    if (has) renderStars(el, finalRatingValue / 2);
+    el.innerHTML = rating === null ? '' : starsHTML(rating / 2);
+    el.style.display = rating === null ? 'none' : '';
   });
 }
 
-function loadVenueData() {
-  fetch(SITE_ROOT + 'bvg_data.json')
-    .then(function(res) { return res.json(); })
-    .then(function(data) {
-      var venue = data.find(function(v) { return v.slug === VENUE_SLUG; });
-      if (!venue) return;
+function renderVenue(venue) {
+  const votes = siteVenueVotes(venue);
+  const n = votes.counted.length;
+  renderOpinions(venue, votes);
+  // published 0-10 rating; a venue without votes has no rating yet (its score would only be the base value)
+  renderRating(votes.total > 0 ? venue.final_result : null);
 
-      var ol = document.getElementById('opinionList');
-      var reviews = venue.reviews;
+  // "Based on N platforms · N votes" only when at least one platform has votes
+  const fm = document.querySelector('.final-meta');
+  if (fm) fm.style.display = n > 0 ? '' : 'none';
+  const based = document.querySelector('[data-i18n="final.based"]');
+  if (based) based.textContent = SITE_LANG === 'pt' ? 'Com base em ' + n + (n === 1 ? ' plataforma' : ' plataformas') : 'Based on ' + n + (n === 1 ? ' platform' : ' platforms');
+  const tv = document.getElementById('totalVotes');
+  if (tv) tv.textContent = siteFmtVotes(votes.total, votes.capped) + ' ' + SITE_VENUE_TEXT.votes;
+  // the rating confidence tooltip (partials.js) reads the total number of reviews
+  if (votes.total > 0) ['.venue-stars-row', '.final-rating-left'].forEach(function(sel) {
+    const el = document.querySelector(sel);
+    if (el) { el.setAttribute('data-conf-votes', votes.total); el.setAttribute('tabindex', '0'); }
+  });
 
-      var withVotes = [];
-      var linkOnly = [];
+  const tagsEl = document.querySelector('.venue-tags');
+  if (tagsEl && venue.tags && venue.tags.length) {
+    tagsEl.innerHTML = venue.tags.map(function(t) { return '<span class="tag' + siteTagClass(t) + '">' + siteTagName(t, SITE_LANG) + '</span>'; }).join('');
+  }
 
-      Object.keys(reviews).forEach(function(key) {
-        if (key === 'bvg') return;
-        var r = reviews[key];
-        if (r.link_only) {
-          linkOnly.push({ key: key, votes: r.votes, rating: r.rating, scale: r.scale, url: r.url, link_only: true });
-        } else if (r.votes !== null && r.rating !== null) {
-          withVotes.push({ key: key, votes: r.votes, rating: r.rating, scale: r.scale, url: r.url });
-        } else if (r.url) {
-          // has a review link but no vote data yet: list it as link-only
-          linkOnly.push({ key: key, votes: null, rating: null, scale: null, url: r.url, link_only: true });
-        }
-      });
-
-      var platformCount = withVotes.length;
-      var totalVotesCalc = 0;
-      withVotes.forEach(function(r) { totalVotesCalc += r.votes; });
-      totalVotes = totalVotesCalc; // keep the module-level var in sync so toggleLang() re-renders the real count, not 0
-
-      withVotes.forEach(function(r) {
-        var meta = platformMeta(r.key);
-        var normalized = toFiveStars(r.rating, r.scale);
-        var row = document.createElement('div');
-        row.className = 'opinion-row';
-
-        var platformHtml = r.url
-          ? '<a href="' + r.url + '" target="_blank" rel="noopener" class="opinion-platform opinion-link">' +
-              '<div class="platform-icon">' + meta.icon + '</div>' +
-              '<span class="platform-name">' + meta.name + '</span>' +
-              '<svg class="link-arrow" width="12" height="12" viewBox="0 0 16 16" fill="none"><path d="M5 3h8v8M13 3L3 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>' +
-            '</a>'
-          : '<div class="opinion-platform">' +
-              '<div class="platform-icon">' + meta.icon + '</div>' +
-              '<span class="platform-name">' + meta.name + '</span>' +
-            '</div>';
-
-        var capped = isCappedVotes(r.key, r.votes);
-        if (capped) totalVotesCapped = true;
-        row.innerHTML = platformHtml +
-          '<div class="opinion-votes"><span class="votes-num" data-votes="' + r.votes + '" data-capped="' + (capped ? '1' : '0') + '">' + fmtVotes(r.votes, capped) + '</span> <em class="votes-label">' + votesWord() + '</em></div>' +
-          '<div class="opinion-stars"></div>';
-        ol.appendChild(row);
-        renderStars(row.querySelector('.opinion-stars'), normalized);
-      });
-
-      // ── Render link-only (Wanderlog etc.) ──
-      linkOnly.forEach(function(r) {
-        if (!r.url) return;
-        var meta = platformMeta(r.key);
-        var row = document.createElement('div');
-        row.className = 'opinion-row opinion-row-link-only';
-        row.innerHTML =
-          '<a href="' + r.url + '" target="_blank" rel="noopener" class="opinion-platform opinion-link">' +
-            '<div class="platform-icon">' + meta.icon + '</div>' +
-            '<span class="platform-name">' + meta.name + '</span>' +
-            '<svg class="link-arrow" width="12" height="12" viewBox="0 0 16 16" fill="none"><path d="M5 3h8v8M13 3L3 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>' +
-          '</a>' +
-          '<div class="opinion-votes" style="opacity:0.35">—</div>' +
-          '<div class="opinion-stars" style="opacity:0.35;font-size:11px;color:var(--sage)" data-i18n="opinion.linkonly">' + i18n[currentLang]["opinion.linkonly"] + '</div>';
-        ol.appendChild(row);
-      });
-
-      if (!ol.children.length) {
-        ol.innerHTML = '<div class="opinion-empty" data-i18n="opinion.empty">' + i18n[currentLang]["opinion.empty"] + '</div>';
-      }
-      // "Based on N platforms · N votes" is only shown when at least one platform has votes
-      var fm = document.querySelector('.final-meta');
-      if (fm) fm.style.display = platformCount > 0 ? '' : 'none';
-
-      // published 0-10 rating (Resultado column); ranking uses the hidden final_score.
-      // A venue without votes has no rating yet: the page says so instead of showing the base value.
-      finalRatingValue = totalVotesCalc > 0 ? venue.final_result : null;
-
-      votesLoaded = true;
-      renderVotes();
-      renderRating();
-
-      // -- Rating confidence tooltip (hover): total reviews drive the percentage --
-      if (totalVotesCalc > 0) ['.venue-stars-row', '.final-rating-left'].forEach(function(sel) { var el = document.querySelector(sel); if (el) { el.setAttribute('data-conf-votes', totalVotesCalc); el.setAttribute('tabindex', '0'); } });
-
-      // ── Update "Based on X platforms · Y votes" ──
-      var basedEl = document.querySelector('[data-i18n="final.based"]');
-      if (basedEl) {
-        i18n.en["final.based"] = "Based on " + platformCount + (platformCount === 1 ? " platform" : " platforms");
-        i18n.pt["final.based"] = "Com base em " + platformCount + (platformCount === 1 ? " plataforma" : " plataformas");
-        basedEl.textContent = currentLang === "pt" ? i18n.pt["final.based"] : i18n.en["final.based"];
-        basedEl.setAttribute('data-en', i18n.en["final.based"]);
-      }
-
-      if (venue.tags && venue.tags.length > 0) {
-        var tagsEl = document.querySelector('.venue-tags');
-        if (tagsEl) {
-          tagsEl.innerHTML = venue.tags.map(function(t) {
-            return '<span class="tag' + (t === '100% Vegan' ? ' tag-vegan' : t === '99% Vegan' ? ' tag-vegan tag-vegan-99' : t === 'Vegan-Friendly' ? ' tag-friendly' : '') + '">' + t + '</span>';
-          }).join('');
-        }
-      }
-
-      // ── Update badge (hidden unless bvg_data.json sets one) ──
-      var badgeWrap = document.getElementById('badgePopular');
-      var badgeEl = document.getElementById('badgeText');
-      if (badgeWrap && badgeEl) {
-        if (venue.badge) {
-          window.__badge = { en: venue.badge, pt: venue.badge_pt || (venue.badge === 'Closed' ? 'Encerrado' : venue.badge) };
-          badgeEl.textContent = currentLang === "pt" ? window.__badge.pt : window.__badge.en;
-          badgeWrap.style.display = 'inline-flex';
-        } else {
-          badgeWrap.style.display = 'none';
-        }
-      }
-
-      // ── Closed venues: no "Words from the owner" block ──
-      if (venue.closed || venue.badge === 'Closed') {
-        var wordsCard = document.getElementById('wordsCard');
-        if (wordsCard) wordsCard.style.display = 'none';
-      }
-    })
-    .catch(function(err) {
-      console.warn("bvg_data.json not loaded — this is normal when opening locally. Deploy to GitHub Pages for full functionality.", err);
-    });
+  // badge: hidden unless bvg_data.json sets one
+  const badgeWrap = document.getElementById('badgePopular');
+  const badgeEl = document.getElementById('badgeText');
+  if (badgeWrap && badgeEl) {
+    if (venue.badge) badgeEl.textContent = SITE_LANG === 'pt' ? (venue.badge_pt || (venue.badge === 'Closed' ? SITE_VENUE_TEXT.closed : venue.badge)) : venue.badge;
+    badgeWrap.style.display = venue.badge ? 'inline-flex' : 'none';
+  }
+  // closed venues: no "Words from the owner" block
+  const wordsCard = document.getElementById('wordsCard');
+  if (wordsCard && siteVenueClosed(venue)) wordsCard.style.display = 'none';
 }
 
+fetch(SITE_ROOT + 'bvg_data.json')
+  .then(function(res) { return res.json(); })
+  .then(function(data) {
+    const venue = data.find(function(v) { return v.slug === VENUE_SLUG; });
+    if (venue) renderVenue(venue);
+  })
+  .catch(function(err) { console.warn('bvg_data.json could not be loaded: the page keeps the rating written in it.', err); });
+
+// Until the data loads, the page shows the rating written in it ("No rating yet" when it has none).
+(function () {
+  const el = document.querySelector('.venue-rating-number');
+  const written = el ? parseFloat(el.textContent.replace(',', '.')) : NaN;
+  renderRating(isNaN(written) ? null : written);
+})();
+
 // Opens to the real height of its content (a fixed max-height cut the end of it on phones), then lets go of the
-// limit so a language switch or a narrower window can't cut it either.
+// limit so a narrower window can't cut it either.
 function toggleMethodology() {
   const btn = document.getElementById('methToggle');
   const body = document.getElementById('methBody');
@@ -299,31 +226,3 @@ function toggleMethodology() {
 }
 
 siteRevealOnScroll('.anim', 0.08);
-
-let currentLang = "en";
-function toggleLang() {
-  currentLang = currentLang === "en" ? "pt" : "en";
-  document.getElementById("langBtn").textContent = currentLang === "en" ? "PT" : "EN";
-  document.querySelectorAll("[data-i18n]").forEach(el => {
-    const key = el.getAttribute("data-i18n");
-    if (i18n[currentLang][key]) {
-      if (el.querySelector('strong') || i18n[currentLang][key].includes('<strong>')) {
-        el.innerHTML = i18n[currentLang][key];
-      } else {
-        el.textContent = i18n[currentLang][key];
-      }
-    }
-  });
-  if (window.__badge) { const be = document.getElementById("badgeText"); if (be) be.textContent = currentLang === "pt" ? window.__badge.pt : window.__badge.en; }
-  renderVotes();
-  renderRating();
-}
-
-// ── RATING WRITTEN IN THE PAGE (same value as bvg_data.json; shown until the JSON loads) ──
-(function () {
-  var staticRating = parseFloat(i18n.en["rating.value"]);
-  finalRatingValue = isNaN(staticRating) ? null : staticRating;
-  renderRating();
-})();
-
-loadVenueData();

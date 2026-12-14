@@ -143,7 +143,6 @@
     
   }
   .card:hover::before { transform: scaleX(1); }
-  .card.hidden { display: none; }
   .card-closed-badge {
     align-self: flex-start;
     background: var(--terracotta); color: white;
@@ -338,6 +337,7 @@
       <a href="vegan-map.html" class="nav-tab" data-nav="vegan-map.html" title="Vegan Map" aria-label="Vegan Map" style="--c:#6fd6e4"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><path class="a" d="M3 11l14-5 14 5 14-5v31l-14 5-14-5-14 5z"/><g class="late" style="--ly:-14px;--lsx:.8;--lsy:.8;transform-origin:50% 100%"><path class="b" d="M24 12a7 7 0 0 1 7 7c0 5-7 13-7 13s-7-8-7-13a7 7 0 0 1 7-7z"/><circle class="a" cx="24" cy="19" r="2.6"/></g></svg><span class="nav-tab-label">Vegan Map</span></a>
       <a href="vegan-finder.html" class="nav-tab" data-nav="vegan-finder.html" title="Vegan Finder" aria-label="Vegan Finder" style="--c:#ffe04d"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><circle cx="20" cy="20" r="13" fill="none" stroke="currentColor" stroke-width="6"/><path d="M30.5 30.5L43 43" stroke="currentColor" stroke-width="7" stroke-linecap="round"/><path class="b late" style="transform-origin:0% 100%" d="M13 27c0-8 5-13 14-13 0 8-5 13-14 13z"/></svg><span class="nav-tab-label">Vegan Finder</span></a>
       <a href="hire-a-vegan.html" class="nav-tab" data-nav="hire-a-vegan.html" title="Hire a Vegan" aria-label="Hire a Vegan" style="--c:#a98ff2"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><path d="M17 14v-3a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v3" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><rect class="a" x="4" y="14" width="40" height="28" rx="5"/><path class="b late" style="--lsy:1" d="M4 26h40v3H4z"/><g class="late" style="--ld:.2s"><rect class="a" x="19.5" y="22.5" width="9" height="9" rx="2.5"/><rect class="b" x="22" y="25" width="4" height="4" rx="1"/></g></svg><span class="nav-tab-label">Hire a Vegan</span></a>
+      <a href="vegan-uni.html" class="nav-tab" data-nav="vegan-uni.html" title="Vegan Uni" aria-label="Vegan Uni" style="--c:#ffa04a"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><path class="a" d="M24 7L2 17.5 24 28l22-10.5z"/><path class="b" d="M11 23v8.5c0 4.4 5.8 8 13 8s13-3.6 13-8V23l-13 6.2z"/><g class="late" style="transform-origin:85% 40%"><path d="M41 19.5v11" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle class="a" cx="41" cy="33" r="3.2"/></g></svg><span class="nav-tab-label">Vegan Uni</span></a>
     </nav>
   </header>
   <div class="nav-overlay" id="navOverlay" onclick="toggleMenu()"></div>
@@ -356,6 +356,7 @@
     <a href="vegan-map.html" class="mm-tab" data-nav="vegan-map.html" style="--c:#6fd6e4"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><path class="a" d="M3 11l14-5 14 5 14-5v31l-14 5-14-5-14 5z"/><g class="late" style="--ly:-14px;--lsx:.8;--lsy:.8;transform-origin:50% 100%"><path class="b" d="M24 12a7 7 0 0 1 7 7c0 5-7 13-7 13s-7-8-7-13a7 7 0 0 1 7-7z"/><circle class="a" cx="24" cy="19" r="2.6"/></g></svg><span class="nav-tab-label">Vegan Map</span></a>
     <a href="vegan-finder.html" class="mm-tab" data-nav="vegan-finder.html" style="--c:#ffe04d"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><circle cx="20" cy="20" r="13" fill="none" stroke="currentColor" stroke-width="6"/><path d="M30.5 30.5L43 43" stroke="currentColor" stroke-width="7" stroke-linecap="round"/><path class="b late" style="transform-origin:0% 100%" d="M13 27c0-8 5-13 14-13 0 8-5 13-14 13z"/></svg><span class="nav-tab-label">Vegan Finder</span></a>
     <a href="hire-a-vegan.html" class="mm-tab" data-nav="hire-a-vegan.html" style="--c:#a98ff2"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><path d="M17 14v-3a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v3" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><rect class="a" x="4" y="14" width="40" height="28" rx="5"/><path class="b late" style="--lsy:1" d="M4 26h40v3H4z"/><g class="late" style="--ld:.2s"><rect class="a" x="19.5" y="22.5" width="9" height="9" rx="2.5"/><rect class="b" x="22" y="25" width="4" height="4" rx="1"/></g></svg><span class="nav-tab-label">Hire a Vegan</span></a>
+    <a href="vegan-uni.html" class="mm-tab" data-nav="vegan-uni.html" style="--c:#ffa04a"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><path class="a" d="M24 7L2 17.5 24 28l22-10.5z"/><path class="b" d="M11 23v8.5c0 4.4 5.8 8 13 8s13-3.6 13-8V23l-13 6.2z"/><g class="late" style="transform-origin:85% 40%"><path d="M41 19.5v11" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle class="a" cx="41" cy="33" r="3.2"/></g></svg><span class="nav-tab-label">Vegan Uni</span></a>
     <div class="mobile-menu-sep"></div>
     <a href="contribute.html" data-nav="contribute.html">Contribute</a>
     <a href="about.html" data-nav="about.html">About</a>
@@ -1046,7 +1047,7 @@
       
       <div class="card-desc">Speciality-coffee brunch café, formerly the 100% vegan Grown — now a mixed menu with vegan dishes clearly marked.</div>
       <div class="card-tags"><span class="tag">Café</span><span class="tag">Brunch</span><span class="tag">Marked Vegan Dishes</span></div>
-      <div class="card-links"><a class="web-link" href="https://all-day.com.au" target="_blank" rel="noopener" title="Website" aria-label="All Day — Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a class="web-link" href="https://www.instagram.com/alldaybne" target="_blank" rel="noopener" title="Instagram" aria-label="All Day — Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a class="web-link" href="https://www.facebook.com/alldaybne" target="_blank" rel="noopener" title="Facebook" aria-label="All Day — Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/G03+21+Buchanan+Street+West+End+QLD+4101" target="_blank" rel="noopener" title="Map" aria-label="All Day — Map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
+      <div class="card-links"><a class="web-link" href="https://all-day.com.au" target="_blank" rel="noopener" title="Website" aria-label="All Day — Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a class="web-link" href="https://www.instagram.com/alldaybne" target="_blank" rel="noopener" title="Instagram" aria-label="All Day — Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a class="web-link" href="https://www.facebook.com/alldaybne" target="_blank" rel="noopener" title="Facebook" aria-label="All Day — Facebook"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/G03+21+Buchanan+Street+West+End+QLD+4101" target="_blank" rel="noopener" title="Map" aria-label="All Day — Map"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
     </div>
     <div class="card" style="animation-delay:0.04s">
       <div class="card-name">Annie Lane Cafe</div>
@@ -1054,7 +1055,7 @@
       
       <div class="card-desc">Bribie Island brunch café with vegan dishes marked on the menu — an açaí bowl, magic mushrooms, smashing pumpkin and tacos — plus vegan cakes and raw slices. The menu changes with the seasons.</div>
       <div class="card-tags"><span class="tag">Café</span><span class="tag">Marked Vegan Dishes</span><span class="tag">Brunch</span></div>
-      <div class="card-links"><a class="web-link" href="https://www.google.com/maps/search/Annie+Lane+Cafe+5%2F1+Toorbul+Street+Bongaree+QLD+4507" target="_blank" rel="noopener" title="Map" aria-label="Annie Lane Cafe — Map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
+      <div class="card-links"><a class="web-link" href="https://www.google.com/maps/search/Annie+Lane+Cafe+5%2F1+Toorbul+Street+Bongaree+QLD+4507" target="_blank" rel="noopener" title="Map" aria-label="Annie Lane Cafe — Map"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
     </div>
     <div class="card" style="animation-delay:0.08s">
       <div class="card-name">Antica Pizzeria</div>
@@ -1062,7 +1063,7 @@
       
       <div class="card-desc">Neapolitan-style woodfired pizzeria with a dedicated vegan menu — antipasti, pizzas, pasta and desserts — and gluten-free bases.</div>
       <div class="card-tags"><span class="tag">Pizza</span><span class="tag">Woodfired</span><span class="tag">Vegan Menu</span></div>
-      <div class="card-links"><a class="web-link" href="https://www.anticapizzeria.net.au" target="_blank" rel="noopener" title="Website" aria-label="Antica Pizzeria — Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a class="web-link" href="https://www.instagram.com/antica.wilston" target="_blank" rel="noopener" title="Instagram" aria-label="Antica Pizzeria — Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a class="web-link" href="https://www.facebook.com/Antica.Wilston" target="_blank" rel="noopener" title="Facebook" aria-label="Antica Pizzeria — Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/1%2F70+Kedron+Brook+Road+Wilston+QLD+4051" target="_blank" rel="noopener" title="Map" aria-label="Antica Pizzeria — Map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
+      <div class="card-links"><a class="web-link" href="https://www.anticapizzeria.net.au" target="_blank" rel="noopener" title="Website" aria-label="Antica Pizzeria — Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a class="web-link" href="https://www.instagram.com/antica.wilston" target="_blank" rel="noopener" title="Instagram" aria-label="Antica Pizzeria — Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a class="web-link" href="https://www.facebook.com/Antica.Wilston" target="_blank" rel="noopener" title="Facebook" aria-label="Antica Pizzeria — Facebook"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/1%2F70+Kedron+Brook+Road+Wilston+QLD+4051" target="_blank" rel="noopener" title="Map" aria-label="Antica Pizzeria — Map"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
     </div>
     <div class="card" style="animation-delay:0.12s">
       <div class="card-name">Arrivederci Pizzeria</div>
@@ -1070,7 +1071,7 @@
       
       <div class="card-desc">Family-run Italian pizzeria known for pizza by the metre, with a dedicated vegan menu — vegan pizzas, pastas and gelato — and a monthly Vegan Night.</div>
       <div class="card-tags"><span class="tag">Italian</span><span class="tag">Pizza</span><span class="tag">Vegan Menu</span></div>
-      <div class="card-links"><a class="web-link" href="https://www.arrivedercipizza.com.au" target="_blank" rel="noopener" title="Website" aria-label="Arrivederci Pizzeria — Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a class="web-link" href="https://www.instagram.com/arrivedercipizzeria" target="_blank" rel="noopener" title="Instagram" aria-label="Arrivederci Pizzeria — Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a class="web-link" href="https://www.facebook.com/ArrivederciPizza" target="_blank" rel="noopener" title="Facebook" aria-label="Arrivederci Pizzeria — Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/1%2F1+Park+Road+Milton+QLD+4064" target="_blank" rel="noopener" title="Map" aria-label="Arrivederci Pizzeria — Map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
+      <div class="card-links"><a class="web-link" href="https://www.arrivedercipizza.com.au" target="_blank" rel="noopener" title="Website" aria-label="Arrivederci Pizzeria — Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a class="web-link" href="https://www.instagram.com/arrivedercipizzeria" target="_blank" rel="noopener" title="Instagram" aria-label="Arrivederci Pizzeria — Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a class="web-link" href="https://www.facebook.com/ArrivederciPizza" target="_blank" rel="noopener" title="Facebook" aria-label="Arrivederci Pizzeria — Facebook"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/1%2F1+Park+Road+Milton+QLD+4064" target="_blank" rel="noopener" title="Map" aria-label="Arrivederci Pizzeria — Map"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
     </div>
     <div class="card" style="animation-delay:0.16s">
       <div class="card-name">Baba Ganouj</div>
@@ -1078,7 +1079,7 @@
       
       <div class="card-desc">Family-run Lebanese restaurant with many vegan dishes — falafel, fattoush, tabouli, dips and stuffed vine leaves — and a vegan plate.</div>
       <div class="card-tags"><span class="tag">Lebanese</span><span class="tag">Vegan Plate</span><span class="tag">Family-Run</span></div>
-      <div class="card-links"><a class="web-link" href="https://babaganouj.com.au/" target="_blank" rel="noopener" title="Website" aria-label="Baba Ganouj — Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a class="web-link" href="https://www.instagram.com/babaganouj.sb/" target="_blank" rel="noopener" title="Instagram" aria-label="Baba Ganouj — Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a class="web-link" href="https://www.facebook.com/babaganoujsb/" target="_blank" rel="noopener" title="Facebook" aria-label="Baba Ganouj — Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/?api=1&query=Baba%20Ganouj%201A%20Little%20Stanley%20Street%2C%20South%20Brisbane%20QLD%204101" target="_blank" rel="noopener" title="Map" aria-label="Baba Ganouj — Map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
+      <div class="card-links"><a class="web-link" href="https://babaganouj.com.au/" target="_blank" rel="noopener" title="Website" aria-label="Baba Ganouj — Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a class="web-link" href="https://www.instagram.com/babaganouj.sb/" target="_blank" rel="noopener" title="Instagram" aria-label="Baba Ganouj — Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a class="web-link" href="https://www.facebook.com/babaganoujsb/" target="_blank" rel="noopener" title="Facebook" aria-label="Baba Ganouj — Facebook"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/?api=1&query=Baba%20Ganouj%201A%20Little%20Stanley%20Street%2C%20South%20Brisbane%20QLD%204101" target="_blank" rel="noopener" title="Map" aria-label="Baba Ganouj — Map"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
     </div>
     <div class="card" style="animation-delay:0.2s">
       <div class="card-name">Bacchus</div>
@@ -1086,7 +1087,7 @@
       
       <div class="card-desc">Fine-dining restaurant at Rydges South Bank with a fully vegan degustation menu on request, plus vegan and gluten-free high tea options.</div>
       <div class="card-tags"><span class="tag">Fine Dining</span><span class="tag">Vegan Degustation</span><span class="tag">High Tea</span></div>
-      <div class="card-links"><a class="web-link" href="https://bacchussouthbank.com.au/" target="_blank" rel="noopener" title="Website" aria-label="Bacchus — Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a class="web-link" href="https://www.instagram.com/bacchusbrisbane/" target="_blank" rel="noopener" title="Instagram" aria-label="Bacchus — Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a class="web-link" href="https://www.facebook.com/BacchusBrisbane/" target="_blank" rel="noopener" title="Facebook" aria-label="Bacchus — Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/?api=1&query=Bacchus%209%20Glenelg%20Street%2C%20South%20Brisbane%20QLD%204101" target="_blank" rel="noopener" title="Map" aria-label="Bacchus — Map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
+      <div class="card-links"><a class="web-link" href="https://bacchussouthbank.com.au/" target="_blank" rel="noopener" title="Website" aria-label="Bacchus — Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a class="web-link" href="https://www.instagram.com/bacchusbrisbane/" target="_blank" rel="noopener" title="Instagram" aria-label="Bacchus — Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a class="web-link" href="https://www.facebook.com/BacchusBrisbane/" target="_blank" rel="noopener" title="Facebook" aria-label="Bacchus — Facebook"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/?api=1&query=Bacchus%209%20Glenelg%20Street%2C%20South%20Brisbane%20QLD%204101" target="_blank" rel="noopener" title="Map" aria-label="Bacchus — Map"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
     </div>
     <div class="card" style="animation-delay:0.24s">
       <div class="card-name">Boom Boom Room</div>
@@ -1094,7 +1095,7 @@
       
       <div class="card-desc">Opulent Japanese izakaya and supper club in the vaults of a heritage bank, with clearly labelled dishes and a full vegan banquet.</div>
       <div class="card-tags"><span class="tag">Izakaya</span><span class="tag">Vegan Banquet</span><span class="tag">Supper Club</span></div>
-      <div class="card-links"><a class="web-link" href="https://www.theboomboomroom.com.au/" target="_blank" rel="noopener" title="Website" aria-label="Boom Boom Room — Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a class="web-link" href="https://www.instagram.com/the_boomboomroom/" target="_blank" rel="noopener" title="Instagram" aria-label="Boom Boom Room — Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a class="web-link" href="https://www.facebook.com/boomboomroombrisbane/" target="_blank" rel="noopener" title="Facebook" aria-label="Boom Boom Room — Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/?api=1&query=Boom%20Boom%20Room%20171%20George%20Street%2C%20Brisbane%20City%20QLD%204000" target="_blank" rel="noopener" title="Map" aria-label="Boom Boom Room — Map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
+      <div class="card-links"><a class="web-link" href="https://www.theboomboomroom.com.au/" target="_blank" rel="noopener" title="Website" aria-label="Boom Boom Room — Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a class="web-link" href="https://www.instagram.com/the_boomboomroom/" target="_blank" rel="noopener" title="Instagram" aria-label="Boom Boom Room — Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a class="web-link" href="https://www.facebook.com/boomboomroombrisbane/" target="_blank" rel="noopener" title="Facebook" aria-label="Boom Boom Room — Facebook"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/?api=1&query=Boom%20Boom%20Room%20171%20George%20Street%2C%20Brisbane%20City%20QLD%204000" target="_blank" rel="noopener" title="Map" aria-label="Boom Boom Room — Map"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
     </div>
     <div class="card" style="animation-delay:0.28s">
       <div class="card-name">Bribie Island RSL</div>
@@ -1102,7 +1103,7 @@
       
       <div class="card-desc">Community club with a dedicated vegetarian and vegan menu of a few dishes, such as a potato curry and a chilli tempeh. Reviews are mixed and some say the vegan dishes aren't always available, so confirm with the staff when you order.</div>
       <div class="card-tags"><span class="tag">Club</span><span class="tag">Vegan Menu</span><span class="tag">Café</span></div>
-      <div class="card-links"><a class="web-link" href="https://www.google.com/maps/search/Bribie+Island+RSL+99+Toorbul+Street+Bongaree+QLD+4507" target="_blank" rel="noopener" title="Map" aria-label="Bribie Island RSL — Map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
+      <div class="card-links"><a class="web-link" href="https://www.google.com/maps/search/Bribie+Island+RSL+99+Toorbul+Street+Bongaree+QLD+4507" target="_blank" rel="noopener" title="Map" aria-label="Bribie Island RSL — Map"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
     </div>
     <div class="card" style="animation-delay:0.32s">
       <div class="card-name">Coco Bliss</div>
@@ -1110,7 +1111,7 @@
       
       <div class="card-desc">Açaí and wholefood café with a mostly vegan menu — açaí and nice cream bowls, vegan toasties, buddha bowls and raw slices — though it now also serves chicken wraps.</div>
       <div class="card-tags"><span class="tag">Açaí</span><span class="tag">Mostly Vegan</span><span class="tag">Café</span></div>
-      <div class="card-links"><a class="web-link" href="https://www.cocobliss.com.au/" target="_blank" rel="noopener" title="Website" aria-label="Coco Bliss — Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a class="web-link" href="https://www.instagram.com/cocoblisscollective/" target="_blank" rel="noopener" title="Instagram" aria-label="Coco Bliss — Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a class="web-link" href="https://www.facebook.com/cocoblisssouthbank/" target="_blank" rel="noopener" title="Facebook" aria-label="Coco Bliss — Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/?api=1&query=Coco%20Bliss%20178%20Grey%20Street%2C%20South%20Bank%20QLD%204101" target="_blank" rel="noopener" title="Map" aria-label="Coco Bliss — Map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
+      <div class="card-links"><a class="web-link" href="https://www.cocobliss.com.au/" target="_blank" rel="noopener" title="Website" aria-label="Coco Bliss — Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a class="web-link" href="https://www.instagram.com/cocoblisscollective/" target="_blank" rel="noopener" title="Instagram" aria-label="Coco Bliss — Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a class="web-link" href="https://www.facebook.com/cocoblisssouthbank/" target="_blank" rel="noopener" title="Facebook" aria-label="Coco Bliss — Facebook"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/?api=1&query=Coco%20Bliss%20178%20Grey%20Street%2C%20South%20Bank%20QLD%204101" target="_blank" rel="noopener" title="Map" aria-label="Coco Bliss — Map"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
     </div>
     <div class="card" style="animation-delay:0.36s">
       <div class="card-name">Donna Chang</div>
@@ -1118,7 +1119,7 @@
       
       <div class="card-desc">Elegant modern Chinese restaurant in a heritage bank building, with a separate vegan menu and vegan banquet, plus vegan dishes marked on the main menu.</div>
       <div class="card-tags"><span class="tag">Chinese</span><span class="tag">Vegan Menu</span><span class="tag">Vegan Banquet</span></div>
-      <div class="card-links"><a class="web-link" href="https://www.donnachang.com.au/" target="_blank" rel="noopener" title="Website" aria-label="Donna Chang — Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a class="web-link" href="https://www.facebook.com/donnachangbrisbane/" target="_blank" rel="noopener" title="Facebook" aria-label="Donna Chang — Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/?api=1&query=Donna%20Chang%20171%20George%20Street%2C%20Brisbane%20City%20QLD%204000" target="_blank" rel="noopener" title="Map" aria-label="Donna Chang — Map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
+      <div class="card-links"><a class="web-link" href="https://www.donnachang.com.au/" target="_blank" rel="noopener" title="Website" aria-label="Donna Chang — Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a class="web-link" href="https://www.facebook.com/donnachangbrisbane/" target="_blank" rel="noopener" title="Facebook" aria-label="Donna Chang — Facebook"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/?api=1&query=Donna%20Chang%20171%20George%20Street%2C%20Brisbane%20City%20QLD%204000" target="_blank" rel="noopener" title="Map" aria-label="Donna Chang — Map"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
     </div>
     <div class="card" style="animation-delay:0.4s">
       <div class="card-name">Good Chat Coffee Co.</div>
@@ -1126,7 +1127,7 @@
       
       <div class="card-desc">Neighbourhood espresso bar on Rode Road with plant-based milks and some vegan food — vegan cupcakes have been among the treats. The menu is mixed and the vegan choices vary, so ask what's in the cabinet.</div>
       <div class="card-tags"><span class="tag">Café</span><span class="tag">Takeaway</span><span class="tag">Vegan Options</span></div>
-      <div class="card-links"><a class="web-link" href="https://www.instagram.com/goodchatcoffeecoonrode2/" target="_blank" rel="noopener" title="Instagram" aria-label="Good Chat Coffee Co. — Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a class="web-link" href="https://share.google/kZZVfc8RVvQonDmQp" target="_blank" rel="noopener" title="Map" aria-label="Good Chat Coffee Co. — Map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
+      <div class="card-links"><a class="web-link" href="https://www.instagram.com/goodchatcoffeecoonrode2/" target="_blank" rel="noopener" title="Instagram" aria-label="Good Chat Coffee Co. — Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a class="web-link" href="https://share.google/kZZVfc8RVvQonDmQp" target="_blank" rel="noopener" title="Map" aria-label="Good Chat Coffee Co. — Map"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
     </div>
     <div class="card" style="animation-delay:0.44s">
       <div class="card-name">Govinda's</div>
@@ -1134,7 +1135,7 @@
       
       <div class="card-desc">Hare Krishna-run pure vegetarian restaurant on George Street, serving Indian-inspired feasts (rice, curries, kofta, chutney and salad) buffet-style, almost 40 years running. Staff can point out which dishes are vegan, and it hosts a free Thursday night kirtan with food and music.</div>
       <div class="card-tags"><span class="tag">Indian</span><span class="tag">Buffet</span><span class="tag">Vegan Options</span></div>
-      <div class="card-links"><a class="web-link" href="https://brisbanegovindas.au/" target="_blank" rel="noopener" title="Website" aria-label="Govinda's — Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a class="web-link" href="https://www.instagram.com/brisbanegovindas/" target="_blank" rel="noopener" title="Instagram" aria-label="Govinda's — Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a class="web-link" href="https://www.facebook.com/BrisbaneGovindas/" target="_blank" rel="noopener" title="Facebook" aria-label="Govinda's — Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/?api=1&query=Govinda%27s%20358%20George%20Street%2C%20Brisbane%20City%20QLD%204000" target="_blank" rel="noopener" title="Map" aria-label="Govinda's — Map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
+      <div class="card-links"><a class="web-link" href="https://brisbanegovindas.au/" target="_blank" rel="noopener" title="Website" aria-label="Govinda's — Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a class="web-link" href="https://www.instagram.com/brisbanegovindas/" target="_blank" rel="noopener" title="Instagram" aria-label="Govinda's — Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a class="web-link" href="https://www.facebook.com/BrisbaneGovindas/" target="_blank" rel="noopener" title="Facebook" aria-label="Govinda's — Facebook"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/?api=1&query=Govinda%27s%20358%20George%20Street%2C%20Brisbane%20City%20QLD%204000" target="_blank" rel="noopener" title="Map" aria-label="Govinda's — Map"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
     </div>
     <div class="card" style="animation-delay:0.48s">
       <div class="card-name">Hai Hai</div>
@@ -1142,7 +1143,7 @@
       
       <div class="card-desc">Ramen and izakaya bar with vegan ramen — the miso is vegan by default — plus a tofu bao and vegan-friendly sides.</div>
       <div class="card-tags"><span class="tag">Ramen</span><span class="tag">Izakaya</span><span class="tag">Vegan Ramen</span></div>
-      <div class="card-links"><a class="web-link" href="https://www.haihai.com.au" target="_blank" rel="noopener" title="Website" aria-label="Hai Hai — Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a class="web-link" href="https://www.instagram.com/haihairamen" target="_blank" rel="noopener" title="Instagram" aria-label="Hai Hai — Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a class="web-link" href="https://www.facebook.com/haihairamen" target="_blank" rel="noopener" title="Facebook" aria-label="Hai Hai — Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/102+Latrobe+Terrace+Paddington+QLD+4064" target="_blank" rel="noopener" title="Map" aria-label="Hai Hai — Map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
+      <div class="card-links"><a class="web-link" href="https://www.haihai.com.au" target="_blank" rel="noopener" title="Website" aria-label="Hai Hai — Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a class="web-link" href="https://www.instagram.com/haihairamen" target="_blank" rel="noopener" title="Instagram" aria-label="Hai Hai — Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a class="web-link" href="https://www.facebook.com/haihairamen" target="_blank" rel="noopener" title="Facebook" aria-label="Hai Hai — Facebook"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/102+Latrobe+Terrace+Paddington+QLD+4064" target="_blank" rel="noopener" title="Map" aria-label="Hai Hai — Map"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
     </div>
     <div class="card" style="animation-delay:0.52s">
       <div class="card-name">King Tea</div>
@@ -1150,7 +1151,7 @@
       
       <div class="card-desc">Chinese share plates with a large vegan menu — almost everything vegetarian is also vegan — and dedicated vegan banquets for groups.</div>
       <div class="card-tags"><span class="tag">Chinese</span><span class="tag">Vegan Menu</span><span class="tag">Vegan Banquet</span></div>
-      <div class="card-links"><a class="web-link" href="https://www.king-tea.co/" target="_blank" rel="noopener" title="Website" aria-label="King Tea — Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a class="web-link" href="https://www.instagram.com/kingteachinese" target="_blank" rel="noopener" title="Instagram" aria-label="King Tea — Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a class="web-link" href="https://www.facebook.com/kingteabarandrestaurant/" target="_blank" rel="noopener" title="Facebook" aria-label="King Tea — Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/100+Latrobe+Terrace+Paddington+QLD+4064" target="_blank" rel="noopener" title="Map" aria-label="King Tea — Map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
+      <div class="card-links"><a class="web-link" href="https://www.king-tea.co/" target="_blank" rel="noopener" title="Website" aria-label="King Tea — Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a class="web-link" href="https://www.instagram.com/kingteachinese" target="_blank" rel="noopener" title="Instagram" aria-label="King Tea — Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a class="web-link" href="https://www.facebook.com/kingteabarandrestaurant/" target="_blank" rel="noopener" title="Facebook" aria-label="King Tea — Facebook"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/100+Latrobe+Terrace+Paddington+QLD+4064" target="_blank" rel="noopener" title="Map" aria-label="King Tea — Map"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
     </div>
     <div class="card" style="animation-delay:0.56s">
       <div class="card-name">La Bodega Taqueria</div>
@@ -1158,7 +1159,7 @@
       
       <div class="card-desc">LA-style Mexican taqueria with a separate vegan menu — chipotle cauliflower wings, loaded fries and tacos with jackfruit, shiitake birria or spiced black beans.</div>
       <div class="card-tags"><span class="tag">Mexican</span><span class="tag">Vegan Menu</span><span class="tag">Tacos</span></div>
-      <div class="card-links"><a class="web-link" href="https://labodega.au/" target="_blank" rel="noopener" title="Website" aria-label="La Bodega Taqueria — Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a class="web-link" href="https://www.instagram.com/labodegabrisbane/" target="_blank" rel="noopener" title="Instagram" aria-label="La Bodega Taqueria — Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a class="web-link" href="https://www.facebook.com/labodegabrisbane/" target="_blank" rel="noopener" title="Facebook" aria-label="La Bodega Taqueria — Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/?api=1&query=La%20Bodega%20Taqueria%2053%20Lytton%20Road%2C%20East%20Brisbane%20QLD%204169" target="_blank" rel="noopener" title="Map" aria-label="La Bodega Taqueria — Map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
+      <div class="card-links"><a class="web-link" href="https://labodega.au/" target="_blank" rel="noopener" title="Website" aria-label="La Bodega Taqueria — Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a class="web-link" href="https://www.instagram.com/labodegabrisbane/" target="_blank" rel="noopener" title="Instagram" aria-label="La Bodega Taqueria — Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a class="web-link" href="https://www.facebook.com/labodegabrisbane/" target="_blank" rel="noopener" title="Facebook" aria-label="La Bodega Taqueria — Facebook"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/?api=1&query=La%20Bodega%20Taqueria%2053%20Lytton%20Road%2C%20East%20Brisbane%20QLD%204169" target="_blank" rel="noopener" title="Map" aria-label="La Bodega Taqueria — Map"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
     </div>
     <div class="card" style="animation-delay:0.6s">
       <div class="card-name">Little Black Pug</div>
@@ -1166,7 +1167,7 @@
       
       <div class="card-desc">Neighbourhood café with many vegan dishes clearly marked — vegan breakfast, pakoras, polenta porridge, risotto and corn fritters — and plant milks.</div>
       <div class="card-tags"><span class="tag">Café</span><span class="tag">Marked Vegan Dishes</span><span class="tag">Breakfast</span></div>
-      <div class="card-links"><a class="web-link" href="https://www.littleblackpug.com.au/" target="_blank" rel="noopener" title="Website" aria-label="Little Black Pug — Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a class="web-link" href="https://www.facebook.com/littleblackpugcafe/" target="_blank" rel="noopener" title="Facebook" aria-label="Little Black Pug — Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/?api=1&query=Little%20Black%20Pug%201297%20Logan%20Road%2C%20Mount%20Gravatt%20QLD%204122" target="_blank" rel="noopener" title="Map" aria-label="Little Black Pug — Map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
+      <div class="card-links"><a class="web-link" href="https://www.littleblackpug.com.au/" target="_blank" rel="noopener" title="Website" aria-label="Little Black Pug — Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a class="web-link" href="https://www.facebook.com/littleblackpugcafe/" target="_blank" rel="noopener" title="Facebook" aria-label="Little Black Pug — Facebook"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/?api=1&query=Little%20Black%20Pug%201297%20Logan%20Road%2C%20Mount%20Gravatt%20QLD%204122" target="_blank" rel="noopener" title="Map" aria-label="Little Black Pug — Map"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
     </div>
     <div class="card" style="animation-delay:0.64s">
       <div class="card-name">Little Clive Cafe</div>
@@ -1174,7 +1175,7 @@
       
       <div class="card-desc">Vietnamese-inspired café with vegan and vegan-optional dishes marked on the menu — banh mi, noodle salad, corn fritters, miso mushroom toast and mock duck laksa.</div>
       <div class="card-tags"><span class="tag">Vietnamese</span><span class="tag">Marked Vegan Dishes</span><span class="tag">Café</span></div>
-      <div class="card-links"><a class="web-link" href="http://www.littleclive.com.au/" target="_blank" rel="noopener" title="Website" aria-label="Little Clive Cafe — Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a class="web-link" href="https://www.instagram.com/littleclive/" target="_blank" rel="noopener" title="Instagram" aria-label="Little Clive Cafe — Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/?api=1&query=Little%20Clive%20Cafe%20461%20Ipswich%20Road%2C%20Annerley%20QLD%204103" target="_blank" rel="noopener" title="Map" aria-label="Little Clive Cafe — Map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
+      <div class="card-links"><a class="web-link" href="http://www.littleclive.com.au/" target="_blank" rel="noopener" title="Website" aria-label="Little Clive Cafe — Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a class="web-link" href="https://www.instagram.com/littleclive/" target="_blank" rel="noopener" title="Instagram" aria-label="Little Clive Cafe — Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/?api=1&query=Little%20Clive%20Cafe%20461%20Ipswich%20Road%2C%20Annerley%20QLD%204103" target="_blank" rel="noopener" title="Map" aria-label="Little Clive Cafe — Map"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
     </div>
     <div class="card" style="animation-delay:0.68s">
       <div class="card-name">Luckies Kitchen</div>
@@ -1182,7 +1183,7 @@
       
       <div class="card-desc">Colourful Cantonese-inspired kitchen with a dedicated vegan menu — spring rolls, popcorn cauliflower, eggplant chips, tofu bao and sweet & sour tofu — plus a vegan banquet on selected nights.</div>
       <div class="card-tags"><span class="tag">Cantonese</span><span class="tag">Vegan Menu</span><span class="tag">Vegan Banquet</span></div>
-      <div class="card-links"><a class="web-link" href="https://luckies.kitchen/" target="_blank" rel="noopener" title="Website" aria-label="Luckies Kitchen — Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a class="web-link" href="https://www.instagram.com/luckieskitchen4171/" target="_blank" rel="noopener" title="Instagram" aria-label="Luckies Kitchen — Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a class="web-link" href="https://www.facebook.com/LuckiesKitchen4171/" target="_blank" rel="noopener" title="Facebook" aria-label="Luckies Kitchen — Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/?api=1&query=Luckies%20Kitchen%20210%20Oxford%20Street%2C%20Bulimba%20QLD%204171" target="_blank" rel="noopener" title="Map" aria-label="Luckies Kitchen — Map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
+      <div class="card-links"><a class="web-link" href="https://luckies.kitchen/" target="_blank" rel="noopener" title="Website" aria-label="Luckies Kitchen — Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a class="web-link" href="https://www.instagram.com/luckieskitchen4171/" target="_blank" rel="noopener" title="Instagram" aria-label="Luckies Kitchen — Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a class="web-link" href="https://www.facebook.com/LuckiesKitchen4171/" target="_blank" rel="noopener" title="Facebook" aria-label="Luckies Kitchen — Facebook"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/?api=1&query=Luckies%20Kitchen%20210%20Oxford%20Street%2C%20Bulimba%20QLD%204171" target="_blank" rel="noopener" title="Map" aria-label="Luckies Kitchen — Map"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
     </div>
     <div class="card" style="animation-delay:0.72s">
       <div class="card-name">Ma Pa Me</div>
@@ -1190,7 +1191,7 @@
       
       <div class="card-desc">Southeast Asian restaurant with a separate vegan menu — curries, stir fries and share plates — and a vegan banquet for sharing.</div>
       <div class="card-tags"><span class="tag">Southeast Asian</span><span class="tag">Vegan Menu</span><span class="tag">Vegan Banquet</span></div>
-      <div class="card-links"><a class="web-link" href="https://www.mapame.com.au" target="_blank" rel="noopener" title="Website" aria-label="Ma Pa Me — Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a class="web-link" href="https://www.instagram.com/ma.pa.me" target="_blank" rel="noopener" title="Instagram" aria-label="Ma Pa Me — Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a class="web-link" href="https://www.facebook.com/MaPaMe.SouthBank" target="_blank" rel="noopener" title="Facebook" aria-label="Ma Pa Me — Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/Shop+6C+Little+Stanley+Street+South+Bank+QLD+4101" target="_blank" rel="noopener" title="Map" aria-label="Ma Pa Me — Map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
+      <div class="card-links"><a class="web-link" href="https://www.mapame.com.au" target="_blank" rel="noopener" title="Website" aria-label="Ma Pa Me — Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a class="web-link" href="https://www.instagram.com/ma.pa.me" target="_blank" rel="noopener" title="Instagram" aria-label="Ma Pa Me — Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a class="web-link" href="https://www.facebook.com/MaPaMe.SouthBank" target="_blank" rel="noopener" title="Facebook" aria-label="Ma Pa Me — Facebook"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/Shop+6C+Little+Stanley+Street+South+Bank+QLD+4101" target="_blank" rel="noopener" title="Map" aria-label="Ma Pa Me — Map"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
     </div>
     <div class="card" style="animation-delay:0.76s">
       <div class="card-name">NAÏM</div>
@@ -1198,7 +1199,7 @@
       
       <div class="card-desc">Modern Middle Eastern and Mediterranean dishes — hummus, carrot falafel, platters and brunch — with plant-based options on a mixed menu.</div>
       <div class="card-tags"><span class="tag">Middle Eastern</span><span class="tag">Mediterranean</span><span class="tag">Brunch</span></div>
-      <div class="card-links"><a class="web-link" href="https://www.naimrestaurant.com.au" target="_blank" rel="noopener" title="Website" aria-label="NAÏM — Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a class="web-link" href="https://www.instagram.com/naimrestaurant" target="_blank" rel="noopener" title="Instagram" aria-label="NAÏM — Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a class="web-link" href="https://www.facebook.com/naimrestaurant" target="_blank" rel="noopener" title="Facebook" aria-label="NAÏM — Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/14+Collingwood+Street+Paddington+QLD+4064" target="_blank" rel="noopener" title="Map" aria-label="NAÏM — Map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
+      <div class="card-links"><a class="web-link" href="https://www.naimrestaurant.com.au" target="_blank" rel="noopener" title="Website" aria-label="NAÏM — Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a class="web-link" href="https://www.instagram.com/naimrestaurant" target="_blank" rel="noopener" title="Instagram" aria-label="NAÏM — Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a class="web-link" href="https://www.facebook.com/naimrestaurant" target="_blank" rel="noopener" title="Facebook" aria-label="NAÏM — Facebook"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/14+Collingwood+Street+Paddington+QLD+4064" target="_blank" rel="noopener" title="Map" aria-label="NAÏM — Map"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
     </div>
     <div class="card" style="animation-delay:0.8s">
       <div class="card-name">Netherworld</div>
@@ -1206,7 +1207,7 @@
       
       <div class="card-desc">Retro arcade bar with excellent vegan options — loaded fries, burgers, and wings alongside craft beers and pinball machines.</div>
       <div class="card-tags"><span class="tag">Bar</span><span class="tag">Arcade</span><span class="tag">Burgers</span></div>
-      <div class="card-links"><a class="web-link" href="https://netherworldarcade.com" target="_blank" rel="noopener" title="Website" aria-label="Netherworld — Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a class="web-link" href="https://instagram.com/netherworldarcade" target="_blank" rel="noopener" title="Instagram" aria-label="Netherworld — Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a class="web-link" href="https://facebook.com/netherworldarcade" target="_blank" rel="noopener" title="Facebook" aria-label="Netherworld — Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/186+Brunswick+Street+Fortitude+Valley+QLD+4006" target="_blank" rel="noopener" title="Map" aria-label="Netherworld — Map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
+      <div class="card-links"><a class="web-link" href="https://netherworldarcade.com" target="_blank" rel="noopener" title="Website" aria-label="Netherworld — Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a class="web-link" href="https://instagram.com/netherworldarcade" target="_blank" rel="noopener" title="Instagram" aria-label="Netherworld — Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a class="web-link" href="https://facebook.com/netherworldarcade" target="_blank" rel="noopener" title="Facebook" aria-label="Netherworld — Facebook"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/186+Brunswick+Street+Fortitude+Valley+QLD+4006" target="_blank" rel="noopener" title="Map" aria-label="Netherworld — Map"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
     </div>
     <div class="card" style="animation-delay:0.84s">
       <div class="card-name">Old Monk Modern Indian</div>
@@ -1214,7 +1215,7 @@
       
       <div class="card-desc">Modern Indian restaurant with plenty of dishes marked vegan (VG) — malai kofta, tikka masala, chana masala — and a vegan brownie for dessert.</div>
       <div class="card-tags"><span class="tag">Indian</span><span class="tag">Marked Vegan Dishes</span><span class="tag">Vegan Dessert</span></div>
-      <div class="card-links"><a class="web-link" href="https://www.oldmonkbne.com/" target="_blank" rel="noopener" title="Website" aria-label="Old Monk Modern Indian — Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a class="web-link" href="https://www.instagram.com/oldmonkbne/" target="_blank" rel="noopener" title="Instagram" aria-label="Old Monk Modern Indian — Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a class="web-link" href="https://www.facebook.com/oldmonkbne/" target="_blank" rel="noopener" title="Facebook" aria-label="Old Monk Modern Indian — Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/?api=1&query=Old%20Monk%20Modern%20Indian%20151%20Baroona%20Road%2C%20Paddington%20QLD%204064" target="_blank" rel="noopener" title="Map" aria-label="Old Monk Modern Indian — Map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
+      <div class="card-links"><a class="web-link" href="https://www.oldmonkbne.com/" target="_blank" rel="noopener" title="Website" aria-label="Old Monk Modern Indian — Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a class="web-link" href="https://www.instagram.com/oldmonkbne/" target="_blank" rel="noopener" title="Instagram" aria-label="Old Monk Modern Indian — Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a class="web-link" href="https://www.facebook.com/oldmonkbne/" target="_blank" rel="noopener" title="Facebook" aria-label="Old Monk Modern Indian — Facebook"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/?api=1&query=Old%20Monk%20Modern%20Indian%20151%20Baroona%20Road%2C%20Paddington%20QLD%204064" target="_blank" rel="noopener" title="Map" aria-label="Old Monk Modern Indian — Map"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
     </div>
     <div class="card" style="animation-delay:0.88s">
       <div class="card-name">Otto Ristorante</div>
@@ -1222,7 +1223,7 @@
       
       <div class="card-desc">Upscale riverfront Italian restaurant with a separate vegan menu across starters, mains and dessert.</div>
       <div class="card-tags"><span class="tag">Italian</span><span class="tag">Vegan Menu</span><span class="tag">Fine Dining</span></div>
-      <div class="card-links"><a class="web-link" href="https://ottoristorante.com.au/brisbane/" target="_blank" rel="noopener" title="Website" aria-label="Otto Ristorante — Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a class="web-link" href="https://www.facebook.com/ottoristorantebrisbane/" target="_blank" rel="noopener" title="Facebook" aria-label="Otto Ristorante — Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/?api=1&query=Otto%20Ristorante%20OTTO%20Ristorante%2C%20River%20Quay%2C%20Sidon%20Street%2C%20South%20Bank%20QLD%204101" target="_blank" rel="noopener" title="Map" aria-label="Otto Ristorante — Map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
+      <div class="card-links"><a class="web-link" href="https://ottoristorante.com.au/brisbane/" target="_blank" rel="noopener" title="Website" aria-label="Otto Ristorante — Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a class="web-link" href="https://www.facebook.com/ottoristorantebrisbane/" target="_blank" rel="noopener" title="Facebook" aria-label="Otto Ristorante — Facebook"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/?api=1&query=Otto%20Ristorante%20OTTO%20Ristorante%2C%20River%20Quay%2C%20Sidon%20Street%2C%20South%20Bank%20QLD%204101" target="_blank" rel="noopener" title="Map" aria-label="Otto Ristorante — Map"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
     </div>
     <div class="card" style="animation-delay:0.92s">
       <div class="card-name">Pancha Cafe</div>
@@ -1230,7 +1231,7 @@
       
       <div class="card-desc">Family-run café serving modern Australian breakfast and lunch with produce from its own Southern Downs farm — vegan dishes are clearly marked, from avocado toast, flaxseed pancakes and the Veggie Delight to truffle miso pasta and buddha bowls, plus vegan sweet treats and plant milks. It added meat to the menu in 2023, having been vegetarian before.</div>
       <div class="card-tags"><span class="tag">Café</span><span class="tag">Marked Vegan Dishes</span><span class="tag">Breakfast</span></div>
-      <div class="card-links"><a class="web-link" href="https://panchahamilton.square.site" target="_blank" rel="noopener" title="Website" aria-label="Pancha Cafe — Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a class="web-link" href="https://www.instagram.com/panchacafe" target="_blank" rel="noopener" title="Instagram" aria-label="Pancha Cafe — Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/?api=1&query=Pancha%20Cafe%206%2F33%20Racecourse%20Road%2C%20Hamilton%20QLD%204007" target="_blank" rel="noopener" title="Map" aria-label="Pancha Cafe — Map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
+      <div class="card-links"><a class="web-link" href="https://panchahamilton.square.site" target="_blank" rel="noopener" title="Website" aria-label="Pancha Cafe — Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a class="web-link" href="https://www.instagram.com/panchacafe" target="_blank" rel="noopener" title="Instagram" aria-label="Pancha Cafe — Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/?api=1&query=Pancha%20Cafe%206%2F33%20Racecourse%20Road%2C%20Hamilton%20QLD%204007" target="_blank" rel="noopener" title="Map" aria-label="Pancha Cafe — Map"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
     </div>
     <div class="card" style="animation-delay:0.96s">
       <div class="card-name">Phat Boy</div>
@@ -1238,7 +1239,7 @@
       
       <div class="card-desc">Contemporary Thai restaurant on George Street with a separate vegan menu — pad thai and pad see ew with tofu, mi krob, san choy bao and stir-fries.</div>
       <div class="card-tags"><span class="tag">Thai</span><span class="tag">Vegan Menu</span><span class="tag">Contemporary</span></div>
-      <div class="card-links"><a class="web-link" href="https://www.phatboybrisbane.com.au" target="_blank" rel="noopener" title="Website" aria-label="Phat Boy — Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a class="web-link" href="https://www.instagram.com/phatboybrisbane" target="_blank" rel="noopener" title="Instagram" aria-label="Phat Boy — Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a class="web-link" href="https://www.facebook.com/PhatBoyBrisbane" target="_blank" rel="noopener" title="Facebook" aria-label="Phat Boy — Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/Level+2+Brisbane+Quarter+300+George+Street+Brisbane+QLD+4000" target="_blank" rel="noopener" title="Map" aria-label="Phat Boy — Map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
+      <div class="card-links"><a class="web-link" href="https://www.phatboybrisbane.com.au" target="_blank" rel="noopener" title="Website" aria-label="Phat Boy — Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a class="web-link" href="https://www.instagram.com/phatboybrisbane" target="_blank" rel="noopener" title="Instagram" aria-label="Phat Boy — Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a class="web-link" href="https://www.facebook.com/PhatBoyBrisbane" target="_blank" rel="noopener" title="Facebook" aria-label="Phat Boy — Facebook"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/Level+2+Brisbane+Quarter+300+George+Street+Brisbane+QLD+4000" target="_blank" rel="noopener" title="Map" aria-label="Phat Boy — Map"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
     </div>
     <div class="card" style="animation-delay:1s">
       <div class="card-name">Rogue Bistro</div>
@@ -1246,7 +1247,7 @@
       
       <div class="card-desc">Fine-dining degustation restaurant with a separate vegan menu that changes monthly with the season.</div>
       <div class="card-tags"><span class="tag">Fine Dining</span><span class="tag">Vegan Menu</span><span class="tag">Seasonal Menu</span></div>
-      <div class="card-links"><a class="web-link" href="https://www.roguebistro.com/" target="_blank" rel="noopener" title="Website" aria-label="Rogue Bistro — Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a class="web-link" href="https://www.instagram.com/roguebistro/" target="_blank" rel="noopener" title="Instagram" aria-label="Rogue Bistro — Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/?api=1&query=Rogue%20Bistro%2014%20Austin%20Street%2C%20Newstead%20QLD%204006" target="_blank" rel="noopener" title="Map" aria-label="Rogue Bistro — Map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
+      <div class="card-links"><a class="web-link" href="https://www.roguebistro.com/" target="_blank" rel="noopener" title="Website" aria-label="Rogue Bistro — Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a class="web-link" href="https://www.instagram.com/roguebistro/" target="_blank" rel="noopener" title="Instagram" aria-label="Rogue Bistro — Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/?api=1&query=Rogue%20Bistro%2014%20Austin%20Street%2C%20Newstead%20QLD%204006" target="_blank" rel="noopener" title="Map" aria-label="Rogue Bistro — Map"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
     </div>
     <div class="card" style="animation-delay:1.04s">
       <div class="card-name">SEN Legend</div>
@@ -1254,7 +1255,7 @@
       
       <div class="card-desc">Modern Vietnamese restaurant with a separate vegan menu — pho, hot and sour noodle soup, lettuce cups, duck pancakes, netted spring rolls and a vegan fish platter.</div>
       <div class="card-tags"><span class="tag">Vietnamese</span><span class="tag">Vegan Menu</span><span class="tag">Fusion</span></div>
-      <div class="card-links"><a class="web-link" href="https://www.instagram.com/sen_legend_restaurant/" target="_blank" rel="noopener" title="Instagram" aria-label="SEN Legend — Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a class="web-link" href="https://www.facebook.com/senlegendrestaurant/" target="_blank" rel="noopener" title="Facebook" aria-label="SEN Legend — Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/?api=1&query=SEN%20Legend%2045%20Wellington%20Road%2C%20East%20Brisbane%20QLD%204169" target="_blank" rel="noopener" title="Map" aria-label="SEN Legend — Map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
+      <div class="card-links"><a class="web-link" href="https://www.instagram.com/sen_legend_restaurant/" target="_blank" rel="noopener" title="Instagram" aria-label="SEN Legend — Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a class="web-link" href="https://www.facebook.com/senlegendrestaurant/" target="_blank" rel="noopener" title="Facebook" aria-label="SEN Legend — Facebook"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/?api=1&query=SEN%20Legend%2045%20Wellington%20Road%2C%20East%20Brisbane%20QLD%204169" target="_blank" rel="noopener" title="Map" aria-label="SEN Legend — Map"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
     </div>
     <div class="card" style="animation-delay:1.08s">
       <div class="card-name">Sinjeon K-Street Food</div>
@@ -1262,7 +1263,7 @@
       
       <div class="card-desc">Korean street-food chain with a vegan menu across its stores — vegan set meal, tteokbokki, tofu kimbap, dumplings, bibimbap and japchae. The kimchi contains fish sauce.</div>
       <div class="card-tags"><span class="tag">Korean</span><span class="tag">Vegan Menu</span><span class="tag">Street Food</span></div>
-      <div class="card-links"><a class="web-link" href="https://www.google.com/maps/search/?api=1&query=Sinjeon%20K-Street%20Food%20158%20Adelaide%20Street%2C%20Brisbane%20City%20QLD%204000" target="_blank" rel="noopener" title="Map" aria-label="Sinjeon K-Street Food — Map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
+      <div class="card-links"><a class="web-link" href="https://www.google.com/maps/search/?api=1&query=Sinjeon%20K-Street%20Food%20158%20Adelaide%20Street%2C%20Brisbane%20City%20QLD%204000" target="_blank" rel="noopener" title="Map" aria-label="Sinjeon K-Street Food — Map"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
     </div>
     <div class="card" style="animation-delay:1.12s">
       <div class="card-name">Sunshine</div>
@@ -1270,7 +1271,7 @@
       
       <div class="card-desc">Pay-by-weight Mediterranean eatery on James Street with plenty of vegan dishes — stuffed tomatoes, bean salads, spinach rice and more. It also serves some meat.</div>
       <div class="card-tags"><span class="tag">Mediterranean</span><span class="tag">Marked Vegan Dishes</span><span class="tag">Pay by Weight</span></div>
-      <div class="card-links"><a class="web-link" href="https://www.st-albans.com.au/venues/sunshine" target="_blank" rel="noopener" title="Website" aria-label="Sunshine — Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/?api=1&query=Sunshine%2039%20James%20Street%2C%20Fortitude%20Valley%20QLD%204006" target="_blank" rel="noopener" title="Map" aria-label="Sunshine — Map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
+      <div class="card-links"><a class="web-link" href="https://www.st-albans.com.au/venues/sunshine" target="_blank" rel="noopener" title="Website" aria-label="Sunshine — Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/?api=1&query=Sunshine%2039%20James%20Street%2C%20Fortitude%20Valley%20QLD%204006" target="_blank" rel="noopener" title="Map" aria-label="Sunshine — Map"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
     </div>
     <div class="card" style="animation-delay:1.16s">
       <div class="card-name">Sweet & Green</div>
@@ -1278,7 +1279,7 @@
       
       <div class="card-desc">A French vegan patisserie known for its croissants, pastries, cookies, and savoury focaccia and pizza slices.</div>
       <div class="card-tags"><span class="tag">French</span><span class="tag">Bakery</span><span class="tag">Pastries</span></div>
-      <div class="card-links"><a class="web-link" href="https://www.instagram.com/sweetandgreenpatisserie" target="_blank" rel="noopener" title="Instagram" aria-label="Sweet & Green — Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a class="web-link" href="https://www.facebook.com/sweetandgreenpatisserie/" target="_blank" rel="noopener" title="Facebook" aria-label="Sweet & Green — Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a></div>
+      <div class="card-links"><a class="web-link" href="https://www.instagram.com/sweetandgreenpatisserie" target="_blank" rel="noopener" title="Instagram" aria-label="Sweet & Green — Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a class="web-link" href="https://www.facebook.com/sweetandgreenpatisserie/" target="_blank" rel="noopener" title="Facebook" aria-label="Sweet & Green — Facebook"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a></div>
     </div>
     <div class="card" style="animation-delay:1.2s">
       <div class="card-name">Tea Master</div>
@@ -1286,7 +1287,7 @@
       
       <div class="card-desc">One of Brisbane's original vegetarian restaurants, serving Taiwanese-style bento boxes, stir-fries, noodles, hot pots, and bubble tea.</div>
       <div class="card-tags"><span class="tag">Taiwanese</span><span class="tag">Vegetarian</span><span class="tag">Bubble Tea</span></div>
-      <div class="card-links"><a class="web-link" href="https://instagram.com/tea_master_vegetarian_cafe" target="_blank" rel="noopener" title="Instagram" aria-label="Tea Master — Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a class="web-link" href="https://www.facebook.com/TeaMasterVegetarianCafeRestaurant/" target="_blank" rel="noopener" title="Facebook" aria-label="Tea Master — Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/115+Wickham+Street+Shop+8+Fortitude+Valley+QLD+4006" target="_blank" rel="noopener" title="Map" aria-label="Tea Master — Map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
+      <div class="card-links"><a class="web-link" href="https://instagram.com/tea_master_vegetarian_cafe" target="_blank" rel="noopener" title="Instagram" aria-label="Tea Master — Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a class="web-link" href="https://www.facebook.com/TeaMasterVegetarianCafeRestaurant/" target="_blank" rel="noopener" title="Facebook" aria-label="Tea Master — Facebook"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/115+Wickham+Street+Shop+8+Fortitude+Valley+QLD+4006" target="_blank" rel="noopener" title="Map" aria-label="Tea Master — Map"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
     </div>
     <div class="card" style="animation-delay:1.24s">
       <div class="card-name">Thai Patio</div>
@@ -1294,7 +1295,7 @@
       
       <div class="card-desc">Small local Thai restaurant with a complete separate vegan menu — vegan duck curry, stir-fries, satay skewers and house-made seitan. Ask for no egg and no fish or oyster sauce.</div>
       <div class="card-tags"><span class="tag">Thai</span><span class="tag">Vegan Menu</span><span class="tag">Mock Meat</span></div>
-      <div class="card-links"><a class="web-link" href="https://www.facebook.com/profile.php?id=100087530782581" target="_blank" rel="noopener" title="Facebook" aria-label="Thai Patio — Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/?api=1&query=Thai%20Patio%201300%20Samford%20Road%2C%20Ferny%20Grove%20QLD%204055" target="_blank" rel="noopener" title="Map" aria-label="Thai Patio — Map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
+      <div class="card-links"><a class="web-link" href="https://www.facebook.com/profile.php?id=100087530782581" target="_blank" rel="noopener" title="Facebook" aria-label="Thai Patio — Facebook"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/?api=1&query=Thai%20Patio%201300%20Samford%20Road%2C%20Ferny%20Grove%20QLD%204055" target="_blank" rel="noopener" title="Map" aria-label="Thai Patio — Map"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
     </div>
     <div class="card" style="animation-delay:1.28s">
       <div class="card-name">Thai Redcliffe Restaurant</div>
@@ -1302,7 +1303,7 @@
       
       <div class="card-desc">Thai restaurant with a dedicated vegan section on the menu — entrées, salads, stir-fries, curries and mock-meat dishes.</div>
       <div class="card-tags"><span class="tag">Thai</span><span class="tag">Vegan Menu</span><span class="tag">Mock Meat</span></div>
-      <div class="card-links"><a class="web-link" href="https://www.thairedcliffe.com.au/" target="_blank" rel="noopener" title="Website" aria-label="Thai Redcliffe Restaurant — Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a class="web-link" href="https://www.instagram.com/thairedcliffe/" target="_blank" rel="noopener" title="Instagram" aria-label="Thai Redcliffe Restaurant — Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a class="web-link" href="https://www.facebook.com/Thairedcliffe/" target="_blank" rel="noopener" title="Facebook" aria-label="Thai Redcliffe Restaurant — Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/?api=1&query=Thai%20Redcliffe%20Restaurant%20141%20Sutton%20Street%2C%20Redcliffe%20QLD%204020" target="_blank" rel="noopener" title="Map" aria-label="Thai Redcliffe Restaurant — Map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
+      <div class="card-links"><a class="web-link" href="https://www.thairedcliffe.com.au/" target="_blank" rel="noopener" title="Website" aria-label="Thai Redcliffe Restaurant — Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a class="web-link" href="https://www.instagram.com/thairedcliffe/" target="_blank" rel="noopener" title="Instagram" aria-label="Thai Redcliffe Restaurant — Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a class="web-link" href="https://www.facebook.com/Thairedcliffe/" target="_blank" rel="noopener" title="Facebook" aria-label="Thai Redcliffe Restaurant — Facebook"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/?api=1&query=Thai%20Redcliffe%20Restaurant%20141%20Sutton%20Street%2C%20Redcliffe%20QLD%204020" target="_blank" rel="noopener" title="Map" aria-label="Thai Redcliffe Restaurant — Map"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
     </div>
     <div class="card" style="animation-delay:1.32s">
       <div class="card-name">The Burrow</div>
@@ -1310,7 +1311,7 @@
       
       <div class="card-desc">Pizza, burgers and beer in a wonky old house, with vegan cheese and clearly marked vegan pizzas, burger and nachos.</div>
       <div class="card-tags"><span class="tag">Pizza</span><span class="tag">Vegan Cheese</span><span class="tag">Pub</span></div>
-      <div class="card-links"><a class="web-link" href="https://www.theburrowwestend.com.au/" target="_blank" rel="noopener" title="Website" aria-label="The Burrow — Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a class="web-link" href="https://www.instagram.com/theburrowwestend/" target="_blank" rel="noopener" title="Instagram" aria-label="The Burrow — Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a class="web-link" href="https://www.facebook.com/theburrowwestend/" target="_blank" rel="noopener" title="Facebook" aria-label="The Burrow — Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/?api=1&query=The%20Burrow%2052%20Russell%20Street%2C%20West%20End%20QLD%204101" target="_blank" rel="noopener" title="Map" aria-label="The Burrow — Map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
+      <div class="card-links"><a class="web-link" href="https://www.theburrowwestend.com.au/" target="_blank" rel="noopener" title="Website" aria-label="The Burrow — Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a class="web-link" href="https://www.instagram.com/theburrowwestend/" target="_blank" rel="noopener" title="Instagram" aria-label="The Burrow — Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a class="web-link" href="https://www.facebook.com/theburrowwestend/" target="_blank" rel="noopener" title="Facebook" aria-label="The Burrow — Facebook"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/?api=1&query=The%20Burrow%2052%20Russell%20Street%2C%20West%20End%20QLD%204101" target="_blank" rel="noopener" title="Map" aria-label="The Burrow — Map"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
     </div>
     <div class="card" style="animation-delay:1.36s">
       <div class="card-name">The Lodge</div>
@@ -1318,7 +1319,7 @@
       <div class="card-closed-badge">Closed</div>
       <div class="card-desc">It was a dog-friendly neighbourhood café on Waterworks Road in The Gap, with an eclectic breakfast and lunch menu made from locally sourced ingredients and a range of vegan, gluten-free and vegetarian dishes — including vegan French toast. It has closed permanently.</div>
       <div class="card-tags"><span class="tag">Café</span><span class="tag">Breakfast</span><span class="tag">Vegan Options</span></div>
-      <div class="card-links"><a class="web-link" href="https://www.instagram.com/thelodgecafe" target="_blank" rel="noopener" title="Instagram" aria-label="The Lodge — Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a class="web-link" href="https://www.facebook.com/p/The-Lodge-100058739604862/" target="_blank" rel="noopener" title="Facebook" aria-label="The Lodge — Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a></div>
+      <div class="card-links"><a class="web-link" href="https://www.instagram.com/thelodgecafe" target="_blank" rel="noopener" title="Instagram" aria-label="The Lodge — Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a class="web-link" href="https://www.facebook.com/p/The-Lodge-100058739604862/" target="_blank" rel="noopener" title="Facebook" aria-label="The Lodge — Facebook"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a></div>
     </div>
     <div class="card" style="animation-delay:1.4000000000000001s">
       <div class="card-name">The Rustic Olive</div>
@@ -1326,7 +1327,7 @@
       
       <div class="card-desc">Italian restaurant with a separate vegan menu — focaccia, pizzas, pastas and salads. Ask for the vegan menu when you sit down.</div>
       <div class="card-tags"><span class="tag">Italian</span><span class="tag">Vegan Menu</span><span class="tag">Pizza</span></div>
-      <div class="card-links"><a class="web-link" href="https://therusticolive.com/" target="_blank" rel="noopener" title="Website" aria-label="The Rustic Olive — Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a class="web-link" href="https://www.instagram.com/the_rustic_olive/" target="_blank" rel="noopener" title="Instagram" aria-label="The Rustic Olive — Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a class="web-link" href="https://www.facebook.com/therusticolive/" target="_blank" rel="noopener" title="Facebook" aria-label="The Rustic Olive — Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/?api=1&query=The%20Rustic%20Olive%2075%20Redcliffe%20Parade%2C%20Redcliffe%20QLD%204020" target="_blank" rel="noopener" title="Map" aria-label="The Rustic Olive — Map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
+      <div class="card-links"><a class="web-link" href="https://therusticolive.com/" target="_blank" rel="noopener" title="Website" aria-label="The Rustic Olive — Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a class="web-link" href="https://www.instagram.com/the_rustic_olive/" target="_blank" rel="noopener" title="Instagram" aria-label="The Rustic Olive — Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a class="web-link" href="https://www.facebook.com/therusticolive/" target="_blank" rel="noopener" title="Facebook" aria-label="The Rustic Olive — Facebook"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/?api=1&query=The%20Rustic%20Olive%2075%20Redcliffe%20Parade%2C%20Redcliffe%20QLD%204020" target="_blank" rel="noopener" title="Map" aria-label="The Rustic Olive — Map"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
     </div>
     <div class="card" style="animation-delay:1.44s">
       <div class="card-name">To Be Thai</div>
@@ -1334,7 +1335,7 @@
       
       <div class="card-desc">Family-run Thai restaurant with a vegan special menu — 2 entrées and 9 mains, with plant-based "chicken" and "duck".</div>
       <div class="card-tags"><span class="tag">Thai</span><span class="tag">Vegan Menu</span><span class="tag">Family-Run</span></div>
-      <div class="card-links"><a class="web-link" href="https://2bthai.com.au/" target="_blank" rel="noopener" title="Website" aria-label="To Be Thai — Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a class="web-link" href="https://www.instagram.com/tobethai.2bthai.newfarm/" target="_blank" rel="noopener" title="Instagram" aria-label="To Be Thai — Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a class="web-link" href="https://www.facebook.com/tobethainewfarm/" target="_blank" rel="noopener" title="Facebook" aria-label="To Be Thai — Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/?api=1&query=To%20Be%20Thai%2092%20Merthyr%20Road%2C%20New%20Farm%20QLD%204005" target="_blank" rel="noopener" title="Map" aria-label="To Be Thai — Map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
+      <div class="card-links"><a class="web-link" href="https://2bthai.com.au/" target="_blank" rel="noopener" title="Website" aria-label="To Be Thai — Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a class="web-link" href="https://www.instagram.com/tobethai.2bthai.newfarm/" target="_blank" rel="noopener" title="Instagram" aria-label="To Be Thai — Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a class="web-link" href="https://www.facebook.com/tobethainewfarm/" target="_blank" rel="noopener" title="Facebook" aria-label="To Be Thai — Facebook"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/?api=1&query=To%20Be%20Thai%2092%20Merthyr%20Road%2C%20New%20Farm%20QLD%204005" target="_blank" rel="noopener" title="Map" aria-label="To Be Thai — Map"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
     </div>
     <div class="card" style="animation-delay:1.48s">
       <div class="card-name">Vegan Thai-riffic</div>
@@ -1342,7 +1343,7 @@
       
       <div class="card-desc">Vegan versions of Thai favourites — pad thai, curries, laksa, and satay sticks — for dine-in, takeaway, or delivery.</div>
       <div class="card-tags"><span class="tag">Thai</span><span class="tag">Vegan Versions</span><span class="tag">Takeaway</span></div>
-      <div class="card-links"><a class="web-link" href="https://www.veganthairiffic.com.au" target="_blank" rel="noopener" title="Website" aria-label="Vegan Thai-riffic — Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a class="web-link" href="https://www.facebook.com/veganthairiffic" target="_blank" rel="noopener" title="Facebook" aria-label="Vegan Thai-riffic — Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/1650+Anzac+Avenue+North+Lakes+QLD+4509" target="_blank" rel="noopener" title="Map" aria-label="Vegan Thai-riffic — Map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
+      <div class="card-links"><a class="web-link" href="https://www.veganthairiffic.com.au" target="_blank" rel="noopener" title="Website" aria-label="Vegan Thai-riffic — Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a class="web-link" href="https://www.facebook.com/veganthairiffic" target="_blank" rel="noopener" title="Facebook" aria-label="Vegan Thai-riffic — Facebook"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/1650+Anzac+Avenue+North+Lakes+QLD+4509" target="_blank" rel="noopener" title="Map" aria-label="Vegan Thai-riffic — Map"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
     </div>
     <div class="card" style="animation-delay:1.52s">
       <div class="card-name">Vegeme</div>
@@ -1350,7 +1351,7 @@
       
       <div class="card-desc">Asian-inspired vegetarian dishes — laksa, bibimbap, dumplings and more — with many options marked vegan, for dine-in or takeaway.</div>
       <div class="card-tags"><span class="tag">Vegetarian</span><span class="tag">Asian</span><span class="tag">Takeaway</span></div>
-      <div class="card-links"><a class="web-link" href="https://www.instagram.com/vege_me" target="_blank" rel="noopener" title="Instagram" aria-label="Vegeme — Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a class="web-link" href="https://www.facebook.com/VegeMe" target="_blank" rel="noopener" title="Facebook" aria-label="Vegeme — Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/Shop+9+220+Melbourne+Street+South+Brisbane+QLD+4101" target="_blank" rel="noopener" title="Map" aria-label="Vegeme — Map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
+      <div class="card-links"><a class="web-link" href="https://www.instagram.com/vege_me" target="_blank" rel="noopener" title="Instagram" aria-label="Vegeme — Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a><a class="web-link" href="https://www.facebook.com/VegeMe" target="_blank" rel="noopener" title="Facebook" aria-label="Vegeme — Facebook"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/Shop+9+220+Melbourne+Street+South+Brisbane+QLD+4101" target="_blank" rel="noopener" title="Map" aria-label="Vegeme — Map"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
     </div>
     <div class="card" style="animation-delay:1.56s">
       <div class="card-name">Vietfood Springwood</div>
@@ -1358,7 +1359,7 @@
       
       <div class="card-desc">Vietnamese restaurant with a whole menu page of vegan options — banh mi, rice paper rolls, noodle salads and pho with tofu, vegan duck and BBQ pork.</div>
       <div class="card-tags"><span class="tag">Vietnamese</span><span class="tag">Vegan Menu</span><span class="tag">Banh Mi</span></div>
-      <div class="card-links"><a class="web-link" href="https://vietfood-springwood.square.site/" target="_blank" rel="noopener" title="Website" aria-label="Vietfood Springwood — Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a class="web-link" href="https://www.facebook.com/vietfoodspringwood/" target="_blank" rel="noopener" title="Facebook" aria-label="Vietfood Springwood — Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/?api=1&query=Vietfood%20Springwood%203%20Dennis%20Road%2C%20Springwood%20QLD%204127" target="_blank" rel="noopener" title="Map" aria-label="Vietfood Springwood — Map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
+      <div class="card-links"><a class="web-link" href="https://vietfood-springwood.square.site/" target="_blank" rel="noopener" title="Website" aria-label="Vietfood Springwood — Website"><svg viewBox="2 3 44 43" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM10.5 11A1.5 1.5 0 0 0 9 12.5v15a1.5 1.5 0 0 0 1.5 1.5h27a1.5 1.5 0 0 0 1.5-1.5v-15a1.5 1.5 0 0 0-1.5-1.5zM20 34h8l1.5 5.5h4.75a1.75 1.75 0 0 1 0 3.5h-20.5a1.75 1.75 0 0 1 0-3.5h4.75z"/></svg></a><a class="web-link" href="https://www.facebook.com/vietfoodspringwood/" target="_blank" rel="noopener" title="Facebook" aria-label="Vietfood Springwood — Facebook"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a><a class="web-link" href="https://www.google.com/maps/search/?api=1&query=Vietfood%20Springwood%203%20Dennis%20Road%2C%20Springwood%20QLD%204127" target="_blank" rel="noopener" title="Map" aria-label="Vietfood Springwood — Map"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></a></div>
     </div><!-- /built --></div>
   </section>
 
@@ -1414,7 +1415,7 @@
     <div class="limited-card">
       <div class="limited-name">Himalayan Cafe</div>
       <div class="limited-badges"><span class="badge">Nepalese</span><span class="badge veg">Vegan dishes marked</span></div>
-      <div class="card-links"><a class="web-link" href="https://www.facebook.com/himalayancafenewfarm/" target="_blank" rel="noopener" title="Facebook" aria-label="Himalayan Cafe — Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a></div>
+      <div class="card-links"><a class="web-link" href="https://www.facebook.com/himalayancafenewfarm/" target="_blank" rel="noopener" title="Facebook" aria-label="Himalayan Cafe — Facebook"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a></div>
     </div>
     <div class="limited-card">
       <div class="limited-name">Mons Thai</div>
@@ -1449,7 +1450,7 @@
     <div class="limited-card">
       <div class="limited-name">Porkees Vietnamese Deli</div>
       <div class="limited-badges"><span class="badge">Vietnamese</span><span class="badge veg">Vegan dishes marked</span></div>
-      <div class="card-links"><a class="web-link" href="https://www.facebook.com/PorkeesVietnameseDeli/" target="_blank" rel="noopener" title="Facebook" aria-label="Porkees Vietnamese Deli — Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a></div>
+      <div class="card-links"><a class="web-link" href="https://www.facebook.com/PorkeesVietnameseDeli/" target="_blank" rel="noopener" title="Facebook" aria-label="Porkees Vietnamese Deli — Facebook"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a></div>
     </div>
     <div class="limited-card">
       <div class="limited-name">Putia Pure Food Kitchen</div>
@@ -1464,7 +1465,7 @@
     <div class="limited-card">
       <div class="limited-name">Snag &amp; Brown</div>
       <div class="limited-badges"><span class="badge">Café</span><span class="badge veg">Vegan dishes marked</span></div>
-      <div class="card-links"><a class="web-link" href="https://www.facebook.com/snagandbrownannerley/" target="_blank" rel="noopener" title="Facebook" aria-label="Snag &amp; Brown — Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a></div>
+      <div class="card-links"><a class="web-link" href="https://www.facebook.com/snagandbrownannerley/" target="_blank" rel="noopener" title="Facebook" aria-label="Snag &amp; Brown — Facebook"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg></a></div>
     </div>
     <div class="limited-card">
       <div class="limited-name">Southside</div>
@@ -1628,21 +1629,24 @@
       <a href="vegan-map.html" data-foot="vegan-map.html" style="--c:#6fd6e4"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><path class="a" d="M3 11l14-5 14 5 14-5v31l-14 5-14-5-14 5z"/><g class="late" style="--ly:-14px;--lsx:.8;--lsy:.8;transform-origin:50% 100%"><path class="b" d="M24 12a7 7 0 0 1 7 7c0 5-7 13-7 13s-7-8-7-13a7 7 0 0 1 7-7z"/><circle class="a" cx="24" cy="19" r="2.6"/></g></svg><span class="footer-nav-label">Vegan Map</span></a>
       <a href="vegan-finder.html" data-foot="vegan-finder.html" style="--c:#ffe04d"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><circle cx="20" cy="20" r="13" fill="none" stroke="currentColor" stroke-width="6"/><path d="M30.5 30.5L43 43" stroke="currentColor" stroke-width="7" stroke-linecap="round"/><path class="b late" style="transform-origin:0% 100%" d="M13 27c0-8 5-13 14-13 0 8-5 13-14 13z"/></svg><span class="footer-nav-label">Vegan Finder</span></a>
       <a href="hire-a-vegan.html" data-foot="hire-a-vegan.html" style="--c:#a98ff2"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><path d="M17 14v-3a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v3" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><rect class="a" x="4" y="14" width="40" height="28" rx="5"/><path class="b late" style="--lsy:1" d="M4 26h40v3H4z"/><g class="late" style="--ld:.2s"><rect class="a" x="19.5" y="22.5" width="9" height="9" rx="2.5"/><rect class="b" x="22" y="25" width="4" height="4" rx="1"/></g></svg><span class="footer-nav-label">Hire a Vegan</span></a>
+      <a href="vegan-uni.html" data-foot="vegan-uni.html" style="--c:#ffa04a"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><path class="a" d="M24 7L2 17.5 24 28l22-10.5z"/><path class="b" d="M11 23v8.5c0 4.4 5.8 8 13 8s13-3.6 13-8V23l-13 6.2z"/><g class="late" style="transform-origin:85% 40%"><path d="M41 19.5v11" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle class="a" cx="41" cy="33" r="3.2"/></g></svg><span class="footer-nav-label">Vegan Uni</span></a>
     </div>
     <div class="footer-animals">
       <span>🐄</span><span>🐖</span><span>🐔</span><span>🐑</span><span>🐇</span><span>🐟</span><span>🐝</span><span>🦐</span>
     </div>
-    <div class="footer-tagline" data-i18n="footer.tagline">A better world for the animals</div>
+    <div class="footer-tagline">A better world for the animals</div>
     <div class="footer-credit">
       <span>© 2026 Brisbane Vegan Guide</span>
       <span class="sep">|</span>
-      <a href="privacy.html" data-i18n="footer.privacy">Privacy Policy</a>
+      <a href="privacy.html">Privacy Policy</a>
       <span class="sep">|</span>
-      <a href="site-map.html" id="footerSiteMap">Site Map</a>
+      <a href="site-map.html">Site Map</a>
       <span class="sep">|</span>
-      <span id="footerVisits" style="display:none;">🐾 <span id="siteVisitCount">···</span> <span id="footerVisitsLabel">views</span></span>
+      <a href="brand-and-mascots.html">Brand &amp; Mascots</a>
+      <span class="sep">|</span>
+      <span id="footerVisits" style="display:none;">🐾 <span id="siteVisitCount">···</span> <span>views</span></span>
       <span class="sep" id="footerVisitsSep" style="display:none;">|</span>
-      <span><span data-i18n="footer.created">Created by</span> <a href="https://www.instagram.com/sencientista" target="_blank" rel="noopener">Julio Cesar Prava</a></span>
+      <span>Created by <a href="https://www.instagram.com/sencientista" target="_blank" rel="noopener">Julio Cesar Prava</a></span>
     </div>
   </footer>
   <!-- /site-footer -->
@@ -1662,7 +1666,7 @@ const venues = [
       pt: "Versões veganas de clássicos chineses — 'frango' ao mel, pães BBQ, 'porco' agridoce e arroz combinado, para comer no local ou levar."
     },
     tags: ["100% Vegan", "Chinese", "Takeaway", "Dinner", "Lunch", "Comfort Food"],
-    rating: 4.75, votes: 0, vegan: true,
+    rating: 4.75, votes: 0,
     url: "vegan-restaurant.html"
   },
   {
@@ -1677,7 +1681,7 @@ const venues = [
       pt: "Um café com cardápio vegano de inspiração indiana — açaí e smoothie bowls, panquecas veganas, curries e sucos frescos — e leite de vaca disponível a pedido para o café."
     },
     tags: ["99% Vegan", "Café", "Indian", "Brunch", "Gluten-Free", "Coffee"],
-    rating: 5, votes: 0, vegan: true,
+    rating: 5, votes: 0,
     url: "cardamom-pod.html"
   },
   {
@@ -1692,7 +1696,7 @@ const venues = [
       pt: "Uma rede de sucos em Brisbane com sucos frescos, smoothies, açaí e 'nice cream' bowls, toasties e wraps, tudo totalmente à base de plantas."
     },
     tags: ["100% Vegan", "Juice Bar", "Café", "Burgers", "Brunch", "Coffee"],
-    rating: 5, votes: 0, vegan: true,
+    rating: 5, votes: 0,
     url: "charlies-raw-squeeze.html"
   },
   {
@@ -1707,7 +1711,7 @@ const venues = [
       pt: "Cafeteria de cafés especiais que serve café da manhã e almoço o dia todo, além de smoothies e bolos personalizados — um espaço descontraído, com varanda, onde cães são bem-vindos."
     },
     tags: ["100% Vegan", "Café", "Brunch", "Burgers", "Desserts", "Coffee"],
-    rating: 4.68, votes: 0, vegan: true,
+    rating: 4.68, votes: 0,
     url: "dickis.html"
   },
   {
@@ -1722,7 +1726,7 @@ const venues = [
       pt: "Era um restaurante e bar à base de plantas descontraído, com 'costelinha' BBQ, 'frango' grelhado, hambúrgueres e burritos, além de cervejas artesanais e vinhos. Encerrou as atividades."
     },
     tags: ["100% Vegan", "Bar", "Dinner", "Burgers", "Comfort Food", "Takeaway"],
-    rating: 4.66, votes: 0, vegan: true, closed: true,
+    rating: 4.66, votes: 0, closed: true,
     url: "yavanna.html"
   },
   {
@@ -1737,7 +1741,7 @@ const venues = [
       pt: "Um destino vegano completo — bistrô, café, deli, bar de sucos, sorveteria e mercearia em um só lugar."
     },
     tags: ["100% Vegan", "Bistro", "Café", "Deli", "Ice Cream", "Groceries"],
-    rating: 4.64, votes: 0, vegan: true,
+    rating: 4.64, votes: 0,
     url: "the-green-edge.html"
   },
   {
@@ -1752,7 +1756,7 @@ const venues = [
       pt: "Sabores tailandeses veganos autênticos — curries, salteados e sopas com ervas frescas, especiarias e proteínas vegetais."
     },
     tags: ["100% Vegan", "Thai", "Lunch", "Dinner", "Asian", "Comfort Food"],
-    rating: 4.62, votes: 0, vegan: true,
+    rating: 4.62, votes: 0,
     url: "u-tong.html"
   },
   {
@@ -1767,7 +1771,7 @@ const venues = [
       pt: "Comida de rua mexicana à base de plantas — tacos, burritos, nachos e margaritas em um ambiente colorido e animado."
     },
     tags: ["100% Vegan", "Mexican", "Street Food", "Dinner", "Bar", "Gluten-Free"],
-    rating: 4.58, votes: 0, vegan: true,
+    rating: 4.58, votes: 0,
     url: "el-planta.html"
   },
   {
@@ -1782,7 +1786,7 @@ const venues = [
       pt: "Café vegano de dia, cozinha de inspiração tailandesa à noite — clássicos de brunch ao lado de curries, pratos de macarrão e 'tofish' & chips."
     },
     tags: ["99% Vegan", "Café", "Thai", "Brunch", "Gluten-Free", "Dinner"],
-    rating: 4.57, votes: 0, vegan: true,
+    rating: 4.57, votes: 0,
     url: "vega-cafe.html"
   },
   {
@@ -1797,7 +1801,7 @@ const venues = [
       pt: "Uma das primeiras padarias totalmente veganas de Brisbane — bolos personalizados, cupcakes, brownies, cookies e sausage rolls, com opções sem glúten."
     },
     tags: ["100% Vegan", "Bakery", "Cakes", "Desserts", "Gluten-Free", "Takeaway"],
-    rating: 4.55, votes: 0, vegan: true,
+    rating: 4.55, votes: 0,
     url: "veganyumm.html"
   },
   {
@@ -1812,7 +1816,7 @@ const venues = [
       pt: "Um trailer que serve hambúrgueres veganos e fritas recheadas em feiras e eventos de Brisbane, Gold Coast e Sunshine Coast, além de catering privado."
     },
     tags: ["100% Vegan", "Food Truck", "Burgers", "Street Food", "Comfort Food", "Takeaway"],
-    rating: 4.52, votes: 0, vegan: true,
+    rating: 4.52, votes: 0,
     url: "grassfed.html"
   },
   {
@@ -1827,7 +1831,7 @@ const venues = [
       pt: "Parte de uma rede vegana global que mistura pratos ocidentais, chineses e indianos — laksa, arroz frito e espaguete à bolonhesa, para comer no local ou levar."
     },
     tags: ["100% Vegan", "Fusion", "Budget-Friendly", "Chinese", "Takeaway", "Lunch"],
-    rating: 4.47, votes: 0, vegan: true,
+    rating: 4.47, votes: 0,
     url: "loving-hut.html"
   },
   {
@@ -1842,7 +1846,7 @@ const venues = [
       pt: "Restaurante 100% vegano com influências de várias cozinhas — curries, assados, saladas e sobremesas, do masala dosa à lasanha — escolhidos no balcão, de uma seleção de pratos quentes que muda a cada dia."
     },
     tags: ["100% Vegan", "Counter Service", "Multi-Cuisine", "Indian", "Gluten-Free", "Lunch"],
-    rating: 4.44, votes: 0, vegan: true,
+    rating: 4.44, votes: 0,
     url: "vegerama.html"
   },
   {
@@ -1857,7 +1861,7 @@ const venues = [
       pt: "Um dos primeiros bares de tapas veganos de Brisbane — servia porções pequenas como tábuas de queijo e patatas bravas, com coquetéis e vinhos. Encerrou as atividades."
     },
     tags: ["100% Vegan", "Tapas", "Bar", "Dinner", "Comfort Food", "Brunch"],
-    rating: 4.26, votes: 0, vegan: true, closed: true,
+    rating: 4.26, votes: 0, closed: true,
     url: "you-came-again.html"
   },
   {
@@ -1872,7 +1876,7 @@ const venues = [
       pt: "Pizza napolitana 100% à base de plantas, feita na hora em feiras e eventos itinerantes em Brisbane, na Gold Coast e na Sunshine Coast."
     },
     tags: ["100% Vegan", "Pizza", "Food Truck", "Street Food", "Takeaway", "Nut-Free"],
-    rating: 3.25, votes: 0, vegan: true,
+    rating: 3.25, votes: 0,
     url: "piante-pizza.html"
   },
   {
@@ -1887,7 +1891,7 @@ const venues = [
       pt: "Uma confeitaria de sobremesas veganas e sem glúten — fatias com base de biscoito, doces cremosos em camadas e doces de caramelo, feitos sob encomenda para cafés e revendedores. Sem loja física."
     },
     tags: ["100% Vegan", "Wholesale", "Gluten-Free", "Desserts", "Bakery", "Cakes"],
-    rating: 4, votes: 0, vegan: true,
+    rating: 4, votes: 0,
     url: "plant-baked.html"
   },
   {
@@ -1902,7 +1906,7 @@ const venues = [
       pt: "Fatias e doces veganos e sem glúten de comida integral, adoçados naturalmente, feitos sob encomenda para cafés e lojas de alimentos saudáveis. Sem loja física."
     },
     tags: ["100% Vegan", "Wholesale", "Gluten-Free", "Desserts", "Bakery"],
-    rating: 4, votes: 0, vegan: true,
+    rating: 4, votes: 0,
     url: "sweet-nectar.html"
   },
   {
@@ -1917,7 +1921,7 @@ const venues = [
       pt: "Loja vegana de bolos, cupcakes e cookies especializada em bolos personalizados para celebrações, feitos sob encomenda."
     },
     tags: ["100% Vegan", "Cakes", "Bakery", "Desserts", "Pastries", "Takeaway"],
-    rating: 4.21, votes: 0, vegan: true,
+    rating: 4.21, votes: 0,
     url: "pippas-pantry.html"
   },
   {
@@ -1932,7 +1936,7 @@ const venues = [
       pt: "Ramen bar vegano moderno — missô encorpado, tantanmen picante e especiais sazonais com macarrão caseiro e caldos marcantes."
     },
     tags: ["100% Vegan", "Ramen", "Japanese", "Dinner", "Lunch", "Bar"],
-    rating: 4.43, votes: 0, vegan: true,
+    rating: 4.43, votes: 0,
     url: "neon-ramen.html"
   },
   {
@@ -1947,7 +1951,7 @@ const venues = [
       pt: "Um bistrô-café de empreendimento social que emprega pessoas com deficiência — bagels, pizzas, hambúrgueres e donuts à base de plantas, com café e bebidas criativas."
     },
     tags: ["100% Vegan", "Bistro", "Café", "Burgers", "Desserts", "Coffee"],
-    rating: 4.7, votes: 0, vegan: true,
+    rating: 4.7, votes: 0,
     url: "archie-am-pm.html"
   },
   {
@@ -1962,7 +1966,7 @@ const venues = [
       pt: "Um restaurante totalmente vegano que mistura pratos asiáticos, como pad thai e okonomiyaki, com clássicos ocidentais como hambúrgueres e pizza."
     },
     tags: ["100% Vegan", "Asian", "Dinner", "Burgers", "Pizza", "Coffee"],
-    rating: 4.8, votes: 0, vegan: true,
+    rating: 4.8, votes: 0,
     url: "doko-demo-v.html"
   },
   {
@@ -1977,7 +1981,7 @@ const venues = [
       pt: "Um restaurante e bar 100% vegano com pratos de alimentos integrais — hambúrgueres de cogumelo, asinhas de couve-flor e arancini — além de coquetéis."
     },
     tags: ["100% Vegan", "Bar", "Dinner", "Lunch", "Gluten-Free", "Comfort Food"],
-    rating: 4.4, votes: 0, vegan: true,
+    rating: 4.4, votes: 0,
     url: "greenhouse-canteen.html"
   },
   {
@@ -1992,7 +1996,7 @@ const venues = [
       pt: "Um dos primeiros restaurantes japoneses totalmente à base de plantas da Gold Coast — cardápio estilo izakaya com sushi, ramen, gyoza e pratos de arroz."
     },
     tags: ["100% Vegan", "Japanese", "Dinner", "Lunch", "Gluten-Free", "Bar"],
-    rating: 4.8, votes: 0, vegan: true,
+    rating: 4.8, votes: 0,
     url: "izakaya-midori.html"
   },
   {
@@ -2007,7 +2011,7 @@ const venues = [
       pt: "Uma padaria 100% vegana que faz tudo do zero — rolinhos de canela, croissants, donuts, tortas salgadas e quiches."
     },
     tags: ["100% Vegan", "Bakery", "Pastries", "Gluten-Free", "Desserts", "Wholesale"],
-    rating: 4.6, votes: 0, vegan: true,
+    rating: 4.6, votes: 0,
     url: "made-with-love-bakery.html"
   },
   {
@@ -2022,7 +2026,7 @@ const venues = [
       pt: "Um café totalmente vegano com mercearia vegana e loja ecológica no mesmo espaço — cardápio que muda, com bagels, açaí bowls, curries, dahl, pizzas, nachos e hambúrgueres."
     },
     tags: ["100% Vegan", "Café", "Brunch", "Groceries", "Pizza", "Gluten-Free"],
-    rating: 5, votes: 0, vegan: true,
+    rating: 5, votes: 0,
     url: "nurcha.html"
   },
   {
@@ -2037,7 +2041,7 @@ const venues = [
       pt: "Uma pequena cozinha tailandesa totalmente vegana — salteados, curries e macarrões preparados sem alho nem cebola. Só aceita dinheiro, e é melhor ligar antes."
     },
     tags: ["100% Vegan", "Thai", "Dinner", "Asian", "Budget-Friendly"],
-    rating: 5, votes: 0, vegan: true,
+    rating: 5, votes: 0,
     url: "jr-vegan-thai.html"
   },
   {
@@ -2052,7 +2056,7 @@ const venues = [
       pt: "Uma padaria totalmente vegana, sem glúten e segura para celíacos — bolos personalizados, cupcakes e uma vitrine de doces diária."
     },
     tags: ["100% Vegan", "Bakery", "Cakes", "Desserts", "Gluten-Free", "Takeaway"],
-    rating: 5, votes: 0, vegan: true,
+    rating: 5, votes: 0,
     url: "kindest-cakery.html"
   },
   {
@@ -2067,7 +2071,7 @@ const venues = [
       pt: "Refeições congeladas à base de plantas, sem glúten e seguras para celíacos — um novo cardápio em pequenos lotes toda semana, para retirar ou receber em casa."
     },
     tags: ["100% Vegan", "Frozen Meals", "Gluten-Free", "Takeaway", "Delivery"],
-    rating: 4, votes: 0, vegan: true,
+    rating: 4, votes: 0,
     url: "kindest-kitchen.html"
   },
   {
@@ -2082,7 +2086,7 @@ const venues = [
       pt: "Um café-jardim e padaria crus, veganos e sem glúten — refeições à base de plantas, cafés, sobremesas para levar e bolos personalizados, tudo feito do zero."
     },
     tags: ["100% Vegan", "Café", "Bakery", "Desserts", "Gluten-Free", "Raw"],
-    rating: 4, votes: 0, vegan: true, noRating: true,
+    rating: 4, votes: 0, noRating: true,
     url: "rosebed-and-finch.html"
   },
   {
@@ -2097,7 +2101,7 @@ const venues = [
       pt: "Um restaurante chinês e asiático totalmente vegano com cozinha de estilo budista — sem alho, cebola nem glutamato — para comer no local, levar ou pedir por delivery."
     },
     tags: ["100% Vegan", "Chinese", "Asian", "Dinner", "Gluten-Free", "Takeaway"],
-    rating: 4.39, votes: 0, vegan: true,
+    rating: 4.39, votes: 0,
     url: "tian-ran.html"
   },
   {
@@ -2112,7 +2116,7 @@ const venues = [
       pt: "Um café, livraria e espaço comunitário totalmente vegano, mantido pela fundação Tzu Chi — rice bowls, dumplings, doces e lattes especiais."
     },
     tags: ["100% Vegan", "Café", "Books", "Lunch", "Desserts", "Coffee"],
-    rating: 4.16, votes: 0, vegan: true,
+    rating: 4.16, votes: 0,
     url: "jing-si-books-and-cafe.html"
   }
 ];
@@ -2526,47 +2530,11 @@ const friendlyVenues = [
 // ── STATE ──
 let currentSort = 'alpha';
 let currentRegion = 'all';
-let veganOnly = false;
-let currentLang = 'en';
-
-// ── STAR RENDERER ──
-function createStar(type) {
-  const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
-  svg.setAttribute("viewBox", "0 0 24 24");
-  svg.setAttribute("class", "star-icon");
-  const d = "M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z";
-  if (type === 'full') {
-    const p = document.createElementNS("http://www.w3.org/2000/svg", "path");
-    p.setAttribute("d", d); p.setAttribute("fill", "var(--star)"); svg.appendChild(p);
-  } else if (type === 'half') {
-    const id = "h" + Math.random().toString(36).substr(2,5);
-    svg.innerHTML = `<defs><clipPath id="${id}"><rect x="0" y="0" width="12" height="24"/></clipPath></defs>
-      <path d="${d}" fill="var(--star-empty)"/>
-      <path d="${d}" fill="var(--star)" clip-path="url(#${id})"/>`;
-  } else {
-    const p = document.createElementNS("http://www.w3.org/2000/svg", "path");
-    p.setAttribute("d", d); p.setAttribute("fill", "var(--star-empty)"); svg.appendChild(p);
-  }
-  return svg;
-}
-
-// ── TAG TRANSLATIONS ──
-const tagMap = SITE_TAG_PT;   // Portuguese tag names, shared with the venue pages (see partials.js)
-
-function translateTag(tag, lang) {
-  if (lang === 'pt' && tagMap[tag]) return tagMap[tag];
-  return tag;
-}
+const currentLang = SITE_LANG;
 
 // A card's location is a plain string, or { en, pt } when it needs translating
 function locText(v) {
   return typeof v.location === 'object' ? v.location[currentLang] : v.location;
-}
-
-// Uber Eats and DoorDash only publish capped review counts ("500+", "4,000+"),
-// so a round count from them (100 or more, multiple of 100) is shown with a "+". The stored number is not changed.
-function isCappedVotes(key, votes) {
-  return (key === 'uber_eats' || key === 'doordash') && typeof votes === 'number' && votes >= 100 && votes % 100 === 0;
 }
 
 // ── RENDER ──
@@ -2592,13 +2560,6 @@ function renderCards() {
   }
   noRes.style.display = 'none';
 
-  const votesWord = currentLang === 'pt' ? 'votos' : 'votes';
-  // numbers follow the language: 8.6 / 1,517 in English, 8,6 / 1.517 in Portuguese
-  const numLocale = currentLang === 'pt' ? 'pt-BR' : 'en-AU';
-  const fmtInt = n => Number(n).toLocaleString(numLocale);
-  const fmtRating = n => Number(n).toLocaleString(numLocale, { minimumFractionDigits: 1, maximumFractionDigits: 1 });
-  const noRatingText = currentLang === 'pt' ? 'Ainda sem nota' : 'No rating yet';
-
   grid.innerHTML = list.map((v, i) => `
     <div class="card" style="animation-delay:${i * 0.04}s">
       <div class="card-top">
@@ -2606,20 +2567,20 @@ function renderCards() {
           ? `<div class="card-logo"><img src="${siteThumb(v.logo)}" alt="${v.name} logo" width="64" height="64"${i < 3 ? '' : ' loading="lazy"'} onerror="siteThumbFailed(this)||(this.parentNode.style.display='none')"></div>`
           : v.initials ? `<div class="card-logo avatar-initials" aria-hidden="true">${v.initials}</div>` : ''}
         ${v.noRating
-          ? `<div class="card-rating"><span class="card-rating-none">${noRatingText}</span></div>`
+          ? `<div class="card-rating"><span class="card-rating-none">${SITE_VENUE_TEXT.noRating}</span></div>`
           : `<div class="card-rating" data-conf-votes="${v.votes}" tabindex="0">
           <div class="card-stars">${starsHTML(v.result / 2)}</div>
-          <span class="card-rating-num">${fmtRating(v.result)}</span>
+          <span class="card-rating-num">${siteFmtRating(v.result)}</span>
         </div>`}
       </div>
       <div class="card-type">${v.type[currentLang]}</div>
       <div class="card-name">${v.name}</div>
       <div class="card-location">${locText(v)}</div>
-      ${v.closed ? `<div class="card-closed-badge">${currentLang === 'pt' ? 'Encerrado' : 'Closed'}</div>` : ''}
+      ${v.closed ? `<div class="card-closed-badge">${SITE_VENUE_TEXT.closed}</div>` : ''}
       <div class="card-desc">${v.desc[currentLang]}</div>
-      <div class="card-tags">${v.tags.map(t => `<span class="tag${t === '100% Vegan' ? ' tag-vegan' : t === '99% Vegan' ? ' tag-vegan tag-vegan-99' : t === 'Vegan-Friendly' ? ' tag-friendly' : ''}">${translateTag(t, currentLang)}</span>`).join('')}</div>
+      <div class="card-tags">${v.tags.map(t => `<span class="tag${siteTagClass(t)}">${siteTagName(t, currentLang)}</span>`).join('')}</div>
       <div class="card-bottom">
-        <div class="card-votes"><span>${fmtInt(v.votes)}${v.votesCapped ? '+' : ''}</span> ${votesWord}</div>
+        <div class="card-votes"><span>${siteFmtVotes(v.votes, v.votesCapped)}</span> ${SITE_VENUE_TEXT.votes}</div>
         <a href="${v.url}" class="card-btn">${currentLang === 'pt' ? 'Saiba mais' : 'Learn more'}</a>
       </div>
     </div>
@@ -2627,31 +2588,22 @@ function renderCards() {
 }
 
 // ── VEGAN-FRIENDLY (cards: name, description, 3 tags and link icons — no venue page) ──
-const linkIcons = {
-  site: SITE_WEB_SVG,
-  instagram: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg>',
-  facebook: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3.2l.8-4H13V7a1 1 0 0 1 1-1h3z"/></svg>',
-  maps: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>'
-};
-const linkLabels = {
-  en: { site: 'Website', instagram: 'Instagram', facebook: 'Facebook', maps: 'Map' },
-  pt: { site: 'Site', instagram: 'Instagram', facebook: 'Facebook', maps: 'Mapa' }
-};
+// link icons and labels: partials.js
 
 function renderFriendly() {
   const list = [...friendlyVenues].sort((a, b) => a.name.localeCompare(b.name));
   document.getElementById('friendlyGrid').innerHTML = list.map((v, i) => {
     const links = ['site', 'instagram', 'facebook', 'maps'].filter(k => v.links[k]).map(k => {
-      const label = linkLabels[currentLang][k];
-      return `<a class="web-link" href="${v.links[k]}" target="_blank" rel="noopener" title="${label}" aria-label="${v.name} — ${label}">${linkIcons[k]}</a>`;
+      const label = SITE_LINK_LABELS[k];
+      return `<a class="web-link" href="${v.links[k]}" target="_blank" rel="noopener" title="${label}" aria-label="${v.name} — ${label}">${SITE_LINK_ICONS[k]}</a>`;
     }).join('');
     return `
     <div class="card" style="animation-delay:${i * 0.04}s">
       <div class="card-name">${v.name}</div>
       <div class="card-location">${locText(v)}</div>
-      ${v.closed ? `<div class="card-closed-badge">${currentLang === 'pt' ? 'Encerrado' : 'Closed'}</div>` : ''}
+      ${v.closed ? `<div class="card-closed-badge">${SITE_VENUE_TEXT.closed}</div>` : ''}
       <div class="card-desc">${v.desc[currentLang]}</div>
-      <div class="card-tags">${v.tags.map(t => `<span class="tag">${translateTag(t, currentLang)}</span>`).join('')}</div>
+      <div class="card-tags">${v.tags.map(t => `<span class="tag">${siteTagName(t, currentLang)}</span>`).join('')}</div>
       <div class="card-links">${links}</div>
     </div>`;
   }).join('');
@@ -2765,12 +2717,12 @@ function renderLimited() {
       return `<span class="badge${b.type ? ' ' + b.type : ''}">${b[currentLang]}</span>`;
     }).join('');
     const kind = v.label === 'facebook' ? 'facebook' : 'site';
-    const label = linkLabels[currentLang][kind];
+    const label = SITE_LINK_LABELS[kind];
     return `
     <div class="limited-card">
       <div class="limited-name">${esc(v.name)}</div>
       <div class="limited-badges">${badges}</div>
-      <div class="card-links"><a class="web-link" href="${v.url}" target="_blank" rel="noopener" title="${label}" aria-label="${esc(v.name)} — ${label}">${linkIcons[kind]}</a></div>
+      <div class="card-links"><a class="web-link" href="${v.url}" target="_blank" rel="noopener" title="${label}" aria-label="${esc(v.name)} — ${label}">${SITE_LINK_ICONS[kind]}</a></div>
     </div>`;
   };
   const byName = (a, b) => a.name.localeCompare(b.name);
@@ -2833,24 +2785,13 @@ const i18n = {
     "limited.local": "Restaurantes em Brisbane",
     "limited.chains": "Redes",
     "limited.note": "Os cardápios mudam com frequência, principalmente nas redes e entre lojas. As opções foram verificadas pela última vez em setembro de 2026 — sempre confirme com a equipe antes de pedir.",
-    "footer.privacy": "Política de Privacidade",
-    "footer.tagline": "Um mundo melhor para os animais",
-    "footer.created": "Criado por"
-  }
+}
 };
 
 // "?" explanations opened by a tap close again with a tap anywhere else
 document.addEventListener('click', (e) => {
   if (!e.target.closest('.help-btn')) document.querySelectorAll('.help-open').forEach((row) => row.classList.remove('help-open'));
 });
-
-function toggleLang() {
-  currentLang = siteSwitchPageLang(i18n, currentLang);
-  renderCards();
-  renderFriendly();
-  renderLimited();
-  updateCounts();
-}
 
 // ── LOAD RATINGS FROM bvg_data.json ──
 function applyRatingsFromJSON() {
@@ -2867,17 +2808,12 @@ function applyRatingsFromJSON() {
           v.result = match.final_result;
           v.score = typeof match.final_score === 'number' ? match.final_score : match.final_result;
         }
-        // total votes = sum of every platform that has vote data (same total the venue page shows)
-        if (match && match.reviews) {
-          let capped = false;
-          v.votes = Object.keys(match.reviews).reduce((sum, k) => {
-            const r = match.reviews[k];
-            const n = k !== 'bvg' && r && typeof r.votes === 'number' ? r.votes : 0;
-            if (isCappedVotes(k, n)) capped = true;
-            return sum + n;
-          }, 0);
-          v.votesCapped = capped;      // the total includes a capped count: shown with a "+"
-          v.noRating = v.votes === 0;  // no votes yet: the card says "No rating yet" instead of the base value
+        // the same vote total as the venue page
+        if (match) {
+          const votes = siteVenueVotes(match);
+          v.votes = votes.total;
+          v.votesCapped = votes.capped;   // the total includes a capped count: shown with a "+"
+          v.noRating = v.votes === 0;     // no votes yet: the card says "No rating yet" instead of the base value
         }
       });
     })

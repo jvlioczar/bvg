@@ -79,11 +79,18 @@ html[data-theme="hire"], .t-hire {
   --accent2: #d4e63a;        --accent2-rgb: 212, 230, 58;
   --accent3: #ffa6cf;
 }
+html[data-theme="uni"], .t-uni {
+  --ink: #3b2006;            --ink-rgb: 59, 32, 6;
+  --paper: #fff1e1;          --paper-rgb: 255, 241, 225;   --paper-2: #ffe2c2;   --soft: #ffd2a3;
+  --accent: #ffa04a;         --accent-rgb: 255, 160, 74;   --accent-deep: #a24f00;
+  --accent2: #8aa6f0;        --accent2-rgb: 138, 166, 240;
+  --accent3: #4fd68f;
+}
 
 :root {
   --white: #ffffff;
   --coral: #ff6b57;  --green: #31b36b;  --lime: #c9e65a;  --brand-ink: #1f2d1a;
-  --c-food: #ff6b57; --c-community: #8aa6f0; --c-people: #f4a8d0; --c-kit: #4fd68f; --c-map: #6fd6e4; --c-finder: #ffe04d; --c-hire: #a98ff2;
+  --c-food: #ff6b57; --c-community: #8aa6f0; --c-people: #f4a8d0; --c-kit: #4fd68f; --c-map: #6fd6e4; --c-finder: #ffe04d; --c-hire: #a98ff2; --c-uni: #ffa04a;
   --ink-soft: color-mix(in srgb, var(--ink) 78%, #fff);
 
   /* legacy aliases */
@@ -332,6 +339,10 @@ html[data-tabs-autohide] .nav.scrolled .nav-tabs {
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 .footer-nav a .ico { width: 20px; height: 20px; }
+/* on wider screens the eight section links sit in two even rows of four (in one wrapped row the last one was left alone) */
+@media (min-width: 901px) {
+  .footer-nav { display: grid; grid-template-columns: repeat(4, auto); justify-content: center; }
+}
 .footer-nav a:hover { transform: translate(-2px, -2px); box-shadow: 4px 4px 0 var(--paper); }
 .footer-animals { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px 22px; margin-bottom: 26px; font-size: 24px; }
 @media (max-width: 480px) { .footer-animals { gap: 10px 8px; font-size: 20px; } }
@@ -759,25 +770,44 @@ body .nav-search-input, body .social-btn, body .web-link { border-radius: 10px !
 .ico .a { stroke: currentColor; stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
 .ico .b { stroke: var(--ic-b, #fff); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
 
-/* section tabs on narrower desktop screens: tighter labels so the seven tabs stay on screen
-   (the Portuguese names are longer, so they tighten earlier) */
-@media (min-width: 901px) and (max-width: 1340px) {
+/* section tabs on narrower desktop screens: the eight tabs stay on screen, in steps — smaller labels, then the names
+   without icons, then (Portuguese only, whose names are longer) the icons alone, as on phones. Each step starts where
+   the one above stops fitting (widths measured with all eight tabs; Portuguese steps come earlier). */
+@media (min-width: 901px) and (max-width: 1289px) {
+  .nav-tabs { gap: 6px; }
+  .nav-tab { padding: 7px 11px 7px 8px; gap: 6px; font-size: 11px; }
+}
+@media (min-width: 901px) and (max-width: 1474px) {
   html[lang^="pt"] .nav-tabs { gap: 6px; }
   html[lang^="pt"] .nav-tab { padding: 7px 11px 7px 8px; gap: 6px; font-size: 11px; }
 }
-@media (min-width: 901px) and (max-width: 1160px) {
-  html[lang^="pt"] .nav-tabs { gap: 5px; }
-  html[lang^="pt"] .nav-tab { padding: 6px 9px 6px 7px; gap: 5px; font-size: 10px; letter-spacing: 0.03em; }
-  html[lang^="pt"] .nav-tab .ico { width: 18px; height: 18px; }
-}
-@media (min-width: 901px) and (max-width: 1120px) {
+@media (min-width: 901px) and (max-width: 1119px) {
   .nav-tabs { gap: 5px; }
   .nav-tab { padding: 6px 9px 6px 7px; gap: 5px; font-size: 10px; letter-spacing: 0.03em; }
   .nav-tab .ico { width: 18px; height: 18px; }
 }
+@media (min-width: 901px) and (max-width: 1304px) {
+  html[lang^="pt"] .nav-tabs { gap: 5px; }
+  html[lang^="pt"] .nav-tab { padding: 6px 9px 6px 7px; gap: 5px; font-size: 10px; letter-spacing: 0.03em; }
+  html[lang^="pt"] .nav-tab .ico { width: 18px; height: 18px; }
+}
+@media (min-width: 901px) and (max-width: 989px) {
+  .nav-tab { padding: 6px 9px; }
+  .nav-tab .ico { display: none; }
+}
+@media (min-width: 901px) and (max-width: 1139px) {
+  html[lang^="pt"] .nav-tab { padding: 6px 9px; }
+  html[lang^="pt"] .nav-tab .ico { display: none; }
+}
+@media (min-width: 901px) and (max-width: 974px) {
+  html[lang^="pt"] .nav-tabs { justify-content: center; }
+  html[lang^="pt"] .nav-tab { flex: 1 1 0; min-width: 0; max-width: 64px; height: 38px; padding: 0; justify-content: center; border-radius: 10px; gap: 0; }
+  html[lang^="pt"] .nav-tab .nav-tab-label { display: none; }
+  html[lang^="pt"] .nav-tab .ico { display: block; width: 20px; height: 20px; }
+}
 
 /* mobile sub-header: only the coloured blocks with the section icons (names stay as tooltips / aria-labels);
-   the seven blocks share the width of the screen, so they are wider than tall (up to 64px each on a tablet) */
+   the eight blocks share the width of the screen, so they are wider than tall (up to 64px each on a tablet) */
 @media (max-width: 900px) {
   .nav-tabs { gap: 6px; padding: 10px 16px; justify-content: center; }
   .nav-tab { flex: 1 1 0; min-width: 0; max-width: 64px; height: 38px; padding: 0; justify-content: center; border-radius: 10px; gap: 0; }
@@ -941,7 +971,7 @@ body .wwww-card > :not(.wwww-icon):not(.wwww-label) { grid-column: 1 / -1; margi
 .social-btn svg { width: 16px; height: 16px; }
 .kit-content{max-width:1100px;margin:16px auto 0;padding:0 40px 60px}
 .section-title::after{content:'';flex:1;height:1px;background:rgba(var(--ink-rgb), 0.08)}
-.accordion{margin-bottom:12px;border-radius:14px;overflow:hidden;border: none;background:white;transition:box-shadow 0.3s ease;scroll-margin-top:172px;max-width:100%}
+.accordion{margin-bottom:12px;border-radius:14px;overflow:hidden;border: none;background:white;transition:box-shadow 0.3s ease;max-width:100%}   /* lands below the header by html scroll-padding-top */
 .accordion:hover{box-shadow: 4px 4px 0 var(--ink);}
 .accordion-toggle{width:100%;display:flex;align-items:center;gap:14px;padding:20px 24px;background:none;border:none;text-align:left;font-family:'Cabin',sans-serif;transition:background 0.2s}
 .accordion-toggle:hover{background:rgba(var(--accent-rgb),0.02)}
