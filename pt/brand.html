@@ -35,9 +35,21 @@
 
 
 
+
+
+
+
+
+
+
+
 <meta property="og:image:alt" content="Brisbane Vegan Guide - mapa ilustrado de Brisbane">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:locale:alternate" content="en_AU">
+
+
+
+
 
 
 
@@ -56,6 +68,14 @@
 <link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/brand.html">
 <link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/brand.html">
 <link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/brand.html">
+
+
+
+
+
+
+
+
 
 
 
@@ -108,6 +128,12 @@
   /* icons */
   .icon-grid { display: grid; grid-template-columns: repeat(8, 1fr); gap: 18px 10px; }   /* the 8 sections on one row, the 4 other pages below */
   .icon-tile { display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center; font-size: 13px; font-weight: 700; color: var(--ink); }
+  .icon-tile.again-a .icon-box { animation: iconAgainA 0.45s cubic-bezier(0.2, 0.9, 0.3, 1.25) both; }   /* mouse-over: the icon plays its entrance again (../partials.js) */
+  .icon-tile.again-b .icon-box { animation: iconAgainB 0.45s cubic-bezier(0.2, 0.9, 0.3, 1.25) both; }
+  .icon-tile.again-a .late, .icon-tile.again-b .late { transform-box: fill-box; }
+  .icon-tile.again-a .late { animation: lateInA 0.45s cubic-bezier(0.2, 0.9, 0.3, 1.25) calc(0.32s + var(--ld, 0s)) both; }
+  .icon-tile.again-b .late { animation: lateInB 0.45s cubic-bezier(0.2, 0.9, 0.3, 1.25) calc(0.32s + var(--ld, 0s)) both; }
+  @media (prefers-reduced-motion: reduce) { .icon-tile .icon-box, .icon-tile .late { animation: none !important; } }
   .icon-box { width: 76px; height: 76px; border-radius: 20px; display: flex; align-items: center; justify-content: center; --ic-b: #fff; }
 
   /* palette: click a colour to copy its code */
@@ -254,14 +280,14 @@
     <div class="section-title anim" data-i18n="icon.title">Ícones</div>
     <p class="brand-lead anim" data-i18n="icon.p">Desenhos nossos: chapados, em dois tons, numa grade de 48 × 48 com cantos e pontas arredondados. Um para cada seção do guia e um para cada uma das outras páginas.</p>
     <div class="icon-grid anim">
-      <div class="icon-tile"><div class="icon-box" style="background:#ff6b57; color:#3a1410"><svg class="ico" viewBox="0 0 48 48" width="44" height="44" fill="currentColor" aria-hidden="true" focusable="false"><path class="a" d="M5 24h38c0 10.5-8.5 18-19 18S5 34.5 5 24z"/><path class="a" d="M24 21C16 21 12 15 12 7c8 0 12 6 12 14z"/><path class="b" d="M25 21c0-8 4-14 12-14 0 8-4 14-12 14z"/></svg></div><span data-i18n="icon.food">Coma &amp; Beba</span></div>
-      <div class="icon-tile"><div class="icon-box" style="background:#8aa6f0; color:#1b2350"><svg class="ico" viewBox="0 0 48 48" width="44" height="44" fill="currentColor" aria-hidden="true" focusable="false"><circle class="b" cx="9.5" cy="19" r="5.5"/><path class="b" d="M0 38c0-6 4.4-10 9.5-10S19 32 19 38z"/><circle class="b" cx="38.5" cy="19" r="5.5"/><path class="b" d="M29 38c0-6 4.4-10 9.5-10S48 32 48 38z"/><circle class="a" cx="24" cy="15" r="7.5"/><path class="a" d="M10 42c0-9 6-15 14-15s14 6 14 15z"/></svg></div><span data-i18n="icon.community">Comunidade</span></div>
-      <div class="icon-tile"><div class="icon-box" style="background:#f4a8d0; color:#4a1233"><svg class="ico" viewBox="0 0 48 48" width="44" height="44" fill="currentColor" aria-hidden="true" focusable="false"><circle class="a" cx="19" cy="21" r="8"/><path class="a" d="M3 45c0-10 7-17 16-17s16 7 16 17z"/><path class="b" d="M32 3h12a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3h-3l-4 4v-4h-5a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3z"/></svg></div><span data-i18n="icon.people">Pessoas</span></div>
-      <div class="icon-tile"><div class="icon-box" style="background:#4fd68f; color:#0d3a24"><svg class="ico" viewBox="0 0 48 48" width="44" height="44" fill="currentColor" aria-hidden="true" focusable="false"><path d="M16 18v-5a8 8 0 0 1 16 0v5" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><path class="a" d="M8 18h32l3 25H5z"/><path class="b" d="M24 33c-5 0-8-3-8-8 5 0 8 3 8 8z"/><path class="b" d="M24 33c0-5 3-8 8-8 0 5-3 8-8 8z"/><rect class="b" x="23" y="31" width="2" height="8" rx="1"/></svg></div><span data-i18n="icon.kit">Kit Vegano</span></div>
-      <div class="icon-tile"><div class="icon-box" style="background:#6fd6e4; color:#0b3641"><svg class="ico" viewBox="0 0 48 48" width="44" height="44" fill="currentColor" aria-hidden="true" focusable="false"><path class="a" d="M3 11l14-5 14 5 14-5v31l-14 5-14-5-14 5z"/><path class="b" d="M24 12a7 7 0 0 1 7 7c0 5-7 13-7 13s-7-8-7-13a7 7 0 0 1 7-7z"/><circle class="a" cx="24" cy="19" r="2.6"/></svg></div><span data-i18n="icon.map">Mapa Vegano</span></div>
-      <div class="icon-tile"><div class="icon-box" style="background:#ffe04d; color:#3d3300"><svg class="ico" viewBox="0 0 48 48" width="44" height="44" fill="currentColor" aria-hidden="true" focusable="false"><circle cx="20" cy="20" r="13" fill="none" stroke="currentColor" stroke-width="6"/><path d="M30.5 30.5L43 43" stroke="currentColor" stroke-width="7" stroke-linecap="round"/><path class="b" d="M13 27c0-8 5-13 14-13 0 8-5 13-14 13z"/></svg></div><span data-i18n="icon.finder">Buscador Vegano</span></div>
-      <div class="icon-tile"><div class="icon-box" style="background:#a98ff2; color:#2a1859"><svg class="ico" viewBox="0 0 48 48" width="44" height="44" fill="currentColor" aria-hidden="true" focusable="false"><path d="M17 14v-3a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v3" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><rect class="a" x="4" y="14" width="40" height="28" rx="5"/><path class="b" d="M4 26h40v3H4z"/><rect class="a" x="19.5" y="22.5" width="9" height="9" rx="2.5"/><rect class="b" x="22" y="25" width="4" height="4" rx="1"/></svg></div><span data-i18n="icon.hire">Contrate um Vegano</span></div>
-      <div class="icon-tile"><div class="icon-box" style="background:#ffa04a; color:#3b2006"><svg class="ico" viewBox="0 0 48 48" width="44" height="44" fill="currentColor" aria-hidden="true" focusable="false"><path class="a" d="M24 7L2 17.5 24 28l22-10.5z"/><path class="b" d="M11 23v8.5c0 4.4 5.8 8 13 8s13-3.6 13-8V23l-13 6.2z"/><path d="M41 19.5v11" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle class="a" cx="41" cy="33" r="3.2"/></svg></div><span data-i18n="icon.uni">Uni Vegana</span></div>
+      <div class="icon-tile" data-icon="food"><div class="icon-box" style="background:#ff6b57; color:#3a1410"><svg class="ico" viewBox="0 0 48 48" width="44" height="44" fill="currentColor" aria-hidden="true" focusable="false"><path class="a" d="M5 24h38c0 10.5-8.5 18-19 18S5 34.5 5 24z"/><path class="a" d="M24 21C16 21 12 15 12 7c8 0 12 6 12 14z"/><path class="b" d="M25 21c0-8 4-14 12-14 0 8-4 14-12 14z"/></svg></div><span data-i18n="icon.food">Coma &amp; Beba</span></div>
+      <div class="icon-tile" data-icon="community"><div class="icon-box" style="background:#8aa6f0; color:#1b2350"><svg class="ico" viewBox="0 0 48 48" width="44" height="44" fill="currentColor" aria-hidden="true" focusable="false"><circle class="b" cx="9.5" cy="19" r="5.5"/><path class="b" d="M0 38c0-6 4.4-10 9.5-10S19 32 19 38z"/><circle class="b" cx="38.5" cy="19" r="5.5"/><path class="b" d="M29 38c0-6 4.4-10 9.5-10S48 32 48 38z"/><circle class="a" cx="24" cy="15" r="7.5"/><path class="a" d="M10 42c0-9 6-15 14-15s14 6 14 15z"/></svg></div><span data-i18n="icon.community">Comunidade</span></div>
+      <div class="icon-tile" data-icon="people"><div class="icon-box" style="background:#f4a8d0; color:#4a1233"><svg class="ico" viewBox="0 0 48 48" width="44" height="44" fill="currentColor" aria-hidden="true" focusable="false"><circle class="a" cx="19" cy="21" r="8"/><path class="a" d="M3 45c0-10 7-17 16-17s16 7 16 17z"/><path class="b" d="M32 3h12a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3h-3l-4 4v-4h-5a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3z"/></svg></div><span data-i18n="icon.people">Pessoas</span></div>
+      <div class="icon-tile" data-icon="kit"><div class="icon-box" style="background:#4fd68f; color:#0d3a24"><svg class="ico" viewBox="0 0 48 48" width="44" height="44" fill="currentColor" aria-hidden="true" focusable="false"><path d="M16 18v-5a8 8 0 0 1 16 0v5" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><path class="a" d="M8 18h32l3 25H5z"/><path class="b" d="M24 33c-5 0-8-3-8-8 5 0 8 3 8 8z"/><path class="b" d="M24 33c0-5 3-8 8-8 0 5-3 8-8 8z"/><rect class="b" x="23" y="31" width="2" height="8" rx="1"/></svg></div><span data-i18n="icon.kit">Kit Vegano</span></div>
+      <div class="icon-tile" data-icon="map"><div class="icon-box" style="background:#6fd6e4; color:#0b3641"><svg class="ico" viewBox="0 0 48 48" width="44" height="44" fill="currentColor" aria-hidden="true" focusable="false"><path class="a" d="M3 11l14-5 14 5 14-5v31l-14 5-14-5-14 5z"/><path class="b" d="M24 12a7 7 0 0 1 7 7c0 5-7 13-7 13s-7-8-7-13a7 7 0 0 1 7-7z"/><circle class="a" cx="24" cy="19" r="2.6"/></svg></div><span data-i18n="icon.map">Mapa Vegano</span></div>
+      <div class="icon-tile" data-icon="finder"><div class="icon-box" style="background:#ffe04d; color:#3d3300"><svg class="ico" viewBox="0 0 48 48" width="44" height="44" fill="currentColor" aria-hidden="true" focusable="false"><circle cx="20" cy="20" r="13" fill="none" stroke="currentColor" stroke-width="6"/><path d="M30.5 30.5L43 43" stroke="currentColor" stroke-width="7" stroke-linecap="round"/><path class="b" d="M13 27c0-8 5-13 14-13 0 8-5 13-14 13z"/></svg></div><span data-i18n="icon.finder">Buscador Vegano</span></div>
+      <div class="icon-tile" data-icon="hire"><div class="icon-box" style="background:#a98ff2; color:#2a1859"><svg class="ico" viewBox="0 0 48 48" width="44" height="44" fill="currentColor" aria-hidden="true" focusable="false"><path d="M17 14v-3a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v3" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><rect class="a" x="4" y="14" width="40" height="28" rx="5"/><path class="b" d="M4 26h40v3H4z"/><rect class="a" x="19.5" y="22.5" width="9" height="9" rx="2.5"/><rect class="b" x="22" y="25" width="4" height="4" rx="1"/></svg></div><span data-i18n="icon.hire">Contrate um Vegano</span></div>
+      <div class="icon-tile" data-icon="uni"><div class="icon-box" style="background:#ffa04a; color:#3b2006"><svg class="ico" viewBox="0 0 48 48" width="44" height="44" fill="currentColor" aria-hidden="true" focusable="false"><path class="a" d="M24 7L2 17.5 24 28l22-10.5z"/><path class="b" d="M11 23v8.5c0 4.4 5.8 8 13 8s13-3.6 13-8V23l-13 6.2z"/><path d="M41 19.5v11" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle class="a" cx="41" cy="33" r="3.2"/></svg></div><span data-i18n="icon.uni">Uni Vegana</span></div>
       <div class="icon-tile"><div class="icon-box" style="background:#c9e65a; color:#1f2d1a"><svg class="ico" viewBox="0 0 48 48" width="44" height="44" fill="currentColor" aria-hidden="true" focusable="false"><path class="a" d="M24 42L8 26A11.31 11.31 0 0 1 24 10A11.31 11.31 0 0 1 40 26Z" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></svg></div><span data-i18n="icon.about">Sobre</span></div>
       <div class="icon-tile"><div class="icon-box" style="background:#c9e65a; color:#1f2d1a"><svg class="ico" viewBox="0 0 48 48" width="44" height="44" fill="currentColor" aria-hidden="true" focusable="false"><path d="M24 14H41.5Q44 14 44 16.5V31.5Q44 34 41.5 34H36.85A3.6 3.6 0 1 1 31.15 34H24Z"/><path d="M4 16.5Q4 14 6.5 14H11.15A3.6 3.6 0 1 1 16.85 14H21.5Q24 14 24 16.5V21.15A3.6 3.6 0 1 1 24 26.85V31.5Q24 34 21.5 34H6.5Q4 34 4 31.5Z" style="stroke:var(--ic-b,#fff);stroke-width:3;paint-order:stroke;stroke-linejoin:round"/></svg></div><span data-i18n="icon.contribute">Contribua</span></div>
       <div class="icon-tile"><div class="icon-box" style="background:#c9e65a; color:#1f2d1a"><svg class="ico" viewBox="0 0 48 48" width="44" height="44" fill="currentColor" aria-hidden="true" focusable="false"><path d="M15.5 21v-5.5a8.5 8.5 0 0 1 17 0V21" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><rect class="a" x="8" y="20" width="32" height="24" rx="5"/><circle class="b" cx="24" cy="30" r="3.6"/><rect class="b" x="22.4" y="31" width="3.2" height="7.5" rx="1.6"/></svg></div><span data-i18n="icon.privacy">Privacidade</span></div>
@@ -290,7 +316,7 @@
     </div>
 
     <div class="section-title anim" data-i18n="mascot.title">Mascotes</div>
-    <p class="brand-lead anim" data-i18n="mascot.p">Nove amigos que ensinam o curso da <a href="vegan-uni.html">Uni Vegana</a>: uma guia e oito animais, cada um com seu assunto favorito.</p>
+    <p class="brand-lead anim" data-i18n="mascot.p">Nove amigos que ensinam o curso da <a href="vegan-uni.html">Uni Vegana</a>: uma guia e oito animais, cada um com seu assunto favorito. Ilustrações de <a href="https://www.behance.net/taigues" target="_blank" rel="noopener">Taigues</a>.</p>
     <div class="mascot-grid anim">
       <figure class="mascot">
         <div class="mascot-stage" style="background:#dcef93"><img src="../images/mascots/girl-front.svg" alt="" width="150" height="150" loading="lazy"></div>
@@ -348,8 +374,8 @@
       <a href="vegan-kit.html" data-foot="vegan-kit.html" style="--c:#4fd68f"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><path d="M16 18v-5a8 8 0 0 1 16 0v5" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><path class="a" d="M8 18h32l3 25H5z"/><g class="late" style="transform-origin:50% 100%"><path class="b" d="M24 33c-5 0-8-3-8-8 5 0 8 3 8 8z"/><path class="b" d="M24 33c0-5 3-8 8-8 0 5-3 8-8 8z"/><rect class="b" x="23" y="31" width="2" height="8" rx="1"/></g></svg><span class="footer-nav-label">Kit Vegano</span></a>
       <a href="vegan-uni.html" data-foot="vegan-uni.html" style="--c:#ffa04a"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><path class="b late" style="transform-origin:50% 0%;--lsx:1" d="M11 23v8.5c0 4.4 5.8 8 13 8s13-3.6 13-8V23l-13 6.2z"/><path class="a" d="M24 7L2 17.5 24 28l22-10.5z"/><g class="late" style="--ld:.2s;transform-origin:50% 0%;--lsx:1"><path d="M41 19.5v11" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle class="a" cx="41" cy="33" r="3.2"/></g></svg><span class="footer-nav-label">Uni Vegana</span></a>
     </div>
-    <div class="footer-animals">
-      <span>🐄</span><span>🐖</span><span>🐔</span><span>🐑</span><span>🐇</span><span>🐟</span><span>🐝</span><span>🦐</span>
+    <div class="footer-animals" aria-hidden="true">
+      <img src="../images/mascots/girl-front.svg" alt="" width="56" height="56" loading="lazy"><img src="../images/mascots/pig-front.svg" alt="" width="56" height="56" loading="lazy"><img src="../images/mascots/rooster-front.svg" alt="" width="56" height="56" loading="lazy"><img src="../images/mascots/sheep-front.svg" alt="" width="56" height="56" loading="lazy"><img src="../images/mascots/shrimp-front.svg" alt="" width="56" height="56" loading="lazy"><img src="../images/mascots/fish-front.svg" alt="" width="56" height="56" loading="lazy"><img src="../images/mascots/ant-front.svg" alt="" width="56" height="56" loading="lazy"><img src="../images/mascots/sparrow-front.svg" alt="" width="56" height="56" loading="lazy"><img src="../images/mascots/kangaroo-front.svg" alt="" width="56" height="56" loading="lazy">
     </div>
     <div class="footer-tagline">Um mundo melhor para os animais</div>
     <div class="footer-credit">
@@ -423,7 +449,7 @@ const i18n = {
     "pal.p": "Primeiro as cores da marca, depois a cor de cada seção. Clique numa cor para copiar o código.",
     "pal.sections": "Cores das seções",
     "mascot.title": "Mascotes",
-    "mascot.p": "Nove amigos que ensinam o curso da <a href=\"vegan-uni.html\">Uni Vegana</a>: uma guia e oito animais, cada um com seu assunto favorito.",
+    "mascot.p": "Nove amigos que ensinam o curso da <a href=\"vegan-uni.html\">Uni Vegana</a>: uma guia e oito animais, cada um com seu assunto favorito. Ilustrações de <a href=\"https://www.behance.net/taigues\" target=\"_blank\" rel=\"noopener\">Taigues</a>.",
     "mascot.note": "Quer usar um mascote? Baixe aqui e, por favor, mantenha o visual e as cores como estão.",
     "mascot.joy": "Sua guia na Uni Vegana",
     "mascot.pipo": "Porco · sentimentos e justiça",

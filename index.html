@@ -26,9 +26,15 @@
 
 
 
+
+
+
+
 <meta property="og:image:alt" content="Brisbane Vegan Guide - illustrated map of Brisbane">
 <meta property="og:locale" content="en_AU">
 <meta property="og:locale:alternate" content="pt_BR">
+
+
 
 
 
@@ -43,6 +49,10 @@
 <link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/">
 <link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/">
 <link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/">
+
+
+
+
 
 
 
@@ -487,6 +497,7 @@
   html[data-home] .nav-tab:nth-child(5) { animation-delay: 1.75s; }
   html[data-home] .nav-tab:nth-child(6) { animation-delay: 1.8s; }
   html[data-home] .nav-tab:nth-child(7) { animation-delay: 1.85s; }
+  html[data-home] .nav-tab:nth-child(8) { animation-delay: 1.9s; }
   @keyframes navClear { from { background-color: transparent; } to { background-color: var(--paper); } }
   @keyframes tabDown { from { opacity: 0; transform: translateY(-60px); } 30% { opacity: 1; } to { opacity: 1; transform: none; } }
   @keyframes heroMap {
@@ -540,14 +551,15 @@
   .hero-index a { grid-column: span 3; }
   .hero-index a:nth-child(-n+3) { grid-column: span 5; min-height: 140px; padding: 18px 22px; font-size: clamp(16px, 2vw, 24px); }
   .hero-index a:nth-child(-n+3) .tile-ico .ico { width: 68px; height: 68px; }
-  .hero-index a:nth-child(1) { --c: var(--c-food); }
-  .hero-index a:nth-child(2) { --c: var(--c-community); }
-  .hero-index a:nth-child(3) { --c: var(--c-people); }
-  .hero-index a:nth-child(4) { --c: var(--c-kit); }
-  .hero-index a:nth-child(5) { --c: var(--c-map); }
-  .hero-index a:nth-child(6) { --c: var(--c-finder); }
-  .hero-index a:nth-child(7) { --c: var(--c-hire); }
-  .hero-index a:nth-child(8) { --c: var(--c-uni); }
+  /* each tile takes its section's colour from its link, so the order of the tiles can change freely */
+  .hero-index a[href="food.html"] { --c: var(--c-food); }
+  .hero-index a[href="community.html"] { --c: var(--c-community); }
+  .hero-index a[href="people.html"] { --c: var(--c-people); }
+  .hero-index a[href="vegan-map.html"] { --c: var(--c-map); }
+  .hero-index a[href="vegan-finder.html"] { --c: var(--c-finder); }
+  .hero-index a[href="hire-a-vegan.html"] { --c: var(--c-hire); }
+  .hero-index a[href="vegan-kit.html"] { --c: var(--c-kit); }
+  .hero-index a[href="vegan-uni.html"] { --c: var(--c-uni); }
   .tile-ico .ico { width: 52px; height: 52px; display: block; }
   .scroll-hint { display: none; }
 
@@ -582,10 +594,10 @@
     padding: 24px;
   }
   .explore-card:hover { background: var(--c); transform: translate(-3px, -3px); box-shadow: 5px 5px 0 var(--ink);  }
-  .explore-card:nth-child(1) { --c: var(--c-kit); }
-  .explore-card:nth-child(2) { --c: var(--c-map); }
-  .explore-card:nth-child(3) { --c: var(--c-finder); }
-  .explore-card:nth-child(4) { --c: var(--c-hire); }
+  .explore-card[href="vegan-map.html"] { --c: var(--c-map); }
+  .explore-card[href="vegan-finder.html"] { --c: var(--c-finder); }
+  .explore-card[href="hire-a-vegan.html"] { --c: var(--c-hire); }
+  .explore-card[href="vegan-kit.html"] { --c: var(--c-kit); }
   /* Vegan Uni: a wide card under the four, with the teachers on the right */
   .explore-card:nth-child(5) { --c: var(--c-uni); grid-column: 1 / -1; display: grid; grid-template-columns: auto 1fr auto; grid-template-rows: auto auto 1fr; column-gap: 24px; align-items: start; }
   .explore-card:nth-child(5) > * { grid-column: 2; }
@@ -967,8 +979,8 @@
       <a href="vegan-kit.html" data-foot="vegan-kit.html" style="--c:#4fd68f"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><path d="M16 18v-5a8 8 0 0 1 16 0v5" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><path class="a" d="M8 18h32l3 25H5z"/><g class="late" style="transform-origin:50% 100%"><path class="b" d="M24 33c-5 0-8-3-8-8 5 0 8 3 8 8z"/><path class="b" d="M24 33c0-5 3-8 8-8 0 5-3 8-8 8z"/><rect class="b" x="23" y="31" width="2" height="8" rx="1"/></g></svg><span class="footer-nav-label">Vegan Kit</span></a>
       <a href="vegan-uni.html" data-foot="vegan-uni.html" style="--c:#ffa04a"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><path class="b late" style="transform-origin:50% 0%;--lsx:1" d="M11 23v8.5c0 4.4 5.8 8 13 8s13-3.6 13-8V23l-13 6.2z"/><path class="a" d="M24 7L2 17.5 24 28l22-10.5z"/><g class="late" style="--ld:.2s;transform-origin:50% 0%;--lsx:1"><path d="M41 19.5v11" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle class="a" cx="41" cy="33" r="3.2"/></g></svg><span class="footer-nav-label">Vegan Uni</span></a>
     </div>
-    <div class="footer-animals">
-      <span>🐄</span><span>🐖</span><span>🐔</span><span>🐑</span><span>🐇</span><span>🐟</span><span>🐝</span><span>🦐</span>
+    <div class="footer-animals" aria-hidden="true">
+      <img src="images/mascots/girl-front.svg" alt="" width="56" height="56" loading="lazy"><img src="images/mascots/pig-front.svg" alt="" width="56" height="56" loading="lazy"><img src="images/mascots/rooster-front.svg" alt="" width="56" height="56" loading="lazy"><img src="images/mascots/sheep-front.svg" alt="" width="56" height="56" loading="lazy"><img src="images/mascots/shrimp-front.svg" alt="" width="56" height="56" loading="lazy"><img src="images/mascots/fish-front.svg" alt="" width="56" height="56" loading="lazy"><img src="images/mascots/ant-front.svg" alt="" width="56" height="56" loading="lazy"><img src="images/mascots/sparrow-front.svg" alt="" width="56" height="56" loading="lazy"><img src="images/mascots/kangaroo-front.svg" alt="" width="56" height="56" loading="lazy">
     </div>
     <div class="footer-tagline">A better world for the animals</div>
     <div class="footer-credit">

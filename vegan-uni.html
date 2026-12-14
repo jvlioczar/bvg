@@ -23,9 +23,33 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 <meta property="og:image:alt" content="Vegan Uni: the nine Brisbane Vegan Guide mascots who teach the course">
 <meta property="og:locale" content="en_AU">
 <meta property="og:locale:alternate" content="pt_BR">
+
+
+
+
+
+
+
+
 
 
 
@@ -39,6 +63,22 @@
 <link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/vegan-uni.html">
 <link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/vegan-uni.html">
 <link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/vegan-uni.html">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -90,27 +130,35 @@ body { overflow-x: hidden; }
 .uni-cast-list img { width: 84px; height: 84px; margin-bottom: 4px; }
 .uni-cast-list b { font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase; font-weight: 400; font-size: 13px; color: var(--ink); }
 
-/* THE PATH: the 50 lessons as rounded squares running like a snake: left to right along the first row,
-   right to left along the next, and so on down. 10 per row (5 on phones). Each square wears the colours of its
-   unit's section of the guide (.t-* classes in common.css); a white track joins each square to the next. */
-.uni-board { background: var(--paper-2); border-radius: 32px; padding: 34px 26px; }
-.uni-grid {
-  --sq: 64px; --gap: 18px;
-  list-style: none; display: grid; justify-content: center;
-  grid-template-columns: repeat(10, var(--sq)); grid-auto-rows: var(--sq); gap: var(--gap);
-}
-.uni-grid li { position: relative; grid-column: var(--c10); grid-row: var(--r10); }
-.uni-grid li::after { content: ''; position: absolute; background: #fff; border-radius: 5px; }
-.uni-grid li.k10-r::after { top: calc(50% - 5px); left: calc(100% - 2px); width: calc(var(--gap) + 4px); height: 10px; }
-.uni-grid li.k10-l::after { top: calc(50% - 5px); right: calc(100% - 2px); width: calc(var(--gap) + 4px); height: 10px; }
-.uni-grid li.k10-d::after { left: calc(50% - 5px); top: calc(100% - 2px); height: calc(var(--gap) + 4px); width: 10px; }
+/* THE PATH: one stage per unit. The unit's card (its host mascot, title and lede) comes first, and its lessons
+   follow it as rounded blocks running like a snake: left to right along the first row, right to left along the
+   next. 4 a row (2 on phones). Each stage wears the colours of its section of the guide (.t-* classes in
+   common.css); a white track runs from the card into the first lesson, through every lesson, and from card to card. */
+.uni-board { background: var(--paper-2); border-radius: 32px; padding: 30px 26px; }
+.uni-stages { list-style: none; display: grid; gap: 34px; }
+.uni-stage { --gap: 22px; display: grid; grid-template-columns: minmax(0, 250px) minmax(0, 1fr); gap: var(--gap); scroll-margin-top: 90px; }
+.uni-unit { position: relative; background: var(--paper); border-radius: 22px; padding: 18px 18px 20px; }
+.uni-stage:not(:last-child) .uni-unit::after { content: ''; position: absolute; left: calc(50% - 5px); top: calc(100% - 2px); width: 10px; height: 38px; background: #fff; border-radius: 5px; }
+.uni-unit img { display: block; width: 76px; height: 76px; margin-bottom: 8px; }
+.uni-unit-num { display: flex; justify-content: space-between; gap: 10px; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--accent-deep); }
+.uni-unit-title { font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase; font-weight: 400; font-size: 18px; line-height: 1.1; color: var(--ink); margin: 6px 0 6px; }
+.uni-unit-lede { font-size: 14px; line-height: 1.45; color: var(--ink); }
+.uni-grid { list-style: none; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: minmax(118px, auto); align-content: start; gap: var(--gap); }
+.uni-grid li { position: relative; grid-column: var(--c4); grid-row: var(--r4); }
+.uni-grid li::after, .uni-grid li.k-in::before { content: ''; position: absolute; background: #fff; border-radius: 5px; }
+.uni-grid li.k-in::before { top: calc(50% - 5px); right: calc(100% - 2px); width: calc(var(--gap) + 4px); height: 10px; }
+.uni-grid li.k4-r::after { top: calc(50% - 5px); left: calc(100% - 2px); width: calc(var(--gap) + 4px); height: 10px; }
+.uni-grid li.k4-l::after { top: calc(50% - 5px); right: calc(100% - 2px); width: calc(var(--gap) + 4px); height: 10px; }
+.uni-grid li.k4-d::after { left: calc(50% - 5px); top: calc(100% - 2px); height: calc(var(--gap) + 4px); width: 10px; }
 .uni-node {
-  position: relative; z-index: 1; display: grid; place-items: center; width: 100%; height: 100%;
-  border-radius: 16px; background: var(--soft); color: var(--ink); text-decoration: none;
-  font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; font-size: 22px; line-height: 1;
+  position: relative; z-index: 1; display: flex; flex-direction: column; justify-content: space-between; gap: 10px;
+  width: 100%; height: 100%; padding: 14px 16px 16px; border-radius: 18px;
+  background: var(--soft); color: var(--ink); text-decoration: none; text-align: left;
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
-.uni-node svg { width: 30px; height: 30px; }
+.uni-num { font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; font-size: 26px; line-height: 1; }
+.uni-num svg { display: block; width: 28px; height: 28px; }
+.uni-name { font-size: 14.5px; font-weight: 700; line-height: 1.25; text-wrap: balance; }
 .uni-node.is-done { background: var(--accent); color: var(--brand-ink); }
 .uni-node.is-next { background: var(--accent); color: var(--brand-ink); box-shadow: 0 0 0 5px #fff, 0 0 0 9px var(--ink); }
 .uni-node:hover { transform: translate(-3px, -3px); box-shadow: 4px 4px 0 var(--ink); }
@@ -120,16 +168,9 @@ body { overflow-x: hidden; }
 .uni-next a { font-weight: 700; font-size: 16px; color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
 .uni-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
-/* the units, under the board, in the same colours as their squares */
-.uni-units { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px; margin-top: 22px; }
-.uni-units li { display: flex; gap: 14px; align-items: flex-start; background: var(--paper); border-radius: 22px; padding: 16px 18px; scroll-margin-top: 90px; }
-.uni-units img { flex: none; width: 64px; height: 64px; }
-.uni-unit-num { display: flex; justify-content: space-between; gap: 10px; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--accent-deep); }
-.uni-unit-title { font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase; font-weight: 400; font-size: 18px; line-height: 1.1; color: var(--ink); margin: 6px 0 6px; }
-.uni-unit-lede { font-size: 14px; line-height: 1.45; color: var(--ink); }
-
 /* EVERY LESSON AS TEXT */
 .uni-text { margin-top: 44px; }
+.uni-text .section-desc { margin-bottom: 22px; }
 .uni-text-unit { background: #fff; border-radius: 18px; margin-bottom: 10px; }
 .uni-text-unit > summary { display: flex; align-items: center; gap: 12px; padding: 16px 20px; list-style: none; font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase; font-size: 15px; color: var(--ink); }
 .uni-text-unit > summary::-webkit-details-marker { display: none; }
@@ -210,7 +251,16 @@ html:has(.uni-player[open]) { overflow: hidden; }
 
 @media (max-width: 900px) {
   .uni-cast-list { grid-template-columns: repeat(5, minmax(0, 1fr)); row-gap: 14px; }
-  .uni-grid { --sq: 56px; --gap: 14px; }
+  .uni-stage { --gap: 16px; grid-template-columns: minmax(0, 210px) minmax(0, 1fr); }
+  .uni-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .uni-grid li { grid-column: var(--c3); grid-row: var(--r3); }
+  .uni-grid li[class*="k4-"]::after { content: none; }
+  .uni-grid li[class*="k3-"]::after { content: ''; }
+  .uni-grid li.k3-r::after { top: calc(50% - 5px); left: calc(100% - 2px); width: calc(var(--gap) + 4px); height: 10px; }
+  .uni-grid li.k3-l::after { top: calc(50% - 5px); right: calc(100% - 2px); width: calc(var(--gap) + 4px); height: 10px; }
+  .uni-grid li.k3-d::after { left: calc(50% - 5px); top: calc(100% - 2px); height: calc(var(--gap) + 4px); width: 10px; }
+  .uni-node { padding: 12px 13px 14px; }
+  .uni-name { font-size: 13.5px; }
 }
 @media (max-width: 700px) {
   .uni-content { padding: 24px 16px 48px; }
@@ -219,15 +269,20 @@ html:has(.uni-player[open]) { overflow: hidden; }
   .uni-cast-list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .uni-cast-list img { width: 72px; height: 72px; }
   .uni-board { padding: 24px 12px; border-radius: 26px; }
-  .uni-grid { --sq: min(56px, calc((100vw - 56px - 4 * var(--gap)) / 5)); --gap: 16px; grid-template-columns: repeat(5, var(--sq)); }
-  .uni-grid li { grid-column: var(--c5); grid-row: var(--r5); }
-  .uni-grid li[class*="k10-"]::after { content: none; }
-  .uni-grid li[class*="k5-"]::after { content: ''; }
-  .uni-grid li.k5-r::after { top: calc(50% - 5px); left: calc(100% - 2px); width: calc(var(--gap) + 4px); height: 10px; right: auto; }
-  .uni-grid li.k5-l::after { top: calc(50% - 5px); right: calc(100% - 2px); width: calc(var(--gap) + 4px); height: 10px; left: auto; }
-  .uni-grid li.k5-d::after { left: calc(50% - 5px); top: calc(100% - 2px); height: calc(var(--gap) + 4px); width: 10px; right: auto; }
-  .uni-node { font-size: 19px; border-radius: 14px; }
-  .uni-units { grid-template-columns: 1fr; }
+  .uni-stage { --gap: 18px; grid-template-columns: 1fr; }
+  .uni-stage:not(:last-child) .uni-unit::after { content: none; }
+  .uni-unit { display: grid; grid-template-columns: 64px 1fr; column-gap: 14px; align-items: start; }
+  .uni-unit img { width: 64px; height: 64px; margin: 0; grid-row: span 3; }
+  .uni-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: minmax(108px, auto); }
+  .uni-grid li { grid-column: var(--c2); grid-row: var(--r2); }
+  .uni-grid li.k-in::before { right: auto; left: calc(50% - 5px); top: auto; bottom: calc(100% - 2px); width: 10px; height: calc(var(--gap) + 4px); }
+  .uni-grid li[class*="k4-"]::after, .uni-grid li[class*="k3-"]::after { content: none; }
+  .uni-grid li[class*="k2-"]::after { content: ''; }
+  .uni-grid li.k2-r::after { top: calc(50% - 5px); left: calc(100% - 2px); width: calc(var(--gap) + 4px); height: 10px; right: auto; }
+  .uni-grid li.k2-l::after { top: calc(50% - 5px); right: calc(100% - 2px); width: calc(var(--gap) + 4px); height: 10px; left: auto; }
+  .uni-grid li.k2-d::after { left: calc(50% - 5px); top: calc(100% - 2px); height: calc(var(--gap) + 4px); width: 10px; right: auto; }
+  .uni-node { border-radius: 16px; }
+  .uni-num { font-size: 22px; }
   .uni-player { width: 100vw; height: 100dvh; border-radius: 0; }
   .up-head { padding: 4px 18px 6px; }
   .up-chat { padding: 10px 12px 24px; }
@@ -333,19 +388,19 @@ html:has(.uni-player[open]) { overflow: hidden; }
       <div class="uni-cast-title" data-i18n="cast.title">Your teachers</div>
       <ul class="uni-cast-list">
         <li><img src="images/mascots/girl-front.svg" alt="" width="84" height="84" loading="lazy"><b>Joy</b><span data-i18n="cast.joy">your guide</span></li>
-        <li><img src="images/mascots/pig-front.svg" alt="" width="84" height="84" loading="lazy"><b>Pipo</b><span data-i18n="cast.pipo">pig</span></li>
-        <li><img src="images/mascots/rooster-front.svg" alt="" width="84" height="84" loading="lazy"><b>Rocco</b><span data-i18n="cast.rocco">rooster</span></li>
-        <li><img src="images/mascots/sheep-front.svg" alt="" width="84" height="84" loading="lazy"><b>Lola</b><span data-i18n="cast.lola">sheep</span></li>
-        <li><img src="images/mascots/shrimp-front.svg" alt="" width="84" height="84" loading="lazy"><b>Rimp</b><span data-i18n="cast.rimp">shrimp</span></li>
-        <li><img src="images/mascots/fish-front.svg" alt="" width="84" height="84" loading="lazy"><b>Wato</b><span data-i18n="cast.wato">fish</span></li>
-        <li><img src="images/mascots/ant-front.svg" alt="" width="84" height="84" loading="lazy"><b>Miga</b><span data-i18n="cast.miga">ant</span></li>
-        <li><img src="images/mascots/sparrow-front.svg" alt="" width="84" height="84" loading="lazy"><b>Piu</b><span data-i18n="cast.piu">sparrow</span></li>
-        <li><img src="images/mascots/kangaroo-front.svg" alt="" width="84" height="84" loading="lazy"><b>Joey</b><span data-i18n="cast.joey">kangaroo</span></li>
+        <li><img src="images/mascots/pig-front.svg" alt="" width="84" height="84" loading="lazy"><b>Pipo</b></li>
+        <li><img src="images/mascots/rooster-front.svg" alt="" width="84" height="84" loading="lazy"><b>Rocco</b></li>
+        <li><img src="images/mascots/sheep-front.svg" alt="" width="84" height="84" loading="lazy"><b>Lola</b></li>
+        <li><img src="images/mascots/shrimp-front.svg" alt="" width="84" height="84" loading="lazy"><b>Rimp</b></li>
+        <li><img src="images/mascots/fish-front.svg" alt="" width="84" height="84" loading="lazy"><b>Wato</b></li>
+        <li><img src="images/mascots/ant-front.svg" alt="" width="84" height="84" loading="lazy"><b>Miga</b></li>
+        <li><img src="images/mascots/sparrow-front.svg" alt="" width="84" height="84" loading="lazy"><b>Piu</b></li>
+        <li><img src="images/mascots/kangaroo-front.svg" alt="" width="84" height="84" loading="lazy"><b>Joey</b></li>
       </ul>
     </div>
 
     <!-- THE PATH (written by the script below; the build puts it in the page too) -->
-    <div id="uniPath"><!-- built --><div class="uni-board"><ol class="uni-grid"><li class="t-kit k10-r k5-r" style="--c10:1;--r10:1;--c5:1;--r5:1"><a class="uni-node is-next" href="#text-what-is-veganism" data-slug="what-is-veganism" title="Lesson 1: What is veganism?" aria-label="Lesson 1: What is veganism?">1</a></li><li class="t-kit k10-r k5-r" style="--c10:2;--r10:1;--c5:2;--r5:1"><a class="uni-node" href="#text-vegan-vegetarian-plant-based" data-slug="vegan-vegetarian-plant-based" title="Lesson 2: Vegan, vegetarian or plant-based?" aria-label="Lesson 2: Vegan, vegetarian or plant-based?">2</a></li><li class="t-kit k10-r k5-r" style="--c10:3;--r10:1;--c5:3;--r5:1"><a class="uni-node" href="#text-as-far-as-possible" data-slug="as-far-as-possible" title="Lesson 3: As far as possible" aria-label="Lesson 3: As far as possible">3</a></li><li class="t-kit k10-r k5-r" style="--c10:4;--r10:1;--c5:4;--r5:1"><a class="uni-node" href="#text-where-the-word-came-from" data-slug="where-the-word-came-from" title="Lesson 4: Where the word came from" aria-label="Lesson 4: Where the word came from">4</a></li><li class="t-kit k10-r k5-d" style="--c10:5;--r10:1;--c5:5;--r5:1"><a class="uni-node" href="#text-the-heart-of-it" data-slug="the-heart-of-it" title="Lesson 5: The heart of it" aria-label="Lesson 5: The heart of it">5</a></li><li class="t-kit k10-r k5-l" style="--c10:6;--r10:1;--c5:5;--r5:2"><a class="uni-node" href="#text-what-vegans-leave-out" data-slug="what-vegans-leave-out" title="Lesson 6: What vegans leave out" aria-label="Lesson 6: What vegans leave out">6</a></li><li class="t-people k10-r k5-l" style="--c10:7;--r10:1;--c5:4;--r5:2"><a class="uni-node" href="#text-what-is-sentience" data-slug="what-is-sentience" title="Lesson 7: What is sentience?" aria-label="Lesson 7: What is sentience?">7</a></li><li class="t-people k10-r k5-l" style="--c10:8;--r10:1;--c5:3;--r5:2"><a class="uni-node" href="#text-can-they-suffer" data-slug="can-they-suffer" title="Lesson 8: Can they suffer?" aria-label="Lesson 8: Can they suffer?">8</a></li><li class="t-people k10-r k5-l" style="--c10:9;--r10:1;--c5:2;--r5:2"><a class="uni-node" href="#text-how-we-know" data-slug="how-we-know" title="Lesson 9: How do we know?" aria-label="Lesson 9: How do we know?">9</a></li><li class="t-people k10-d k5-d" style="--c10:10;--r10:1;--c5:1;--r5:2"><a class="uni-node" href="#text-inner-lives" data-slug="inner-lives" title="Lesson 10: Inner lives" aria-label="Lesson 10: Inner lives">10</a></li><li class="t-people k10-l k5-r" style="--c10:10;--r10:2;--c5:1;--r5:3"><a class="uni-node" href="#text-fish-feel-pain" data-slug="fish-feel-pain" title="Lesson 11: Do fish feel pain?" aria-label="Lesson 11: Do fish feel pain?">11</a></li><li class="t-people k10-l k5-r" style="--c10:9;--r10:2;--c5:2;--r5:3"><a class="uni-node" href="#text-crabs-and-octopuses" data-slug="crabs-and-octopuses" title="Lesson 12: Crabs, octopuses and me" aria-label="Lesson 12: Crabs, octopuses and me">12</a></li><li class="t-people k10-l k5-r" style="--c10:8;--r10:2;--c5:3;--r5:3"><a class="uni-node" href="#text-when-in-doubt" data-slug="when-in-doubt" title="Lesson 13: When in doubt" aria-label="Lesson 13: When in doubt">13</a></li><li class="t-community k10-l k5-r" style="--c10:7;--r10:2;--c5:4;--r5:3"><a class="uni-node" href="#text-equal-consideration" data-slug="equal-consideration" title="Lesson 14: Equal consideration" aria-label="Lesson 14: Equal consideration">14</a></li><li class="t-community k10-l k5-d" style="--c10:6;--r10:2;--c5:5;--r5:3"><a class="uni-node" href="#text-what-is-speciesism" data-slug="what-is-speciesism" title="Lesson 15: What is speciesism?" aria-label="Lesson 15: What is speciesism?">15</a></li><li class="t-community k10-l k5-l" style="--c10:5;--r10:2;--c5:5;--r5:4"><a class="uni-node" href="#text-the-swap-test" data-slug="the-swap-test" title="Lesson 16: The swap test" aria-label="Lesson 16: The swap test">16</a></li><li class="t-community k10-l k5-l" style="--c10:4;--r10:2;--c5:4;--r5:4"><a class="uni-node" href="#text-why-not-intelligence" data-slug="why-not-intelligence" title="Lesson 17: Why not intelligence?" aria-label="Lesson 17: Why not intelligence?">17</a></li><li class="t-community k10-l k5-l" style="--c10:3;--r10:2;--c5:3;--r5:4"><a class="uni-node" href="#text-dogs-and-pigs" data-slug="dogs-and-pigs" title="Lesson 18: Dogs and pigs" aria-label="Lesson 18: Dogs and pigs">18</a></li><li class="t-community k10-l k5-l" style="--c10:2;--r10:2;--c5:2;--r5:4"><a class="uni-node" href="#text-having-interests" data-slug="having-interests" title="Lesson 19: Having interests" aria-label="Lesson 19: Having interests">19</a></li><li class="t-community k10-d k5-d" style="--c10:1;--r10:2;--c5:1;--r5:4"><a class="uni-node" href="#text-someone-not-something" data-slug="someone-not-something" title="Lesson 20: Someone, not something" aria-label="Lesson 20: Someone, not something">20</a></li><li class="t-food k10-r k5-r" style="--c10:1;--r10:3;--c5:1;--r5:5"><a class="uni-node" href="#text-animals-in-numbers" data-slug="animals-in-numbers" title="Lesson 21: Animals in numbers" aria-label="Lesson 21: Animals in numbers">21</a></li><li class="t-food k10-r k5-r" style="--c10:2;--r10:3;--c5:2;--r5:5"><a class="uni-node" href="#text-the-story-of-an-egg" data-slug="the-story-of-an-egg" title="Lesson 22: The story of an egg" aria-label="Lesson 22: The story of an egg">22</a></li><li class="t-food k10-r k5-r" style="--c10:3;--r10:3;--c5:3;--r5:5"><a class="uni-node" href="#text-the-story-of-milk" data-slug="the-story-of-milk" title="Lesson 23: The story of milk" aria-label="Lesson 23: The story of milk">23</a></li><li class="t-food k10-r k5-r" style="--c10:4;--r10:3;--c5:4;--r5:5"><a class="uni-node" href="#text-life-on-a-farm" data-slug="life-on-a-farm" title="Lesson 24: Life on a farm" aria-label="Lesson 24: Life on a farm">24</a></li><li class="t-food k10-r k5-d" style="--c10:5;--r10:3;--c5:5;--r5:5"><a class="uni-node" href="#text-under-the-sea" data-slug="under-the-sea" title="Lesson 25: Under the sea" aria-label="Lesson 25: Under the sea">25</a></li><li class="t-food k10-r k5-l" style="--c10:6;--r10:3;--c5:5;--r5:6"><a class="uni-node" href="#text-what-we-wear" data-slug="what-we-wear" title="Lesson 26: What we wear" aria-label="Lesson 26: What we wear">26</a></li><li class="t-food k10-r k5-l" style="--c10:7;--r10:3;--c5:4;--r5:6"><a class="uni-node" href="#text-shows-and-tests" data-slug="shows-and-tests" title="Lesson 27: Shows and tests" aria-label="Lesson 27: Shows and tests">27</a></li><li class="t-finder k10-r k5-l" style="--c10:8;--r10:3;--c5:3;--r5:6"><a class="uni-node" href="#text-but-its-natural" data-slug="but-its-natural" title="Lesson 28: But it's natural!" aria-label="Lesson 28: But it's natural!">28</a></li><li class="t-finder k10-r k5-l" style="--c10:9;--r10:3;--c5:2;--r5:6"><a class="uni-node" href="#text-lions-eat-meat" data-slug="lions-eat-meat" title="Lesson 29: But lions eat meat!" aria-label="Lesson 29: But lions eat meat!">29</a></li><li class="t-finder k10-d k5-d" style="--c10:10;--r10:3;--c5:1;--r5:6"><a class="uni-node" href="#text-but-its-tradition" data-slug="but-its-tradition" title="Lesson 30: But it's tradition!" aria-label="Lesson 30: But it's tradition!">30</a></li><li class="t-finder k10-l k5-r" style="--c10:10;--r10:4;--c5:1;--r5:7"><a class="uni-node" href="#text-what-about-plants" data-slug="what-about-plants" title="Lesson 31: What about plants?" aria-label="Lesson 31: What about plants?">31</a></li><li class="t-finder k10-l k5-r" style="--c10:9;--r10:4;--c5:2;--r5:7"><a class="uni-node" href="#text-but-they-were-treated-well" data-slug="but-they-were-treated-well" title="Lesson 32: But they were treated well!" aria-label="Lesson 32: But they were treated well!">32</a></li><li class="t-finder k10-l k5-r" style="--c10:8;--r10:4;--c5:3;--r5:7"><a class="uni-node" href="#text-does-one-person-matter" data-slug="does-one-person-matter" title="Lesson 33: Does one person make a difference?" aria-label="Lesson 33: Does one person make a difference?">33</a></li><li class="t-finder k10-l k5-r" style="--c10:7;--r10:4;--c5:4;--r5:7"><a class="uni-node" href="#text-its-a-personal-choice" data-slug="its-a-personal-choice" title="Lesson 34: It's my personal choice!" aria-label="Lesson 34: It's my personal choice!">34</a></li><li class="t-finder k10-l k5-d" style="--c10:6;--r10:4;--c5:5;--r5:7"><a class="uni-node" href="#text-crops-kill-animals-too" data-slug="crops-kill-animals-too" title="Lesson 35: But crops kill animals too!" aria-label="Lesson 35: But crops kill animals too!">35</a></li><li class="t-map k10-l k5-l" style="--c10:5;--r10:4;--c5:5;--r5:8"><a class="uni-node" href="#text-is-it-healthy" data-slug="is-it-healthy" title="Lesson 36: Is a vegan diet healthy?" aria-label="Lesson 36: Is a vegan diet healthy?">36</a></li><li class="t-map k10-l k5-l" style="--c10:4;--r10:4;--c5:4;--r5:8"><a class="uni-node" href="#text-vitamin-b12" data-slug="vitamin-b12" title="Lesson 37: Vitamin B12" aria-label="Lesson 37: Vitamin B12">37</a></li><li class="t-map k10-l k5-l" style="--c10:3;--r10:4;--c5:3;--r5:8"><a class="uni-node" href="#text-key-nutrients" data-slug="key-nutrients" title="Lesson 38: The key nutrients" aria-label="Lesson 38: The key nutrients">38</a></li><li class="t-map k10-l k5-l" style="--c10:2;--r10:4;--c5:2;--r5:8"><a class="uni-node" href="#text-reading-labels" data-slug="reading-labels" title="Lesson 39: Reading labels" aria-label="Lesson 39: Reading labels">39</a></li><li class="t-map k10-d k5-d" style="--c10:1;--r10:4;--c5:1;--r5:8"><a class="uni-node" href="#text-easy-swaps" data-slug="easy-swaps" title="Lesson 40: Easy swaps" aria-label="Lesson 40: Easy swaps">40</a></li><li class="t-map k10-r k5-r" style="--c10:1;--r10:5;--c5:1;--r5:9"><a class="uni-node" href="#text-eating-out-in-brisbane" data-slug="eating-out-in-brisbane" title="Lesson 41: Eating out in Brisbane" aria-label="Lesson 41: Eating out in Brisbane">41</a></li><li class="t-map k10-r k5-r" style="--c10:2;--r10:5;--c5:2;--r5:9"><a class="uni-node" href="#text-talking-with-family-and-friends" data-slug="talking-with-family-and-friends" title="Lesson 42: Talking with family and friends" aria-label="Lesson 42: Talking with family and friends">42</a></li><li class="t-map k10-r k5-r" style="--c10:3;--r10:5;--c5:3;--r5:9"><a class="uni-node" href="#text-good-for-the-planet-too" data-slug="good-for-the-planet-too" title="Lesson 43: Good for the planet too" aria-label="Lesson 43: Good for the planet too">43</a></li><li class="t-hire k10-r k5-r" style="--c10:4;--r10:5;--c5:4;--r5:9"><a class="uni-node" href="#text-speciesism-up-close" data-slug="speciesism-up-close" title="Lesson 44: Speciesism up close" aria-label="Lesson 44: Speciesism up close">44</a></li><li class="t-hire k10-r k5-d" style="--c10:5;--r10:5;--c5:5;--r5:9"><a class="uni-node" href="#text-the-big-theories" data-slug="the-big-theories" title="Lesson 45: The big theories" aria-label="Lesson 45: The big theories">45</a></li><li class="t-hire k10-r k5-l" style="--c10:6;--r10:5;--c5:5;--r5:10"><a class="uni-node" href="#text-the-harm-of-death" data-slug="the-harm-of-death" title="Lesson 46: The harm of death" aria-label="Lesson 46: The harm of death">46</a></li><li class="t-hire k10-r k5-l" style="--c10:7;--r10:5;--c5:4;--r5:10"><a class="uni-node" href="#text-life-in-the-wild" data-slug="life-in-the-wild" title="Lesson 47: Life in the wild" aria-label="Lesson 47: Life in the wild">47</a></li><li class="t-hire k10-r k5-l" style="--c10:8;--r10:5;--c5:3;--r5:10"><a class="uni-node" href="#text-helping-wild-animals" data-slug="helping-wild-animals" title="Lesson 48: Helping wild animals" aria-label="Lesson 48: Helping wild animals">48</a></li><li class="t-hire k10-r k5-l" style="--c10:9;--r10:5;--c5:2;--r5:10"><a class="uni-node" href="#text-the-edge-of-sentience" data-slug="the-edge-of-sentience" title="Lesson 49: The edge of sentience" aria-label="Lesson 49: The edge of sentience">49</a></li><li class="t-hire" style="--c10:10;--r10:5;--c5:1;--r5:10"><a class="uni-node" href="#text-the-future-of-the-circle" data-slug="the-future-of-the-circle" title="Lesson 50: The future of the circle" aria-label="Lesson 50: The future of the circle">50</a></li></ol><p class="uni-next"><span class="uni-next-tag">Start here</span><a class="uni-node-link" href="#text-what-is-veganism" data-slug="what-is-veganism">1. What is veganism?</a></p></div><ol class="uni-units"><li class="t-kit" id="unit-1"><img src="images/mascots/rooster-front.svg" alt="" width="64" height="64" loading="lazy"><div><div class="uni-unit-num"><span>Unit 1 · 6 lessons</span><span aria-label="0 of 6 lessons done">0/6</span></div><h2 class="uni-unit-title">Vegan 101</h2><p class="uni-unit-lede">Start here: what veganism is, where the word came from, and why it's really about the animals.</p></div></li><li class="t-people" id="unit-2"><img src="images/mascots/pig-front.svg" alt="" width="64" height="64" loading="lazy"><div><div class="uni-unit-num"><span>Unit 2 · 7 lessons</span><span aria-label="0 of 7 lessons done">0/7</span></div><h2 class="uni-unit-title">Who can feel?</h2><p class="uni-unit-lede">Meet sentience, the idea at the centre of animal ethics, and the science that shows who can feel.</p></div></li><li class="t-community" id="unit-3"><img src="images/mascots/pig-front.svg" alt="" width="64" height="64" loading="lazy"><div><div class="uni-unit-num"><span>Unit 3 · 7 lessons</span><span aria-label="0 of 7 lessons done">0/7</span></div><h2 class="uni-unit-title">Fair for everyone</h2><p class="uni-unit-lede">Why fairness doesn't stop at our own species, and what that changes day to day.</p></div></li><li class="t-food" id="unit-4"><img src="images/mascots/rooster-front.svg" alt="" width="64" height="64" loading="lazy"><div><div class="uni-unit-num"><span>Unit 4 · 7 lessons</span><span aria-label="0 of 7 lessons done">0/7</span></div><h2 class="uni-unit-title">Behind the label</h2><p class="uni-unit-lede">What happens on farms, at sea and in labs, told plainly and backed by numbers you can check.</p></div></li><li class="t-finder" id="unit-5"><img src="images/mascots/sparrow-front.svg" alt="" width="64" height="64" loading="lazy"><div><div class="uni-unit-num"><span>Unit 5 · 8 lessons</span><span aria-label="0 of 8 lessons done">0/8</span></div><h2 class="uni-unit-title">Good questions</h2><p class="uni-unit-lede">Kind, simple answers to the questions vegans hear most, from &quot;it's natural&quot; to &quot;crops kill animals too&quot;.</p></div></li><li class="t-map" id="unit-6"><img src="images/mascots/shrimp-front.svg" alt="" width="64" height="64" loading="lazy"><div><div class="uni-unit-num"><span>Unit 6 · 8 lessons</span><span aria-label="0 of 8 lessons done">0/8</span></div><h2 class="uni-unit-title">Vegan in real life</h2><p class="uni-unit-lede">Living vegan day to day: health and nutrients, labels and swaps, eating out in Brisbane, good conversations and the planet.</p></div></li><li class="t-hire" id="unit-7"><img src="images/mascots/kangaroo-front.svg" alt="" width="64" height="64" loading="lazy"><div><div class="uni-unit-num"><span>Unit 7 · 7 lessons</span><span aria-label="0 of 7 lessons done">0/7</span></div><h2 class="uni-unit-title">Animal ethics: the cutting edge</h2><p class="uni-unit-lede">The most advanced unit: what animal ethics is debating right now, from precise definitions to wild animals and the edge of sentience.</p></div></li></ol><!-- /built --></div>
+    <div id="uniPath"><!-- built --><div class="uni-board"><ol class="uni-stages"><li class="uni-stage t-kit" id="unit-1"><div class="uni-unit"><img src="images/mascots/rooster-front.svg" alt="" width="76" height="76" loading="lazy"><div class="uni-unit-num"><span>Unit 1 · 6 lessons</span><span aria-label="0 of 6 lessons done">0/6</span></div><h2 class="uni-unit-title">Vegan 101</h2><p class="uni-unit-lede">Start here: what veganism is, where the word came from, and why it's really about the animals.</p></div><ol class="uni-grid"><li class="k-in k4-r k3-r k2-r" style="--c4:1;--r4:1;--c3:1;--r3:1;--c2:1;--r2:1"><a class="uni-node is-next" href="#text-what-is-veganism" data-slug="what-is-veganism" aria-label="Lesson 1: What is veganism?"><span class="uni-num">1</span><span class="uni-name">What is veganism?</span></a></li><li class="k4-r k3-r k2-d" style="--c4:2;--r4:1;--c3:2;--r3:1;--c2:2;--r2:1"><a class="uni-node" href="#text-vegan-vegetarian-plant-based" data-slug="vegan-vegetarian-plant-based" aria-label="Lesson 2: Vegan, vegetarian or plant-based?"><span class="uni-num">2</span><span class="uni-name">Vegan, vegetarian or plant-based?</span></a></li><li class="k4-r k3-d k2-l" style="--c4:3;--r4:1;--c3:3;--r3:1;--c2:2;--r2:2"><a class="uni-node" href="#text-as-far-as-possible" data-slug="as-far-as-possible" aria-label="Lesson 3: As far as possible"><span class="uni-num">3</span><span class="uni-name">As far as possible</span></a></li><li class="k4-d k3-l k2-d" style="--c4:4;--r4:1;--c3:3;--r3:2;--c2:1;--r2:2"><a class="uni-node" href="#text-where-the-word-came-from" data-slug="where-the-word-came-from" aria-label="Lesson 4: Where the word came from"><span class="uni-num">4</span><span class="uni-name">Where the word came from</span></a></li><li class="k4-l k3-l k2-r" style="--c4:4;--r4:2;--c3:2;--r3:2;--c2:1;--r2:3"><a class="uni-node" href="#text-the-heart-of-it" data-slug="the-heart-of-it" aria-label="Lesson 5: The heart of it"><span class="uni-num">5</span><span class="uni-name">The heart of it</span></a></li><li class="" style="--c4:3;--r4:2;--c3:1;--r3:2;--c2:2;--r2:3"><a class="uni-node" href="#text-what-vegans-leave-out" data-slug="what-vegans-leave-out" aria-label="Lesson 6: What vegans leave out"><span class="uni-num">6</span><span class="uni-name">What vegans leave out</span></a></li></ol></li><li class="uni-stage t-people" id="unit-2"><div class="uni-unit"><img src="images/mascots/pig-front.svg" alt="" width="76" height="76" loading="lazy"><div class="uni-unit-num"><span>Unit 2 · 7 lessons</span><span aria-label="0 of 7 lessons done">0/7</span></div><h2 class="uni-unit-title">Who can feel?</h2><p class="uni-unit-lede">Meet sentience, the idea at the centre of animal ethics, and the science that shows who can feel.</p></div><ol class="uni-grid"><li class="k-in k4-r k3-r k2-r" style="--c4:1;--r4:1;--c3:1;--r3:1;--c2:1;--r2:1"><a class="uni-node" href="#text-what-is-sentience" data-slug="what-is-sentience" aria-label="Lesson 7: What is sentience?"><span class="uni-num">7</span><span class="uni-name">What is sentience?</span></a></li><li class="k4-r k3-r k2-d" style="--c4:2;--r4:1;--c3:2;--r3:1;--c2:2;--r2:1"><a class="uni-node" href="#text-can-they-suffer" data-slug="can-they-suffer" aria-label="Lesson 8: Can they suffer?"><span class="uni-num">8</span><span class="uni-name">Can they suffer?</span></a></li><li class="k4-r k3-d k2-l" style="--c4:3;--r4:1;--c3:3;--r3:1;--c2:2;--r2:2"><a class="uni-node" href="#text-how-we-know" data-slug="how-we-know" aria-label="Lesson 9: How do we know?"><span class="uni-num">9</span><span class="uni-name">How do we know?</span></a></li><li class="k4-d k3-l k2-d" style="--c4:4;--r4:1;--c3:3;--r3:2;--c2:1;--r2:2"><a class="uni-node" href="#text-inner-lives" data-slug="inner-lives" aria-label="Lesson 10: Inner lives"><span class="uni-num">10</span><span class="uni-name">Inner lives</span></a></li><li class="k4-l k3-l k2-r" style="--c4:4;--r4:2;--c3:2;--r3:2;--c2:1;--r2:3"><a class="uni-node" href="#text-fish-feel-pain" data-slug="fish-feel-pain" aria-label="Lesson 11: Do fish feel pain?"><span class="uni-num">11</span><span class="uni-name">Do fish feel pain?</span></a></li><li class="k4-l k3-d k2-d" style="--c4:3;--r4:2;--c3:1;--r3:2;--c2:2;--r2:3"><a class="uni-node" href="#text-crabs-and-octopuses" data-slug="crabs-and-octopuses" aria-label="Lesson 12: Crabs, octopuses and me"><span class="uni-num">12</span><span class="uni-name">Crabs, octopuses and me</span></a></li><li class="" style="--c4:2;--r4:2;--c3:1;--r3:3;--c2:2;--r2:4"><a class="uni-node" href="#text-when-in-doubt" data-slug="when-in-doubt" aria-label="Lesson 13: When in doubt"><span class="uni-num">13</span><span class="uni-name">When in doubt</span></a></li></ol></li><li class="uni-stage t-community" id="unit-3"><div class="uni-unit"><img src="images/mascots/pig-front.svg" alt="" width="76" height="76" loading="lazy"><div class="uni-unit-num"><span>Unit 3 · 7 lessons</span><span aria-label="0 of 7 lessons done">0/7</span></div><h2 class="uni-unit-title">Fair for everyone</h2><p class="uni-unit-lede">Why fairness doesn't stop at our own species, and what that changes day to day.</p></div><ol class="uni-grid"><li class="k-in k4-r k3-r k2-r" style="--c4:1;--r4:1;--c3:1;--r3:1;--c2:1;--r2:1"><a class="uni-node" href="#text-equal-consideration" data-slug="equal-consideration" aria-label="Lesson 14: Equal consideration"><span class="uni-num">14</span><span class="uni-name">Equal consideration</span></a></li><li class="k4-r k3-r k2-d" style="--c4:2;--r4:1;--c3:2;--r3:1;--c2:2;--r2:1"><a class="uni-node" href="#text-what-is-speciesism" data-slug="what-is-speciesism" aria-label="Lesson 15: What is speciesism?"><span class="uni-num">15</span><span class="uni-name">What is speciesism?</span></a></li><li class="k4-r k3-d k2-l" style="--c4:3;--r4:1;--c3:3;--r3:1;--c2:2;--r2:2"><a class="uni-node" href="#text-the-swap-test" data-slug="the-swap-test" aria-label="Lesson 16: The swap test"><span class="uni-num">16</span><span class="uni-name">The swap test</span></a></li><li class="k4-d k3-l k2-d" style="--c4:4;--r4:1;--c3:3;--r3:2;--c2:1;--r2:2"><a class="uni-node" href="#text-why-not-intelligence" data-slug="why-not-intelligence" aria-label="Lesson 17: Why not intelligence?"><span class="uni-num">17</span><span class="uni-name">Why not intelligence?</span></a></li><li class="k4-l k3-l k2-r" style="--c4:4;--r4:2;--c3:2;--r3:2;--c2:1;--r2:3"><a class="uni-node" href="#text-dogs-and-pigs" data-slug="dogs-and-pigs" aria-label="Lesson 18: Dogs and pigs"><span class="uni-num">18</span><span class="uni-name">Dogs and pigs</span></a></li><li class="k4-l k3-d k2-d" style="--c4:3;--r4:2;--c3:1;--r3:2;--c2:2;--r2:3"><a class="uni-node" href="#text-having-interests" data-slug="having-interests" aria-label="Lesson 19: Having interests"><span class="uni-num">19</span><span class="uni-name">Having interests</span></a></li><li class="" style="--c4:2;--r4:2;--c3:1;--r3:3;--c2:2;--r2:4"><a class="uni-node" href="#text-someone-not-something" data-slug="someone-not-something" aria-label="Lesson 20: Someone, not something"><span class="uni-num">20</span><span class="uni-name">Someone, not something</span></a></li></ol></li><li class="uni-stage t-food" id="unit-4"><div class="uni-unit"><img src="images/mascots/rooster-front.svg" alt="" width="76" height="76" loading="lazy"><div class="uni-unit-num"><span>Unit 4 · 7 lessons</span><span aria-label="0 of 7 lessons done">0/7</span></div><h2 class="uni-unit-title">Behind the label</h2><p class="uni-unit-lede">What happens on farms, at sea and in labs, told plainly and backed by numbers you can check.</p></div><ol class="uni-grid"><li class="k-in k4-r k3-r k2-r" style="--c4:1;--r4:1;--c3:1;--r3:1;--c2:1;--r2:1"><a class="uni-node" href="#text-animals-in-numbers" data-slug="animals-in-numbers" aria-label="Lesson 21: Animals in numbers"><span class="uni-num">21</span><span class="uni-name">Animals in numbers</span></a></li><li class="k4-r k3-r k2-d" style="--c4:2;--r4:1;--c3:2;--r3:1;--c2:2;--r2:1"><a class="uni-node" href="#text-the-story-of-an-egg" data-slug="the-story-of-an-egg" aria-label="Lesson 22: The story of an egg"><span class="uni-num">22</span><span class="uni-name">The story of an egg</span></a></li><li class="k4-r k3-d k2-l" style="--c4:3;--r4:1;--c3:3;--r3:1;--c2:2;--r2:2"><a class="uni-node" href="#text-the-story-of-milk" data-slug="the-story-of-milk" aria-label="Lesson 23: The story of milk"><span class="uni-num">23</span><span class="uni-name">The story of milk</span></a></li><li class="k4-d k3-l k2-d" style="--c4:4;--r4:1;--c3:3;--r3:2;--c2:1;--r2:2"><a class="uni-node" href="#text-life-on-a-farm" data-slug="life-on-a-farm" aria-label="Lesson 24: Life on a farm"><span class="uni-num">24</span><span class="uni-name">Life on a farm</span></a></li><li class="k4-l k3-l k2-r" style="--c4:4;--r4:2;--c3:2;--r3:2;--c2:1;--r2:3"><a class="uni-node" href="#text-under-the-sea" data-slug="under-the-sea" aria-label="Lesson 25: Under the sea"><span class="uni-num">25</span><span class="uni-name">Under the sea</span></a></li><li class="k4-l k3-d k2-d" style="--c4:3;--r4:2;--c3:1;--r3:2;--c2:2;--r2:3"><a class="uni-node" href="#text-what-we-wear" data-slug="what-we-wear" aria-label="Lesson 26: What we wear"><span class="uni-num">26</span><span class="uni-name">What we wear</span></a></li><li class="" style="--c4:2;--r4:2;--c3:1;--r3:3;--c2:2;--r2:4"><a class="uni-node" href="#text-shows-and-tests" data-slug="shows-and-tests" aria-label="Lesson 27: Shows and tests"><span class="uni-num">27</span><span class="uni-name">Shows and tests</span></a></li></ol></li><li class="uni-stage t-finder" id="unit-5"><div class="uni-unit"><img src="images/mascots/sparrow-front.svg" alt="" width="76" height="76" loading="lazy"><div class="uni-unit-num"><span>Unit 5 · 8 lessons</span><span aria-label="0 of 8 lessons done">0/8</span></div><h2 class="uni-unit-title">Good questions</h2><p class="uni-unit-lede">Kind, simple answers to the questions vegans hear most, from &quot;it's natural&quot; to &quot;crops kill animals too&quot;.</p></div><ol class="uni-grid"><li class="k-in k4-r k3-r k2-r" style="--c4:1;--r4:1;--c3:1;--r3:1;--c2:1;--r2:1"><a class="uni-node" href="#text-but-its-natural" data-slug="but-its-natural" aria-label="Lesson 28: But it's natural!"><span class="uni-num">28</span><span class="uni-name">But it's natural!</span></a></li><li class="k4-r k3-r k2-d" style="--c4:2;--r4:1;--c3:2;--r3:1;--c2:2;--r2:1"><a class="uni-node" href="#text-lions-eat-meat" data-slug="lions-eat-meat" aria-label="Lesson 29: But lions eat meat!"><span class="uni-num">29</span><span class="uni-name">But lions eat meat!</span></a></li><li class="k4-r k3-d k2-l" style="--c4:3;--r4:1;--c3:3;--r3:1;--c2:2;--r2:2"><a class="uni-node" href="#text-but-its-tradition" data-slug="but-its-tradition" aria-label="Lesson 30: But it's tradition!"><span class="uni-num">30</span><span class="uni-name">But it's tradition!</span></a></li><li class="k4-d k3-l k2-d" style="--c4:4;--r4:1;--c3:3;--r3:2;--c2:1;--r2:2"><a class="uni-node" href="#text-what-about-plants" data-slug="what-about-plants" aria-label="Lesson 31: What about plants?"><span class="uni-num">31</span><span class="uni-name">What about plants?</span></a></li><li class="k4-l k3-l k2-r" style="--c4:4;--r4:2;--c3:2;--r3:2;--c2:1;--r2:3"><a class="uni-node" href="#text-but-they-were-treated-well" data-slug="but-they-were-treated-well" aria-label="Lesson 32: But they were treated well!"><span class="uni-num">32</span><span class="uni-name">But they were treated well!</span></a></li><li class="k4-l k3-d k2-d" style="--c4:3;--r4:2;--c3:1;--r3:2;--c2:2;--r2:3"><a class="uni-node" href="#text-does-one-person-matter" data-slug="does-one-person-matter" aria-label="Lesson 33: Does one person make a difference?"><span class="uni-num">33</span><span class="uni-name">Does one person make a difference?</span></a></li><li class="k4-l k3-r k2-l" style="--c4:2;--r4:2;--c3:1;--r3:3;--c2:2;--r2:4"><a class="uni-node" href="#text-its-a-personal-choice" data-slug="its-a-personal-choice" aria-label="Lesson 34: It's my personal choice!"><span class="uni-num">34</span><span class="uni-name">It's my personal choice!</span></a></li><li class="" style="--c4:1;--r4:2;--c3:2;--r3:3;--c2:1;--r2:4"><a class="uni-node" href="#text-crops-kill-animals-too" data-slug="crops-kill-animals-too" aria-label="Lesson 35: But crops kill animals too!"><span class="uni-num">35</span><span class="uni-name">But crops kill animals too!</span></a></li></ol></li><li class="uni-stage t-map" id="unit-6"><div class="uni-unit"><img src="images/mascots/shrimp-front.svg" alt="" width="76" height="76" loading="lazy"><div class="uni-unit-num"><span>Unit 6 · 8 lessons</span><span aria-label="0 of 8 lessons done">0/8</span></div><h2 class="uni-unit-title">Vegan in real life</h2><p class="uni-unit-lede">Living vegan day to day: health and nutrients, labels and swaps, eating out in Brisbane, good conversations and the planet.</p></div><ol class="uni-grid"><li class="k-in k4-r k3-r k2-r" style="--c4:1;--r4:1;--c3:1;--r3:1;--c2:1;--r2:1"><a class="uni-node" href="#text-is-it-healthy" data-slug="is-it-healthy" aria-label="Lesson 36: Is a vegan diet healthy?"><span class="uni-num">36</span><span class="uni-name">Is a vegan diet healthy?</span></a></li><li class="k4-r k3-r k2-d" style="--c4:2;--r4:1;--c3:2;--r3:1;--c2:2;--r2:1"><a class="uni-node" href="#text-vitamin-b12" data-slug="vitamin-b12" aria-label="Lesson 37: Vitamin B12"><span class="uni-num">37</span><span class="uni-name">Vitamin B12</span></a></li><li class="k4-r k3-d k2-l" style="--c4:3;--r4:1;--c3:3;--r3:1;--c2:2;--r2:2"><a class="uni-node" href="#text-key-nutrients" data-slug="key-nutrients" aria-label="Lesson 38: The key nutrients"><span class="uni-num">38</span><span class="uni-name">The key nutrients</span></a></li><li class="k4-d k3-l k2-d" style="--c4:4;--r4:1;--c3:3;--r3:2;--c2:1;--r2:2"><a class="uni-node" href="#text-reading-labels" data-slug="reading-labels" aria-label="Lesson 39: Reading labels"><span class="uni-num">39</span><span class="uni-name">Reading labels</span></a></li><li class="k4-l k3-l k2-r" style="--c4:4;--r4:2;--c3:2;--r3:2;--c2:1;--r2:3"><a class="uni-node" href="#text-easy-swaps" data-slug="easy-swaps" aria-label="Lesson 40: Easy swaps"><span class="uni-num">40</span><span class="uni-name">Easy swaps</span></a></li><li class="k4-l k3-d k2-d" style="--c4:3;--r4:2;--c3:1;--r3:2;--c2:2;--r2:3"><a class="uni-node" href="#text-eating-out-in-brisbane" data-slug="eating-out-in-brisbane" aria-label="Lesson 41: Eating out in Brisbane"><span class="uni-num">41</span><span class="uni-name">Eating out in Brisbane</span></a></li><li class="k4-l k3-r k2-l" style="--c4:2;--r4:2;--c3:1;--r3:3;--c2:2;--r2:4"><a class="uni-node" href="#text-talking-with-family-and-friends" data-slug="talking-with-family-and-friends" aria-label="Lesson 42: Talking with family and friends"><span class="uni-num">42</span><span class="uni-name">Talking with family and friends</span></a></li><li class="" style="--c4:1;--r4:2;--c3:2;--r3:3;--c2:1;--r2:4"><a class="uni-node" href="#text-good-for-the-planet-too" data-slug="good-for-the-planet-too" aria-label="Lesson 43: Good for the planet too"><span class="uni-num">43</span><span class="uni-name">Good for the planet too</span></a></li></ol></li><li class="uni-stage t-hire" id="unit-7"><div class="uni-unit"><img src="images/mascots/kangaroo-front.svg" alt="" width="76" height="76" loading="lazy"><div class="uni-unit-num"><span>Unit 7 · 7 lessons</span><span aria-label="0 of 7 lessons done">0/7</span></div><h2 class="uni-unit-title">Animal ethics: the cutting edge</h2><p class="uni-unit-lede">The most advanced unit: what animal ethics is debating right now, from precise definitions to wild animals and the edge of sentience.</p></div><ol class="uni-grid"><li class="k-in k4-r k3-r k2-r" style="--c4:1;--r4:1;--c3:1;--r3:1;--c2:1;--r2:1"><a class="uni-node" href="#text-speciesism-up-close" data-slug="speciesism-up-close" aria-label="Lesson 44: Speciesism up close"><span class="uni-num">44</span><span class="uni-name">Speciesism up close</span></a></li><li class="k4-r k3-r k2-d" style="--c4:2;--r4:1;--c3:2;--r3:1;--c2:2;--r2:1"><a class="uni-node" href="#text-the-big-theories" data-slug="the-big-theories" aria-label="Lesson 45: The big theories"><span class="uni-num">45</span><span class="uni-name">The big theories</span></a></li><li class="k4-r k3-d k2-l" style="--c4:3;--r4:1;--c3:3;--r3:1;--c2:2;--r2:2"><a class="uni-node" href="#text-the-harm-of-death" data-slug="the-harm-of-death" aria-label="Lesson 46: The harm of death"><span class="uni-num">46</span><span class="uni-name">The harm of death</span></a></li><li class="k4-d k3-l k2-d" style="--c4:4;--r4:1;--c3:3;--r3:2;--c2:1;--r2:2"><a class="uni-node" href="#text-life-in-the-wild" data-slug="life-in-the-wild" aria-label="Lesson 47: Life in the wild"><span class="uni-num">47</span><span class="uni-name">Life in the wild</span></a></li><li class="k4-l k3-l k2-r" style="--c4:4;--r4:2;--c3:2;--r3:2;--c2:1;--r2:3"><a class="uni-node" href="#text-helping-wild-animals" data-slug="helping-wild-animals" aria-label="Lesson 48: Helping wild animals"><span class="uni-num">48</span><span class="uni-name">Helping wild animals</span></a></li><li class="k4-l k3-d k2-d" style="--c4:3;--r4:2;--c3:1;--r3:2;--c2:2;--r2:3"><a class="uni-node" href="#text-the-edge-of-sentience" data-slug="the-edge-of-sentience" aria-label="Lesson 49: The edge of sentience"><span class="uni-num">49</span><span class="uni-name">The edge of sentience</span></a></li><li class="" style="--c4:2;--r4:2;--c3:1;--r3:3;--c2:2;--r2:4"><a class="uni-node" href="#text-the-future-of-the-circle" data-slug="the-future-of-the-circle" aria-label="Lesson 50: The future of the circle"><span class="uni-num">50</span><span class="uni-name">The future of the circle</span></a></li></ol></li></ol><p class="uni-next"><span class="uni-next-tag">Start here</span><a class="uni-node-link" href="#text-what-is-veganism" data-slug="what-is-veganism">1. What is veganism?</a></p></div><!-- /built --></div>
 
     <!-- EVERY LESSON AS TEXT -->
     <section class="uni-text" id="text">
@@ -385,8 +440,8 @@ html:has(.uni-player[open]) { overflow: hidden; }
       <a href="vegan-kit.html" data-foot="vegan-kit.html" style="--c:#4fd68f"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><path d="M16 18v-5a8 8 0 0 1 16 0v5" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><path class="a" d="M8 18h32l3 25H5z"/><g class="late" style="transform-origin:50% 100%"><path class="b" d="M24 33c-5 0-8-3-8-8 5 0 8 3 8 8z"/><path class="b" d="M24 33c0-5 3-8 8-8 0 5-3 8-8 8z"/><rect class="b" x="23" y="31" width="2" height="8" rx="1"/></g></svg><span class="footer-nav-label">Vegan Kit</span></a>
       <a href="vegan-uni.html" data-foot="vegan-uni.html" style="--c:#ffa04a"><svg class="ico" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true" focusable="false"><path class="b late" style="transform-origin:50% 0%;--lsx:1" d="M11 23v8.5c0 4.4 5.8 8 13 8s13-3.6 13-8V23l-13 6.2z"/><path class="a" d="M24 7L2 17.5 24 28l22-10.5z"/><g class="late" style="--ld:.2s;transform-origin:50% 0%;--lsx:1"><path d="M41 19.5v11" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle class="a" cx="41" cy="33" r="3.2"/></g></svg><span class="footer-nav-label">Vegan Uni</span></a>
     </div>
-    <div class="footer-animals">
-      <span>🐄</span><span>🐖</span><span>🐔</span><span>🐑</span><span>🐇</span><span>🐟</span><span>🐝</span><span>🦐</span>
+    <div class="footer-animals" aria-hidden="true">
+      <img src="images/mascots/girl-front.svg" alt="" width="56" height="56" loading="lazy"><img src="images/mascots/pig-front.svg" alt="" width="56" height="56" loading="lazy"><img src="images/mascots/rooster-front.svg" alt="" width="56" height="56" loading="lazy"><img src="images/mascots/sheep-front.svg" alt="" width="56" height="56" loading="lazy"><img src="images/mascots/shrimp-front.svg" alt="" width="56" height="56" loading="lazy"><img src="images/mascots/fish-front.svg" alt="" width="56" height="56" loading="lazy"><img src="images/mascots/ant-front.svg" alt="" width="56" height="56" loading="lazy"><img src="images/mascots/sparrow-front.svg" alt="" width="56" height="56" loading="lazy"><img src="images/mascots/kangaroo-front.svg" alt="" width="56" height="56" loading="lazy">
     </div>
     <div class="footer-tagline">A better world for the animals</div>
     <div class="footer-credit">
@@ -434,19 +489,19 @@ const T = {
 // the teachers: the drawing of each one is images/mascots/<img>.svg (three-quarter view) and <img>-front.svg
 // face: the square of the three-quarter drawing shown in a chat bubble (side, left, top, in % of the drawing: head and shoulders)
 const CAST = {
-  joy: { name: 'Joy', img: 'girl', face: [45.7, 27.2, 0.7] },
-  pipo: { name: 'Pipo', img: 'pig', face: [65.1, 17.4, 1.2] },
-  rocco: { name: 'Rocco', img: 'rooster', face: [62.5, 18.7, 1] },
-  lola: { name: 'Lola', img: 'sheep', face: [65.5, 17.3, 0] },
-  rimp: { name: 'Rimp', img: 'shrimp', face: [79.4, 10.2, 0] },
-  wato: { name: 'Wato', img: 'fish', face: [74.3, 12.6, 12.9] },
-  miga: { name: 'Miga', img: 'ant', face: [50.8, 24.5, 1] },
-  piu: { name: 'Piu', img: 'sparrow', face: [79.2, 10.2, 0] },
-  joey: { name: 'Joey', img: 'kangaroo', face: [59.6, 20.1, 6.6] },
+  joy: { name: 'Joy', img: 'girl', face: [47.1, 26.4, -2.0] },
+  pipo: { name: 'Pipo', img: 'pig', face: [59.1, 20.3, 12.7] },
+  rocco: { name: 'Rocco', img: 'rooster', face: [56.8, 21.5, 11.8] },
+  lola: { name: 'Lola', img: 'sheep', face: [58.1, 20.9, 13.3] },
+  rimp: { name: 'Rimp', img: 'shrimp', face: [64.0, 17.9, 20.8] },
+  wato: { name: 'Wato', img: 'fish', face: [63.6, 18.0, 26.1] },
+  miga: { name: 'Miga', img: 'ant', face: [39.9, 30.0, 23.4] },
+  piu: { name: 'Piu', img: 'sparrow', face: [61.4, 19.3, 24.4] },
+  joey: { name: 'Joey', img: 'kangaroo', face: [59.6, 20.2, 14.6] },
 };
 // each unit wears the colours of one section of the guide, in this order
 const UNIT_THEME = ['kit', 'people', 'community', 'food', 'finder', 'map', 'hire'];
-const ROWS = [10, 5];   // squares per row of the path: wide screens, phones (the CSS switches at 700px)
+const ROWS = [4, 3, 2];   // lesson blocks per row beside each unit card: wide screens, tablets, phones (the CSS switches at 900px and 700px)
 const STORE = 'bvgUni';   // the slugs of the finished lessons, in this browser only (see the privacy page)
 const CHECK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 
@@ -485,35 +540,37 @@ function snake(i, per, total) {
 }
 
 function renderPath() {
-  const next = nextLesson(), total = lessons.length;
+  const next = nextLesson();
   let number = 0;
-  const squares = units.map((u) => u.lessons.map((l) => {
-    const i = number++;
-    const isDone = done.has(l.slug), isNext = next && l.slug === next.slug;
-    const vars = [], ways = [];
-    ROWS.forEach((per) => {
-      const p = snake(i, per, total);
-      vars.push('--c' + per + ':' + p.col, '--r' + per + ':' + p.row);
-      if (p.way) ways.push('k' + per + '-' + p.way);
-    });
-    const label = T.lesson + ' ' + (i + 1) + ': ' + L(l.title) + (isDone ? ' (' + T.doneOne + ')' : '');
-    return '<li class="t-' + themeOf(u) + (ways.length ? ' ' + ways.join(' ') : '') + '" style="' + vars.join(';') + '">'
-      + '<a class="uni-node' + (isDone ? ' is-done' : isNext ? ' is-next' : '') + '" href="#text-' + l.slug + '" data-slug="' + l.slug + '"'
-      + ' title="' + esc(label) + '" aria-label="' + esc(label) + '">' + (isDone ? CHECK : i + 1) + '</a></li>';
-  }).join('')).join('');
+  const stages = units.map((u) => {
+    const count = u.lessons.length;
+    const blocks = u.lessons.map((l, j) => {
+      const i = number++;
+      const isDone = done.has(l.slug), isNext = next && l.slug === next.slug;
+      const vars = [], ways = j === 0 ? ['k-in'] : [];
+      ROWS.forEach((per) => {
+        const p = snake(j, per, count);
+        vars.push('--c' + per + ':' + p.col, '--r' + per + ':' + p.row);
+        if (p.way) ways.push('k' + per + '-' + p.way);
+      });
+      const label = T.lesson + ' ' + (i + 1) + ': ' + L(l.title) + (isDone ? ' (' + T.doneOne + ')' : '');
+      return '<li class="' + ways.join(' ') + '" style="' + vars.join(';') + '">'
+        + '<a class="uni-node' + (isDone ? ' is-done' : isNext ? ' is-next' : '') + '" href="#text-' + l.slug + '" data-slug="' + l.slug + '"'
+        + ' aria-label="' + esc(label) + '"><span class="uni-num">' + (isDone ? CHECK : i + 1) + '</span><span class="uni-name">' + esc(L(l.title)) + '</span></a></li>';
+    }).join('');
+    const finished = u.lessons.filter((l) => done.has(l.slug)).length;
+    return '<li class="uni-stage t-' + themeOf(u) + '" id="unit-' + u.unit + '"><div class="uni-unit">'
+      + '<img src="' + picture(u.host, 'front') + '" alt="" width="76" height="76" loading="lazy">'
+      + '<div class="uni-unit-num"><span>' + T.unit + ' ' + u.unit + ' · ' + count + ' ' + T.lessons + '</span>'
+      + '<span aria-label="' + finished + ' ' + T.of + ' ' + count + ' ' + T.done + '">' + finished + '/' + count + '</span></div>'
+      + '<h2 class="uni-unit-title">' + esc(L(u.title)) + '</h2><p class="uni-unit-lede">' + esc(L(u.lede)) + '</p></div>'
+      + '<ol class="uni-grid">' + blocks + '</ol></li>';
+  }).join('');
   const nextLine = next
     ? '<p class="uni-next"><span class="uni-next-tag">' + (doneCount() ? T.next : T.here) + '</span>'
       + '<a class="uni-node-link" href="#text-' + next.slug + '" data-slug="' + next.slug + '">' + (lessons.indexOf(next) + 1) + '. ' + esc(L(next.title)) + '</a></p>'
     : '';
-  const unitList = units.map((u) => {
-    const finished = u.lessons.filter((l) => done.has(l.slug)).length;
-    return '<li class="t-' + themeOf(u) + '" id="unit-' + u.unit + '"><img src="' + picture(u.host, 'front') + '" alt="" width="64" height="64" loading="lazy"><div>'
-      + '<div class="uni-unit-num"><span>' + T.unit + ' ' + u.unit + ' · ' + u.lessons.length + ' ' + T.lessons + '</span>'
-      + '<span aria-label="' + finished + ' ' + T.of + ' ' + u.lessons.length + ' ' + T.done + '">' + finished + '/' + u.lessons.length + '</span></div>'
-      + '<h2 class="uni-unit-title">' + esc(L(u.title)) + '</h2><p class="uni-unit-lede">' + esc(L(u.lede)) + '</p></div></li>';
-  }).join('');
-  $('uniPath').innerHTML = '<div class="uni-board"><ol class="uni-grid">' + squares + '</ol>' + nextLine + '</div>'
-    + '<ol class="uni-units">' + unitList + '</ol>';
+  $('uniPath').innerHTML = '<div class="uni-board"><ol class="uni-stages">' + stages + '</ol>' + nextLine + '</div>';
 }
 
 function renderText() {
@@ -677,8 +734,7 @@ const i18n = { pt: {
   "go.start": "Começar o curso",
   "go.reset": "Apagar meu progresso",
   "cast.title": "Quem ensina",
-  "cast.joy": "sua guia", "cast.pipo": "porco", "cast.rocco": "galo", "cast.lola": "ovelha", "cast.rimp": "camarão",
-  "cast.wato": "peixe", "cast.miga": "formiga", "cast.piu": "pardal", "cast.joey": "canguru",
+  "cast.joy": "sua guia",
   "text.title": "Todas as lições em texto",
   "text.desc": "As mesmas lições em texto corrido, para ler de uma vez, imprimir ou usar com leitor de tela. Cada uma traz as suas fontes.",
   "player.close": "Fechar a lição",

@@ -302,6 +302,9 @@ function renderSiteHeader(activeHref, lang = SITE_LANG) {
   </div>`;
 }
 
+// The guide's characters, in the order of the Vegan Uni teachers (Joy, Pipo, Rocco, Lola, Rimp, Wato, Miga, Piu, Joey):
+// the drawings in images/mascots/ share one square frame, so their sizes against each other are built in.
+const SITE_MASCOTS = ['girl', 'pig', 'rooster', 'sheep', 'shrimp', 'fish', 'ant', 'sparrow', 'kangaroo'];
 function renderSiteFooter(lang = SITE_LANG) {
   const T = SITE_CHROME_TEXT[lang];
   const navLinks = SITE_NAV_LINKS.map((l) =>
@@ -312,8 +315,8 @@ function renderSiteFooter(lang = SITE_LANG) {
     <div class="footer-nav">
       ${navLinks}
     </div>
-    <div class="footer-animals">
-      <span>🐄</span><span>🐖</span><span>🐔</span><span>🐑</span><span>🐇</span><span>🐟</span><span>🐝</span><span>🦐</span>
+    <div class="footer-animals" aria-hidden="true">
+      ${SITE_MASCOTS.map((m) => `<img src="${SITE_ROOT}images/mascots/${m}-front.svg" alt="" width="56" height="56" loading="lazy">`).join('')}
     </div>
     <div class="footer-tagline">${T.tagline}</div>
     <div class="footer-credit">
@@ -746,14 +749,19 @@ document.addEventListener('DOMContentLoaded', () => {
       tile.classList.add(next);
     });
   }
-  // mouse-over a section tab (top bar) or a section tile of the home hero: its icon plays its details again
+  // mouse-over a section tab (top bar), a section tile of the home hero or an icon on the Brand page: its icon plays its details again
   document.addEventListener('mouseover', (e) => {
-    const el = e.target.closest && e.target.closest('.nav-tab, .hero-index a');
-    if (!el || el.contains(e.relatedTarget) || !el.querySelector('.late')) return;
-    if (el.getAnimations({ subtree: true }).some((a) => a.playState === 'running' && /^lateIn/.test(a.animationName || ''))) return;
+    const el = e.target.closest && e.target.closest('.nav-tab, .hero-index a, .icon-tile');
+    if (!el || el.contains(e.relatedTarget) || !(el.querySelector('.late') || el.classList.contains('icon-tile'))) return;
+    if (el.getAnimations({ subtree: true }).some((a) => a.playState === 'running' && /^(lateIn|iconAgain)/.test(a.animationName || ''))) return;
     const next = el.classList.contains('again-a') ? 'again-b' : 'again-a';   // a new animation name restarts it
     el.classList.remove('again-a', 'again-b');
     el.classList.add(next);
+  });
+  // the Brand page shows each section icon as drawn here, so its moving parts can play on mouse-over too
+  document.querySelectorAll('.icon-tile[data-icon] .icon-box').forEach((box) => {
+    const svg = siteIcon(box.parentElement.dataset.icon, 44);
+    if (svg) box.innerHTML = svg;
   });
   document.querySelectorAll('.hero-index a, .explore-card[href]').forEach((a) => {
     const th = themeOfHref(a.getAttribute('href'));
