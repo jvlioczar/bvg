@@ -357,13 +357,13 @@
   .joey-grid { grid-template-columns: repeat(4, 1fr); }
   .joey-grid .mascot-stage { height: 230px; padding: 14px 10px 0; align-items: flex-end; }
   /* every look shares the home page's frame, so each is nudged sideways (--dx) to centre what is actually drawn */
-  .joey-grid .mascot-stage img { flex: none; width: 173px; height: 210px; max-width: none; transform: translateX(var(--dx, 0)); }
+  .joey-grid .mascot-stage img { width: auto; height: 210px; max-width: 100%; transform: translateX(var(--dx, 0)); }
   .joey-grid figcaption { flex-direction: column; align-items: flex-start; justify-content: flex-start; }
   .mascot-role { display: block; font-size: 13px; line-height: 1.35; color: var(--text-light); margin-top: 3px; text-wrap: pretty; }
 
   .anim { opacity: 0; transform: translateY(20px); transition: all 0.6s ease; }
   .anim.visible { opacity: 1; transform: translateY(0); }
-  @media (max-width: 768px) { .about-hero { height: 35vh; min-height: 240px; } .about-content { padding: 0 20px 40px; } .icon-grid { grid-template-columns: repeat(4, 1fr); } .mascot-grid { grid-template-columns: repeat(2, 1fr); } .mascot-stage { height: 160px; } .mascot-stage img { width: 124px; height: 124px; } .joey-grid .mascot-stage { height: 190px; } .joey-grid .mascot-stage img { width: 142px; height: 172px; } .swatch-grid, .swatch-grid.five { grid-template-columns: repeat(3, 1fr); } }
+  @media (max-width: 768px) { .about-hero { height: 35vh; min-height: 240px; } .about-content { padding: 0 20px 40px; } .icon-grid { grid-template-columns: repeat(4, 1fr); } .mascot-grid { grid-template-columns: repeat(2, 1fr); } .mascot-stage { height: 160px; } .mascot-stage img { width: 124px; height: 124px; } .joey-grid .mascot-stage { height: 190px; } .joey-grid .mascot-stage img { width: auto; height: 172px; } .swatch-grid, .swatch-grid.five { grid-template-columns: repeat(3, 1fr); } }
   @media (max-width: 560px) {
     .logo-grid { grid-template-columns: 1fr; } .logo-card.wide { grid-column: auto; }
     .swatch-grid, .swatch-grid.five { grid-template-columns: repeat(2, 1fr); } .family-grid { grid-template-columns: 1fr; } .icon-grid { grid-template-columns: repeat(3, 1fr); }
