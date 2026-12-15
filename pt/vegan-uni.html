@@ -52,9 +52,15 @@
 
 
 
+
+
+
+
 <meta property="og:image:alt" content="Uni Vegana: os nove mascotes do Brisbane Vegan Guide que ensinam o curso">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:locale:alternate" content="en_AU">
+
+
 
 
 
@@ -82,6 +88,10 @@
 <link rel="alternate" hreflang="en" href="https://brisbaneveganguide.com/vegan-uni.html">
 <link rel="alternate" hreflang="pt-BR" href="https://brisbaneveganguide.com/pt/vegan-uni.html">
 <link rel="alternate" hreflang="x-default" href="https://brisbaneveganguide.com/vegan-uni.html">
+
+
+
+
 
 
 
@@ -283,7 +293,7 @@ html:has(.uni-player[open]) { overflow: hidden; }
 .anim.visible { opacity: 1; transform: translateY(0); }
 
 @media (max-width: 900px) {
-  .uni-cast-list { grid-template-columns: repeat(5, minmax(0, 1fr)); row-gap: 14px; }
+  .uni-cast-list { grid-template-columns: repeat(5, minmax(0, 1fr)); row-gap: 2px; }
   .uni-stage { --gap: 16px; grid-template-columns: minmax(0, 210px) minmax(0, 1fr); }
   .uni-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .uni-grid li { grid-column: var(--c3); grid-row: var(--r3); }
@@ -420,7 +430,7 @@ html:has(.uni-player[open]) { overflow: hidden; }
     <div class="uni-cast anim">
       <div class="uni-cast-title" data-i18n="cast.title">Quem ensina</div>
       <ul class="uni-cast-list">
-        <li><img src="../images/mascots/girl-front.svg" alt="" width="84" height="84" loading="lazy"><b>Joy</b><span data-i18n="cast.joy">sua guia</span></li>
+        <li><img src="../images/mascots/girl-front.svg" alt="" width="84" height="84" loading="lazy"><b>Joy</b></li>
         <li><img src="../images/mascots/pig-front.svg" alt="" width="84" height="84" loading="lazy"><b>Pipo</b></li>
         <li><img src="../images/mascots/rooster-front.svg" alt="" width="84" height="84" loading="lazy"><b>Rocco</b></li>
         <li><img src="../images/mascots/sheep-front.svg" alt="" width="84" height="84" loading="lazy"><b>Lola</b></li>
@@ -768,7 +778,6 @@ const i18n = { pt: {
   "go.start": "Começar o curso",
   "go.reset": "Apagar meu progresso",
   "cast.title": "Quem ensina",
-  "cast.joy": "sua guia",
   "text.title": "Todas as lições em texto",
   "text.desc": "As mesmas lições em texto corrido, para ler de uma vez, imprimir ou usar com leitor de tela. Cada uma traz as suas fontes.",
   "player.close": "Fechar a lição",
