@@ -302,7 +302,7 @@ function renderSiteHeader(activeHref, lang = SITE_LANG) {
   </div>`;
 }
 
-// The guide's characters, in the order of the Vegan Uni teachers (Joy, Pipo, Rocco, Lola, Rimp, Wato, Miga, Piu, Joey):
+// The guide's characters, in the order of the Vegan Uni teachers (Joy, Pipo, Rocco, Lola, Rimp, Wato, Miga, Pew, Joey):
 // the drawings in images/mascots/ share one square frame, so their sizes against each other are built in.
 const SITE_MASCOTS = ['girl', 'pig', 'rooster', 'sheep', 'shrimp', 'fish', 'ant', 'sparrow', 'kangaroo'];
 function renderSiteFooter(lang = SITE_LANG) {
