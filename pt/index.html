@@ -828,14 +828,17 @@
       // Joey dresses for the time of year (same pose, like a doodle): Christmas 1-26 December, Halloween 24-31 October,
       // the week up to Mother's Day (second Sunday of May) and NAIDOC Week (first Sunday of July to the next Sunday).
       // Try one with ?joey=christmas|halloween|mothers-day|naidoc (or ?joey=none).
+      // SEASONS_ON: the date switch is off for now; the main Joey shows until it's switched on.
       (function () {
         var img = document.currentScript.previousElementSibling, now = new Date();
         var today = new Date(now.getFullYear(), now.getMonth(), now.getDate()), y = today.getFullYear();
         var sunday = function (month, n) { var d = new Date(y, month, 1); d.setDate(1 + (7 - d.getDay()) % 7 + 7 * (n - 1)); return d; };
         var plus = function (d, days) { var e = new Date(d); e.setDate(e.getDate() + days); return e; };
+        var SEASONS_ON = false;
         var m = today.getMonth(), day = today.getDate(), look = '';
         var mum = sunday(4, 2), naidoc = sunday(6, 1);
-        if (m === 11 && day <= 26) look = 'christmas';
+        if (!SEASONS_ON) look = '';
+        else if (m === 11 && day <= 26) look = 'christmas';
         else if (m === 9 && day >= 24) look = 'halloween';
         else if (today >= plus(mum, -6) && today <= mum) look = 'mothers-day';
         else if (today >= naidoc && today <= plus(naidoc, 7)) look = 'naidoc';
