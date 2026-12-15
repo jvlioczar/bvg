@@ -113,12 +113,12 @@ const siteNavLabel = (link, lang) => (lang === 'pt' ? SITE_NAV_PT[link.href] : l
 const SITE_CHROME_TEXT = {
   en: {
     skip: 'Skip to content', search: 'Search venues, people, answers…', searchLabel: 'Search the site', clear: 'Clear search',
-    langLabel: 'Switch language (EN/PT)', otherLang: 'PT', siteMap: 'Site Map', brand: 'Brand', views: 'views', tagline: 'A better world for the animals',
+    langLabel: 'Switch language (EN/PT)', otherLang: 'PT', siteMap: 'Site Map', brand: 'Brand', views: 'views', tagline: 'A better world <span>for the animals</span>',
     privacy: 'Privacy Policy', created: 'Created by', top: 'Back to top', share: 'Share this page', copied: 'Link copied!',
   },
   pt: {
     skip: 'Pular para o conteúdo', search: 'Buscar locais, pessoas, respostas…', searchLabel: 'Buscar no site', clear: 'Limpar a busca',
-    langLabel: 'Mudar idioma (EN/PT)', otherLang: 'EN', siteMap: 'Mapa do Site', brand: 'Marca', views: 'visualizações', tagline: 'Um mundo melhor para os animais',
+    langLabel: 'Mudar idioma (EN/PT)', otherLang: 'EN', siteMap: 'Mapa do Site', brand: 'Marca', views: 'visualizações', tagline: 'Um mundo melhor <span>para os animais</span>',
     privacy: 'Política de Privacidade', created: 'Criado por', top: 'Voltar ao topo', share: 'Compartilhar esta página', copied: 'Link copiado!',
   },
 };
