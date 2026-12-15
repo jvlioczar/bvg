@@ -94,9 +94,27 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
 <meta property="og:image:alt" content="Brisbane Vegan Guide - illustrated map of Brisbane">
 <meta property="og:locale" content="en_AU">
 <meta property="og:locale:alternate" content="pt_BR">
+
+
+
+
+
+
 
 
 
@@ -225,6 +243,18 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="theme-color" content="#1f2d1a">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -245,12 +275,12 @@
 
   /* logos: every version on the background it is made for */
   .logo-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
-  .logo-card { margin: 0; background: #fff; border-radius: 16px; overflow: hidden; border: 2px solid var(--ink); }
+  .logo-card { margin: 0; background: #fff; border-radius: 16px; overflow: hidden; }
   .logo-card.wide { grid-column: span 2; }
   .logo-stage { height: 190px; display: flex; align-items: center; justify-content: center; padding: 30px; }
   .logo-card.wide .logo-stage { height: 150px; }
   .logo-stage img { max-width: 100%; max-height: 100%; display: block; }
-  .logo-card figcaption { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 16px; font: 700 14px var(--font-text, 'Cabin', sans-serif); border-top: 2px solid var(--ink); }
+  .logo-card figcaption { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 16px; font: 700 14px var(--font-text, 'Cabin', sans-serif); }
   .dl { font-size: 12px; font-weight: 700; letter-spacing: .06em; color: var(--ink); text-decoration: none; background: #c9e65a; border: 2px solid var(--ink); border-radius: 10px; padding: 5px 10px; transition: transform .15s, box-shadow .15s; }
   .dl:hover { transform: translate(-2px, -2px); box-shadow: 4px 4px 0 var(--ink); }
 
@@ -268,13 +298,13 @@
   /* palette: click a colour to copy its code */
   .swatch-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
   .swatch-grid.five { grid-template-columns: repeat(5, 1fr); }
-  .swatch { border: 2px solid var(--ink); border-radius: 16px; min-height: 130px; padding: 14px 16px; display: flex; flex-direction: column; align-items: flex-start; text-align: left; gap: 4px; cursor: pointer; font: inherit; transition: transform .15s, box-shadow .15s; }
+  .swatch { border: none; border-radius: 16px; min-height: 130px; padding: 14px 16px; display: flex; flex-direction: column; align-items: flex-start; text-align: left; gap: 4px; cursor: pointer; font: inherit; transition: transform .15s, box-shadow .15s; }
   .swatch:hover { transform: translate(-3px, -3px); box-shadow: 5px 5px 0 var(--ink); }
   .sw-name { font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase; font-size: 15px; line-height: 1.1; }
   .sw-use { font-size: 13px; opacity: .85; }
   .sw-hex { margin-top: auto; font-size: 13px; font-weight: 700; letter-spacing: .06em; }
   .family-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
-  .family { border: 2px solid var(--ink); border-radius: 18px; padding: 10px; display: flex; flex-direction: column; gap: 8px; }
+  .family { border-radius: 18px; padding: 10px; display: flex; flex-direction: column; gap: 8px; }
   .family .swatch.main { min-height: 116px; border-radius: 12px; }
   .family-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
   .swatch.mini { min-height: 70px; padding: 9px 10px; border-radius: 12px; gap: 2px; }
@@ -286,10 +316,10 @@
   /* mascots: each on a soft section colour, like the logos on their backgrounds */
   .brand-lead a { color: var(--ink); font-weight: 700; }
   .mascot-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-  .mascot { margin: 0; background: #fff; border-radius: 16px; overflow: hidden; border: 2px solid var(--ink); display: flex; flex-direction: column; }
+  .mascot { margin: 0; background: #fff; border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; }
   .mascot-stage { height: 190px; display: flex; align-items: center; justify-content: center; padding: 18px; }
   .mascot-stage img { width: 150px; height: 150px; display: block; }
-  .mascot figcaption { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 16px; border-top: 2px solid var(--ink); flex: 1; }
+  .mascot figcaption { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 16px; flex: 1; }
   .mascot-name { font-family: 'BBH Hegarty', 'Archivo Black', sans-serif; text-transform: uppercase; font-size: 17px; line-height: 1.1; color: var(--ink); }
   .mascot .dl { white-space: nowrap; flex: none; }
   .mascot-role { display: block; font-size: 13px; line-height: 1.35; color: var(--text-light); margin-top: 3px; text-wrap: pretty; }
@@ -470,6 +500,8 @@
       <div class="icon-tile glyph"><div class="icon-box" style="background:#1f2d1a; color:#c9e65a"><svg width="30" height="30" aria-hidden="true" viewBox="0 0 24 24"><text x="12" y="18.4" text-anchor="middle" class="be-glyph" fill="currentColor" stroke="currentColor" stroke-width="0.7" stroke-linejoin="round" font-family="Cabin, sans-serif" font-weight="700" font-size="17.5">Bē</text></svg></div><span data-i18n="icon.link.behance">Behance</span></div>
       <div class="icon-tile glyph"><div class="icon-box" style="background:#1f2d1a; color:#c9e65a"><svg width="30" height="30" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.8 20.9c.7.7 1.7.7 2.4 0C15.5 18.6 19 14.5 19 10a7 7 0 0 0-14 0c0 4.5 3.5 8.6 5.8 10.9z"/><circle cx="12" cy="10" r="2.5"/></svg></div><span data-i18n="icon.link.maps">Google Maps</span></div>
       <div class="icon-tile glyph"><div class="icon-box" style="background:#1f2d1a; color:#c9e65a"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M7 1.5h10A5.5 5.5 0 0 1 22.5 7v10a5.5 5.5 0 0 1-5.5 5.5H7A5.5 5.5 0 0 1 1.5 17V7A5.5 5.5 0 0 1 7 1.5zM12 6.7a5.3 5.3 0 1 0 0 10.6 5.3 5.3 0 0 0 0-10.6zM12 9.3a2.7 2.7 0 1 1 0 5.4 2.7 2.7 0 0 1 0-5.4zM17.7 4.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></div><span data-i18n="icon.link.instagram">Instagram</span></div>
+      <div class="icon-tile glyph"><div class="icon-box" style="background:#1f2d1a; color:#c9e65a"><svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><circle cx="18" cy="5" r="3.4" stroke="none"/><circle cx="6" cy="12" r="3.4" stroke="none"/><circle cx="18" cy="19" r="3.4" stroke="none"/><path d="M6 12L18 5M6 12l12 7" fill="none"/></svg></div><span data-i18n="icon.link.share">Share</span></div>
+      <div class="icon-tile glyph"><div class="icon-box" style="background:#1f2d1a; color:#c9e65a"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19.5V5M5.5 11.5L12 5l6.5 6.5"/></svg></div><span data-i18n="icon.link.top">Back to top</span></div>
     </div>
 
     <div class="section-title anim" data-i18n="pal.title">Colour palette</div>
@@ -533,7 +565,7 @@
         <figcaption><span><span class="mascot-name">Joey</span><span class="mascot-role" data-i18n="mascot.joey">Kangaroo · wild animals and the big picture</span></span><a class="dl" href="images/mascots/kangaroo-front.svg" download><span data-i18n="logo.dl">SVG</span> ↓</a></figcaption>
       </figure>
     </div>
-    <p class="brand-note anim" data-i18n="mascot.note">Want to use a mascot? Download it here, and please keep its look and colours as they are.</p>
+    <p class="brand-note anim" data-i18n="mascot.note">Want to use a mascot? Download it here to share or promote the Brisbane Vegan Guide, and please keep its look and colours as they are. The mascots aren't for anything else, so no merch, ads or commercial projects of your own.</p>
 
   </div>
 
@@ -644,6 +676,8 @@ const i18n = {
     "icon.link.behance": "Behance",
     "icon.link.maps": "Google Maps",
     "icon.link.instagram": "Instagram",
+    "icon.link.share": "Compartilhar",
+    "icon.link.top": "Voltar ao topo",
     "pal.f.comp": "Complementar",
     "pal.f.detail": "Detalhe",
     "pal.f.ink": "Tinta",
@@ -663,7 +697,7 @@ const i18n = {
     "pal.sections": "Cores das seções",
     "mascot.title": "Mascotes",
     "mascot.p": "Nove amigos que ensinam o curso da <a href=\"vegan-uni.html\">Uni Vegana</a>: uma guia e oito animais, cada um com seu assunto favorito. Todos usam as cores das seções. Ilustrações de <a href=\"https://www.behance.net/taigues\" target=\"_blank\" rel=\"noopener\">Taigues</a>.",
-    "mascot.note": "Quer usar um mascote? Baixe aqui e, por favor, mantenha o visual e as cores como estão.",
+    "mascot.note": "Quer usar um mascote? Baixe aqui para divulgar o Brisbane Vegan Guide e, por favor, mantenha o visual e as cores como estão. Os mascotes não podem ser usados para outros fins, como produtos, anúncios ou projetos comerciais próprios.",
     "mascot.joy": "Sua guia na Uni Vegana",
     "mascot.pipo": "Porco · sentimentos e justiça",
     "mascot.rocco": "Galo · aves e ovos",

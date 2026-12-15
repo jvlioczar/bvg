@@ -397,7 +397,7 @@ function initBackToTop() {
   btn.id = 'backToTop';
   btn.className = 'back-to-top';
   btn.setAttribute('aria-label', SITE_CHROME_TEXT[SITE_LANG].top);
-  btn.innerHTML = '<svg width="18" height="18" viewBox="0 0 16 16" fill="none"><path d="M8 12.5V3.5M3.5 8L8 3.5 12.5 8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  btn.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19.5V5M5.5 11.5L12 5l6.5 6.5"/></svg>';
   btn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
   document.body.appendChild(btn);
   window.addEventListener('scroll', () => btn.classList.toggle('visible', siteFloatingButtonsShown()));
@@ -413,7 +413,7 @@ function initShareButton() {
   btn.id = 'shareBtn';
   btn.className = 'share-fab';
   btn.setAttribute('aria-label', SITE_CHROME_TEXT[SITE_LANG].share);
-  btn.innerHTML = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="10.6" x2="15.4" y2="6.4"/><line x1="8.6" y1="13.4" x2="15.4" y2="17.6"/></svg>';
+  btn.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><circle cx="18" cy="5" r="3.4" stroke="none"/><circle cx="6" cy="12" r="3.4" stroke="none"/><circle cx="18" cy="19" r="3.4" stroke="none"/><path d="M6 12L18 5M6 12l12 7" fill="none"/></svg>';
   btn.addEventListener('click', shareCurrentPage);
   document.body.appendChild(btn);
   window.addEventListener('scroll', () => btn.classList.toggle('visible', siteFloatingButtonsShown()));
