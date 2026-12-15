@@ -355,14 +355,15 @@
   .mascot .dl { white-space: nowrap; flex: none; }
   /* Special Joeys: the home page's Joey in his outfits for special days (taller drawings, four across) */
   .joey-grid { grid-template-columns: repeat(4, 1fr); }
-  .joey-grid .mascot-stage { height: 230px; padding: 14px 10px 0; align-items: flex-end; }
-  .joey-grid .mascot-stage img { width: auto; height: 210px; max-width: 100%; }
+  .joey-grid .mascot-stage { height: 210px; padding: 14px 10px 0; align-items: flex-end; }
+  /* every look shares the home page's frame, so each is nudged sideways (--dx) to centre what is actually drawn */
+  .joey-grid .mascot-stage img { width: min(100%, 173px); height: auto; transform: translateX(var(--dx, 0)); }
   .joey-grid figcaption { flex-direction: column; align-items: flex-start; justify-content: flex-start; }
   .mascot-role { display: block; font-size: 13px; line-height: 1.35; color: var(--text-light); margin-top: 3px; text-wrap: pretty; }
 
   .anim { opacity: 0; transform: translateY(20px); transition: all 0.6s ease; }
   .anim.visible { opacity: 1; transform: translateY(0); }
-  @media (max-width: 768px) { .about-hero { height: 35vh; min-height: 240px; } .about-content { padding: 0 20px 40px; } .icon-grid { grid-template-columns: repeat(4, 1fr); } .mascot-grid { grid-template-columns: repeat(2, 1fr); } .mascot-stage { height: 160px; } .mascot-stage img { width: 124px; height: 124px; } .joey-grid .mascot-stage { height: 190px; } .joey-grid .mascot-stage img { width: auto; height: 172px; } .swatch-grid, .swatch-grid.five { grid-template-columns: repeat(3, 1fr); } }
+  @media (max-width: 768px) { .about-hero { height: 35vh; min-height: 240px; } .about-content { padding: 0 20px 40px; } .icon-grid { grid-template-columns: repeat(4, 1fr); } .mascot-grid { grid-template-columns: repeat(2, 1fr); } .mascot-stage { height: 160px; } .mascot-stage img { width: 124px; height: 124px; } .joey-grid .mascot-stage { height: 196px; } .joey-grid .mascot-stage img { width: min(100%, 150px); } .swatch-grid, .swatch-grid.five { grid-template-columns: repeat(3, 1fr); } }
   @media (max-width: 560px) {
     .logo-grid { grid-template-columns: 1fr; } .logo-card.wide { grid-column: auto; }
     .swatch-grid, .swatch-grid.five { grid-template-columns: repeat(2, 1fr); } .family-grid { grid-template-columns: 1fr; } .icon-grid { grid-template-columns: repeat(3, 1fr); }
@@ -607,19 +608,19 @@
     <p class="brand-lead anim" data-i18n="sj.p">Em dias especiais, o Joey se arruma para a ocasião no mapa da nossa página inicial. Mesma pose, mesma patinha apontando, só um detalhe para o dia. Cada versão aparece sozinha, pela data do seu aparelho.</p>
     <div class="mascot-grid joey-grid anim">
       <figure class="mascot">
-        <div class="mascot-stage" style="background:#ffd8ce"><img src="../images/mascots/kangaroo-pointing-christmas.svg" alt="" width="157" height="190" loading="lazy"></div>
-        <figcaption><span><span class="mascot-name" data-i18n="sj.xmas">Natal</span><span class="mascot-role" data-i18n="sj.xmas.when">De 1 a 26 de dezembro</span></span><a class="dl" href="../images/mascots/kangaroo-pointing-christmas.svg" download><span data-i18n="logo.dl">SVG</span> ↓</a></figcaption>
+        <div class="mascot-stage" style="background:#ffd8ce"><img src="../images/mascots/kangaroo-pointing-christmas.svg" style="--dx:-4.4%" alt="" width="157" height="190" loading="lazy"></div>
+        <figcaption><span><span class="mascot-name" data-i18n="sj.xmas">Natal</span><span class="mascot-role" data-i18n="sj.xmas.when">De 20 a 26 de dezembro</span></span><a class="dl" href="../images/mascots/kangaroo-pointing-christmas.svg" download><span data-i18n="logo.dl">SVG</span> ↓</a></figcaption>
       </figure>
       <figure class="mascot">
-        <div class="mascot-stage" style="background:#ddd4f8"><img src="../images/mascots/kangaroo-pointing-halloween.svg" alt="" width="157" height="190" loading="lazy"></div>
+        <div class="mascot-stage" style="background:#ddd4f8"><img src="../images/mascots/kangaroo-pointing-halloween.svg" style="--dx:-4.4%" alt="" width="157" height="190" loading="lazy"></div>
         <figcaption><span><span class="mascot-name" data-i18n="sj.hw">Halloween</span><span class="mascot-role" data-i18n="sj.hw.when">De 24 a 31 de outubro</span></span><a class="dl" href="../images/mascots/kangaroo-pointing-halloween.svg" download><span data-i18n="logo.dl">SVG</span> ↓</a></figcaption>
       </figure>
       <figure class="mascot">
-        <div class="mascot-stage" style="background:#fdeea0"><img src="../images/mascots/kangaroo-pointing-naidoc.svg" alt="" width="157" height="190" loading="lazy"></div>
+        <div class="mascot-stage" style="background:#fdeea0"><img src="../images/mascots/kangaroo-pointing-naidoc.svg" style="--dx:-9.2%" alt="" width="157" height="190" loading="lazy"></div>
         <figcaption><span><span class="mascot-name" data-i18n="sj.naidoc">NAIDOC Week</span><span class="mascot-role" data-i18n="sj.naidoc.when">Do primeiro domingo de julho, por uma semana</span></span><a class="dl" href="../images/mascots/kangaroo-pointing-naidoc.svg" download><span data-i18n="logo.dl">SVG</span> ↓</a></figcaption>
       </figure>
       <figure class="mascot">
-        <div class="mascot-stage" style="background:#fad4e6"><img src="../images/mascots/kangaroo-pointing-mothers-day.svg" alt="" width="157" height="190" loading="lazy"></div>
+        <div class="mascot-stage" style="background:#fad4e6"><img src="../images/mascots/kangaroo-pointing-mothers-day.svg" style="--dx:5.4%" alt="" width="157" height="190" loading="lazy"></div>
         <figcaption><span><span class="mascot-name" data-i18n="sj.mum">Dia das Mães</span><span class="mascot-role" data-i18n="sj.mum.when">A semana até o segundo domingo de maio</span></span><a class="dl" href="../images/mascots/kangaroo-pointing-mothers-day.svg" download><span data-i18n="logo.dl">SVG</span> ↓</a></figcaption>
       </figure>
     </div>
@@ -767,7 +768,7 @@ const i18n = {
     "sj.title": "Joeys especiais",
     "sj.p": "Em dias especiais, o Joey se arruma para a ocasião no mapa da nossa página inicial. Mesma pose, mesma patinha apontando, só um detalhe para o dia. Cada versão aparece sozinha, pela data do seu aparelho.",
     "sj.xmas": "Natal",
-    "sj.xmas.when": "De 1 a 26 de dezembro",
+    "sj.xmas.when": "De 20 a 26 de dezembro",
     "sj.hw": "Halloween",
     "sj.hw.when": "De 24 a 31 de outubro",
     "sj.naidoc": "NAIDOC Week",
