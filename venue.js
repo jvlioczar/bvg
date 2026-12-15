@@ -81,7 +81,7 @@ const PLATFORM_ICONS = {
   uber_eats: '<path d="M17 16v-4a7 7 0 0 1 14 0v4" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><path class="a" d="M8 16h32l-2.6 24a4 4 0 0 1-4 3.5H14.6a4 4 0 0 1-4-3.5z"/><circle class="b" cx="17" cy="23" r="2"/><circle class="b" cx="31" cy="23" r="2"/>',
   doordash: '<path class="a" d="M32.4813,35.0374l-6.9545.0158-7.8326-8.3746,15.0819-.0769a2.659,2.659,0,0,0,2.6456-2.659h0a2.6591,2.6591,0,0,0-2.671-2.659l-19.51.0874L4.5,12.9468l27.9576.0033A11.0436,11.0436,0,0,1,43.5,23.9938h0A11.0436,11.0436,0,0,1,32.4813,35.0374Z"/>',
   tripadvisor: '<path class="a" d="M3 14c8-6 34-6 42 0l-8 3H11z"/><circle class="a" cx="13.5" cy="27" r="11"/><circle class="a" cx="34.5" cy="27" r="11"/><circle class="b" cx="13.5" cy="27" r="5.5"/><circle class="b" cx="34.5" cy="27" r="5.5"/><circle cx="13.5" cy="27" r="2.2"/><circle cx="34.5" cy="27" r="2.2"/>',
-  yelp: '<path d="M23 21V7M29 24l12-5M28.5 31l8 9M19 31.5l-7 10M17.5 25L6 21" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"/>',
+  yelp: '<path d="M23 21V7M29 24l12-5M28.5 31l8 9M19 31.5l-7 10M17.5 25L6 21" fill="none" stroke="currentColor" stroke-width="8.5" stroke-linecap="round"/>',
   opentable: '<circle class="a" cx="7" cy="24" r="4"/><circle class="a" cx="30" cy="24" r="15"/><circle class="b" cx="30" cy="24" r="5.5"/>',
   wanderlog: '<circle class="a" cx="24" cy="24" r="20"/><path class="b" d="M33 15l-5 13-13 5 5-13z"/><circle cx="24" cy="24" r="2.6"/>',
   other: '<rect class="a" x="6" y="24" width="9" height="18" rx="2"/><rect class="a" x="19.5" y="14" width="9" height="28" rx="2"/><rect class="a" x="33" y="6" width="9" height="36" rx="2"/>',
