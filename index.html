@@ -582,8 +582,9 @@
     to   { opacity: 1; transform: none; }
   }
   /* Joey stands on the map, pointing at the bottom-left pin, once the pins have landed. Placed in % of the map so it
-     keeps pointing at that pin at every size (his fingertip is at 98.8% / 53.3% of his drawing) */
-  .hero-illustration img.hero-joey { position: absolute; left: 20.4%; top: 52%; width: 30.5%; height: auto; transform: none;
+     keeps pointing at that pin at every size (his fingertip is at 88.1% / 68.4% of his drawing). His seasonal outfits
+     (hats, flag, thought bubble) share the drawing's frame, so every version sits in the same place. */
+  .hero-illustration img.hero-joey { position: absolute; left: 11.66%; top: 30.01%; width: 44.14%; height: auto; transform: none;
     pointer-events: none; z-index: 1; animation: heroJoey 0.6s cubic-bezier(0.12, 0.8, 0.25, 1) 2.3s both; }
   @keyframes heroJoey {
     from { opacity: 0; transform: translateY(14px) scale(0.96); }
@@ -821,7 +822,27 @@
         <use href="#heroPin" x="827.7" y="564.9" width="35.6" height="49.1"/>
         <use href="#heroPin" x="869.7" y="439.9" width="35.6" height="49.1"/>
       </svg>
-      <img class="hero-joey" src="images/mascots/kangaroo-pointing.svg" width="126" height="150" alt="" aria-hidden="true">
+      <img class="hero-joey" src="images/mascots/kangaroo-pointing.svg" width="182" height="221" alt="" aria-hidden="true">
+      <script>
+      // Joey dresses for the time of year (same pose, like a doodle): Christmas 1-26 December, Halloween 24-31 October,
+      // the week up to Mother's Day (second Sunday of May) and NAIDOC Week (first Sunday of July to the next Sunday).
+      // Try one with ?joey=christmas|halloween|mothers-day|naidoc (or ?joey=none).
+      (function () {
+        var img = document.currentScript.previousElementSibling, now = new Date();
+        var today = new Date(now.getFullYear(), now.getMonth(), now.getDate()), y = today.getFullYear();
+        var sunday = function (month, n) { var d = new Date(y, month, 1); d.setDate(1 + (7 - d.getDay()) % 7 + 7 * (n - 1)); return d; };
+        var plus = function (d, days) { var e = new Date(d); e.setDate(e.getDate() + days); return e; };
+        var m = today.getMonth(), day = today.getDate(), look = '';
+        var mum = sunday(4, 2), naidoc = sunday(6, 1);
+        if (m === 11 && day <= 26) look = 'christmas';
+        else if (m === 9 && day >= 24) look = 'halloween';
+        else if (today >= plus(mum, -6) && today <= mum) look = 'mothers-day';
+        else if (today >= naidoc && today <= plus(naidoc, 7)) look = 'naidoc';
+        var asked = (location.search.match(/[?&]joey=([a-z-]+)/) || [])[1];
+        if (asked) look = /^(christmas|halloween|mothers-day|naidoc)$/.test(asked) ? asked : '';
+        if (look) img.src = img.src.replace('kangaroo-pointing.svg', 'kangaroo-pointing-' + look + '.svg');
+      })();
+      </script>
     </div>
     <h1><span class="hero-word">Brisbane</span> <span class="hero-word accent">Vegan</span> <span class="hero-word">Guide</span></h1>
     <p class="hero-sub" data-i18n="hero.subtitle">Your compass to vegan living <span>in Brisbane and surrounds</span></p>
