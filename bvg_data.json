@@ -687,20 +687,20 @@
     "extra_links": { "wanderlog": "https://wanderlog.com/place/details/14541053/pippas-pantry" },
     "tags": ["100% Vegan", "Cakes", "Bakery", "Desserts", "Pastries", "Takeaway"],
     "desc": {
-      "en": "Pippa's Pantry is a 100% vegan cake, cupcake and cookie shop in Camp Hill, run by baker Pippa Blatch since 2017. Every cake, cupcake and treat is baked fresh daily — dairy, egg and gelatine-free — with custom celebration cakes made to order, available for pickup or delivery from the shop's pink storefront.",
-      "pt": "O Pippa's Pantry é uma loja de bolos, cupcakes e cookies 100% vegana em Camp Hill, comandada pela confeiteira Pippa Blatch desde 2017. Todo bolo, cupcake e docinho é assado fresco todos os dias — sem laticínios, ovos ou gelatina — com bolos personalizados para celebrações feitos sob encomenda, disponíveis para retirada na lojinha rosa ou para entrega."
+      "en": "Pippa's Pantry is a 100% vegan cake, cupcake and cookie shop in Camp Hill, run by baker Pippa Blatch since 2017. Everything is baked fresh to order — dairy, egg and gelatine-free — from custom celebration cakes to cupcakes and cookies. Her pink shop on Old Cleveland Road opens just two mornings a week, and most orders are collected from her registered kitchen in Rochedale.",
+      "pt": "O Pippa's Pantry é uma loja de bolos, cupcakes e cookies 100% vegana em Camp Hill, comandada pela confeiteira Pippa Blatch desde 2017. Tudo é feito fresquinho sob encomenda — sem laticínios, ovos ou gelatina —, dos bolos personalizados para celebrações aos cupcakes e cookies. A lojinha rosa na Old Cleveland Road abre só duas manhãs por semana, e a maioria das encomendas é retirada na cozinha registrada dela, em Rochedale."
     },
     "instagram_reel": "https://www.instagram.com/reel/Dc0FevVy_Vn/embed/",
     "web": { "site": "https://pippaspantryonline.com", "instagram": "https://instagram.com/pippas.pantry", "facebook": "https://facebook.com/pippaspantry1", "tiktok": "" },
     "address": "565 Old Cleveland Road, Camp Hill, QLD 4152",
     "maps_url": "https://www.google.com/maps/search/565+Old+Cleveland+Road+Camp+Hill+QLD+4152",
     "why": {
-      "en": "A 100% vegan cake shop specialising in custom celebration cakes, baked fresh daily by a vegan baker of over 12 years.",
-      "pt": "Uma loja de bolos 100% vegana especializada em bolos personalizados para celebrações, feitos frescos todos os dias por uma confeiteira vegana há mais de 12 anos."
+      "en": "A 100% vegan cake shop specialising in custom celebration cakes, baked fresh to order by a baker who has been vegan for over 12 years.",
+      "pt": "Uma loja de bolos 100% vegana especializada em bolos personalizados para celebrações, feitos sob encomenda por uma confeiteira que é vegana há mais de 12 anos."
     },
     "what_to_order": {
-      "en": "A custom celebration cake, cupcakes, and a box of fresh cookies from the bakery counter.",
-      "pt": "Um bolo personalizado de celebração, cupcakes e uma caixa de cookies fresquinhos do balcão da loja."
+      "en": "A custom celebration cake, or cupcakes and cookies from the pink shop on one of its open mornings.",
+      "pt": "Um bolo personalizado de celebração, ou cupcakes e cookies da lojinha rosa numa das manhãs em que ela abre."
     },
     "when": {
       "en": "Founded in 2017 by Pippa Blatch, who started baking at the end of that year and went full-time within months. Pippa's Pantry has grown into a dedicated vegan cake shop in Camp Hill.",
@@ -836,7 +836,8 @@
     "slug": "vega-cafe",
     "name": "Vega Cafe",
     "vegan": "Yes",
-    "badge": "",
+    "badge": "Closing after Christmas",
+    "badge_pt": "Fecha depois do Natal",
     "founders": ["Pratana Langkapinth", "Prince Khamkaew"],
     "founded": 2021,
     "contact": { "emails": ["winfinitycafe@gmail.com"] },
@@ -844,8 +845,8 @@
     "extra_links": { "wanderlog": "https://wanderlog.com/place/details/9257960/vega-cafe" },
     "tags": ["99% Vegan", "Café", "Thai", "Brunch", "Gluten-Free", "Dinner"],
     "desc": {
-      "en": "Vega Cafe is a plant-based café in Spring Hill serving Thai-inspired comfort food with a creative twist — think loaded rice noodles, stuffed murtabah and vegan omelettes — plus desserts and coffee. The whole menu is vegan, with cow's milk available on request.",
-      "pt": "O Vega Cafe é um café à base de plantas em Spring Hill com comida reconfortante de inspiração tailandesa e um toque criativo — pense em macarrão de arroz caprichado, murtabah recheado e omeletes veganas — além de sobremesas e café. Todo o cardápio é vegano, com leite de vaca disponível a pedido."
+      "en": "Vega Cafe is a plant-based café in Spring Hill serving Thai-inspired comfort food with a creative twist — think loaded rice noodles, stuffed murtabah and vegan omelettes — plus desserts and coffee. The whole menu is vegan, with cow's milk available on request. Vega Cafe closes for good after Christmas 2026, so catch it while you can.",
+      "pt": "O Vega Cafe é um café à base de plantas em Spring Hill com comida reconfortante de inspiração tailandesa e um toque criativo — pense em macarrão de arroz caprichado, murtabah recheado e omeletes veganas — além de sobremesas e café. Todo o cardápio é vegano, com leite de vaca disponível a pedido. O Vega Cafe fecha de vez depois do Natal de 2026, então aproveite enquanto dá."
     },
     "instagram_reel": "https://www.instagram.com/reel/DcBilf1OUcQ/embed/",
     "web": { "site": "https://vegacafe.com.au/", "instagram": "https://instagram.com/vega_cafe_", "facebook": "https://facebook.com/vegacafebrisbane", "tiktok": "" },

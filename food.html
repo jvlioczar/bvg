@@ -1786,6 +1786,7 @@ const venues = [
       pt: "Café vegano de dia, cozinha de inspiração tailandesa à noite — clássicos de brunch ao lado de curries, pratos de macarrão e 'tofish' & chips."
     },
     tags: ["99% Vegan", "Café", "Thai", "Brunch", "Gluten-Free", "Dinner"],
+    closing: { en: "Closing after Christmas", pt: "Fecha depois do Natal" },
     rating: 4.57, votes: 0,
     url: "vega-cafe.html"
   },
@@ -2577,6 +2578,7 @@ function renderCards() {
       <div class="card-name">${v.name}</div>
       <div class="card-location">${locText(v)}</div>
       ${v.closed ? `<div class="card-closed-badge">${SITE_VENUE_TEXT.closed}</div>` : ''}
+      ${v.closing && !v.closed ? `<div class="card-closed-badge">${v.closing[currentLang]}</div>` : ''}
       <div class="card-desc">${v.desc[currentLang]}</div>
       <div class="card-tags">${v.tags.map(t => `<span class="tag${siteTagClass(t)}">${siteTagName(t, currentLang)}</span>`).join('')}</div>
       <div class="card-bottom">
