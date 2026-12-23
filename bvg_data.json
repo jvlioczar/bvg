@@ -587,7 +587,7 @@
       "pt": "O Neon Ramen é um restaurante e bar de ramen 100% vegano em Everton Park, num espaço com luzes neon e inspiração anime/cyberpunk, teto com cerejeiras e mesas de jogos. Seu cardápio à base de plantas traz ramen de missô encorpado e tantanmen picante com macarrão caseiro, bowls \"monte o seu\" e milk-shakes, além de um bar completo."
     },
     "instagram_reel": "https://www.instagram.com/reel/C1BbE61xU1P/embed/",
-    "web": { "site": "https://neonramen.com.au", "instagram": "https://instagram.com/neonramen_restaurantandbar", "facebook": "https://facebook.com/neonramenrestaurant", "tiktok": "" },
+    "web": { "site": "", "instagram": "https://instagram.com/neonramen_restaurantandbar", "facebook": "https://facebook.com/neonramenrestaurant", "tiktok": "" },
     "address": "471 South Pine Road, Everton Park, QLD 4053",
     "maps_url": "https://www.google.com/maps/search/471+South+Pine+Road+Everton+Park+QLD+4053",
     "why": {
@@ -744,7 +744,7 @@
       "pt": "O The Green Edge é um destino vegano único e completo em Brisbane, combinando bistrô, café, deli, bar de sucos, sorveteria e mercearia. Oferece uma experiência totalmente à base de plantas — desde refeições casuais e café especial até sucos frescos, sobremesas e uma ampla variedade de produtos veganos — tornando-se o lugar ideal para comer e comprar em um só espaço."
     },
     "instagram_reel": "https://www.instagram.com/reel/DXN8dC-gKbO/embed/",
-    "web": { "site": "https://greenedgeonline.com.au", "instagram": "https://instagram.com/thegreenedge", "facebook": "https://facebook.com/thegreenedgevegancafe", "tiktok": "https://www.tiktok.com/@the.green.edge" },
+    "web": { "site": "https://www.thegreenedge.com.au/", "instagram": "https://instagram.com/thegreenedge", "facebook": "https://facebook.com/thegreenedgevegancafe", "tiktok": "https://www.tiktok.com/@the.green.edge" },
     "address": "Shop 2B, 229 Lutwyche Road, Windsor, QLD 4030",
     "maps_url": "https://www.google.com/maps/search/Shop+2B+229+Lutwyche+Road+Windsor+QLD+4030",
     "why": {
@@ -836,8 +836,8 @@
     "slug": "vega-cafe",
     "name": "Vega Cafe",
     "vegan": "Yes",
-    "badge": "Closing after Christmas",
-    "badge_pt": "Fecha depois do Natal",
+    "badge": "Last day: 27 December",
+    "badge_pt": "Último dia: 27 de dezembro",
     "founders": ["Pratana Langkapinth", "Prince Khamkaew"],
     "founded": 2021,
     "contact": { "emails": ["winfinitycafe@gmail.com"] },
