@@ -24,6 +24,10 @@ const VENUE_TEXT = {
     "meth.ratio": "Each platform's score is <strong>30% Prior</strong> + <strong>70% Wilson</strong>. The platforms are then averaged using their Review Confidence as weights, and converted to a 0–10 scale with a published minimum of <strong>8.0/10</strong>. That 0–10 result is the score you see; a more precise version of it works behind the scenes to rank venues.",
     "meth.conf": "How much each platform counts. Confidence rises quickly at low review volumes and levels off at 99% from 5,000 reviews (7.7% at 100 reviews, 58.4% at 1,000, 86.2% at 2,000): more reviews mean more credibility, but with diminishing returns. Hover over the rating to see the confidence for this venue's total number of reviews.",
     "meth.more": "Read the full explanation →",
+    "video.play": "Watch the video",
+    "video.note": "The video is on Instagram and only loads after you click. Instagram may then set its own cookies.",
+    "video.open": "Open on Instagram",
+    "video.title": "Instagram video from this venue",
     "sug.title": "Suggestions",
     "sug.desc": "You might also like:",
     "sug.more": "View venue",
@@ -53,6 +57,10 @@ const VENUE_TEXT = {
     "meth.ratio": "A pontuação de cada plataforma é <strong>30% Prior</strong> + <strong>70% Wilson</strong>. Depois as plataformas são combinadas usando a Confiança das avaliações como peso, e convertidas para a escala de 0 a 10 com mínimo publicado de <strong>8,0/10</strong>. Esse resultado de 0 a 10 é a nota que você vê; uma versão mais precisa dela trabalha nos bastidores para ordenar os locais.",
     "meth.conf": "Quanto cada plataforma pesa. A confiança sobe rápido com poucas avaliações e estabiliza em 99% a partir de 5.000 avaliações (7,7% com 100 avaliações, 58,4% com 1.000, 86,2% com 2.000): mais avaliações significam mais credibilidade, mas com retornos decrescentes. Passe o mouse sobre a nota para ver a confiança para o total de avaliações deste local.",
     "meth.more": "Leia a explicação completa →",
+    "video.play": "Ver o vídeo",
+    "video.note": "O vídeo está no Instagram e só carrega depois do clique. A partir daí, o Instagram pode gravar os próprios cookies.",
+    "video.open": "Abrir no Instagram",
+    "video.title": "Vídeo do Instagram deste local",
     "sug.title": "Sugestões",
     "sug.desc": "Você também pode gostar de:",
     "sug.more": "Ver local",
@@ -95,6 +103,19 @@ document.querySelectorAll('.wwww-icon').forEach(function(tile) {
 });
 // The card that leads back to the Eat & Drink page carries that section's icon.
 document.querySelectorAll('.suggest-back-icon').forEach(function(el) { el.innerHTML = siteIcon('food'); });
+
+// ── INSTAGRAM VIDEO: nothing is requested from Instagram until the visitor asks for the video ──
+document.querySelectorAll('.venue-video').forEach(function(box) {
+  box.querySelector('.venue-video-play').addEventListener('click', function() {
+    const frame = document.createElement('iframe');
+    frame.title = venueText('video.title');
+    frame.src = box.dataset.video;
+    frame.allowFullscreen = true;
+    frame.setAttribute('scrolling', 'no');
+    box.replaceWith(frame);
+    frame.focus();
+  });
+});
 
 // ── PUBLIC OPINION ──
 const platformNames = {

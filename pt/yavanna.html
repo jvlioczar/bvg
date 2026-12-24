@@ -11,10 +11,10 @@
 <meta property="og:title" content="Yavanna (Encerrado) — Restaurante e Bar à Base de Plantas em Paddington | Brisbane Vegan Guide">
 <meta property="og:description" content="O Yavanna foi um restaurante e bar à base de plantas em Paddington, Brisbane — hoje encerrado. Veja o que ele oferecia no Brisbane Vegan Guide.">
 <meta property="og:url" content="https://brisbaneveganguide.com/pt/yavanna.html">
-<meta property="og:image" content="https://brisbaneveganguide.com/images/logo_yavanna.jpg">
+<meta property="og:image" content="https://brisbaneveganguide.com/images/share/logo_yavanna.jpg">
 <meta property="og:image:type" content="image/jpeg">
-<meta property="og:image:width" content="1080">
-<meta property="og:image:height" content="1080">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Logo de Yavanna (Closed)">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:locale:alternate" content="en_AU">
@@ -145,18 +145,17 @@
       <!-- RIGHT: Instagram embed -->
       <!-- ============================================================
            VENUE MEDIA — Replace per venue:
-           - src: Instagram reel/post embed URL
+           - data-video: Instagram reel/post embed URL (loaded by venue.js only after the click); the link below it opens the same post
            - Each venue should have a featured reel or post
            - Format: https://www.instagram.com/reel/REEL_ID/embed/
            - Recommended: vertical video (reel) for best fit
            ============================================================ -->
       <div class="venue-intro-media">
-        <iframe title="Instagram video from this venue" loading="lazy" src="https://www.instagram.com/reel/C5jyjyaSflx/embed/"
-          allowtransparency="true"
-          scrolling="no"
-          frameborder="0"
-          allowfullscreen>
-        </iframe>
+        <div class="venue-video" data-video="https://www.instagram.com/reel/C5jyjyaSflx/embed/">
+          <button type="button" class="venue-video-play"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true" focusable="false"><path d="M7 4.5v15l12.5-7.5z"/></svg><span data-i18n="video.play">Ver o vídeo</span></button>
+          <p class="venue-video-note" data-i18n="video.note">O vídeo está no Instagram e só carrega depois do clique. A partir daí, o Instagram pode gravar os próprios cookies.</p>
+          <a class="venue-video-open" href="https://www.instagram.com/reel/C5jyjyaSflx/" target="_blank" rel="noopener" data-i18n="video.open">Abrir no Instagram</a>
+        </div>
       </div>
 
     </div>

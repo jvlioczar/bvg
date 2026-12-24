@@ -1090,3 +1090,10 @@ body .page-header > .page-icon.again-b .late { animation: lateInB 0.45s cubic-be
   25%  { opacity: 1; }
   to   { opacity: 1; transform: none; }
 }
+
+/* ── PRINT ── the menu, the video box and the buttons stay out of the paper */
+@media print {
+  .nav, .nav-overlay, .mobile-menu, .skip-link, .scroll-hint, .venue-intro-media, .footer-nav { display: none !important; }
+  .anim { opacity: 1 !important; transform: none !important; }
+  .page, body .page-header { padding-top: 0; }
+}
