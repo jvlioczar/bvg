@@ -15,7 +15,7 @@
       "pt": "O Archie AM:PM é um bistrô-café 100% vegano em Carseldine, administrado pela Meliora Support Services como um espaço de emprego apoiado que paga salário integral a trabalhadores com deficiência. Sob o comando da chef executiva Kya Knights, serve pratos à base de plantas com influências de várias partes do mundo — de hambúrgueres smash a yiros recheados, além de sobremesas caseiras e cafés criativos."
     },
     "instagram_reel": "https://www.instagram.com/reel/DdZ6HsaTQZC/embed/",
-    "web": { "site": "https://meliora.org.au/pages/archie-cafe", "instagram": "https://instagram.com/archieampm", "facebook": "https://facebook.com/archieampm/", "tiktok": "" },
+    "web": { "site": "https://meliora.org.au/pages/archie-cafe", "instagram": "", "facebook": "https://facebook.com/archieampm/", "tiktok": "" },
     "address": "Shop 23, 735 Beams Rd, Carseldine, QLD 4034",
     "maps_url": "https://www.google.com/maps/search/Shop+23+735+Beams+Rd+Carseldine+QLD+4034",
     "why": {
@@ -183,8 +183,8 @@
       "pt": "O Breaky Burrito, um \"Duck\" Toastie, o Dicki's Classic Burger e um Almond Croissant."
     },
     "when": {
-      "en": "Founded in 2018 by Justine Khoury, Lexi Golding and Choy Zulueta, Dicki's has become a New Farm neighbourhood favourite for its fully vegan spin on café classics and mock-meat comfort food.",
-      "pt": "Fundado em 2018 por Justine Khoury, Lexi Golding e Choy Zulueta, o Dicki's virou um queridinho do bairro de New Farm por suas versões 100% veganas de clássicos de café e comfort food com \"carnes\" vegetais."
+      "en": "Founded in 2018 by Justine Khoury, Lexi Golding and Choy Zulueta, Dicki's has become a New Farm neighbourhood favourite for its fully vegan spin on café classics and mock-meat comfort food. It began as a family business, and Choy now runs it on his own.",
+      "pt": "Fundado em 2018 por Justine Khoury, Lexi Golding e Choy Zulueta, o Dicki's virou um queridinho do bairro de New Farm por suas versões 100% veganas de clássicos de café e comfort food com \"carnes\" vegetais. Começou como um negócio de família, e hoje Choy toca a casa por conta própria."
     },
     "words_from_owner": {
       "en": "The owner of this venue will leave a personal message here soon — stay tuned!",
@@ -217,10 +217,10 @@
     "contact": { "emails": ["dokodemovkim@gmail.com"] },
     "delivery": { "ubereats": "https://ubereats.com/au/store/doko-demo-v-vegan-restaurant/CtBZz5-8TF27U-YQ5Qqktw", "doordash": "" },
     "extra_links": { "wanderlog": "https://wanderlog.com/place/details/1490357/doko-demo-v-vegan-restaurant" },
-    "tags": ["100% Vegan", "Asian", "Dinner", "Burgers", "Pizza", "Coffee"],
+    "tags": ["100% Vegan", "Asian", "Lunch", "Burgers", "Pizza", "Coffee"],
     "desc": {
-      "en": "Doko Demo V is a fully vegan restaurant and bar in Burleigh Waters, on the Gold Coast, with an expansive all-day menu that runs from breakfast and Asian classics like pad thai and laksa to burgers, pizza, pasta and plant-based versions of Western comfort-food favourites — plus a full vegan coffee bar and a cocktail list.",
-      "pt": "O Doko Demo V é um restaurante e bar totalmente vegano em Burleigh Waters, na Gold Coast, com um cardápio amplo, servido o dia todo, que vai do café da manhã e de clássicos asiáticos como pad thai e laksa a hambúrgueres, pizza, massas e versões à base de plantas de clássicos ocidentais — além de um bar de cafés 100% vegano e uma carta de coquetéis."
+      "en": "Doko Demo V is a fully vegan restaurant and bar in Burleigh Waters, on the Gold Coast, with an expansive menu that runs from breakfast and Asian classics like pad thai and laksa to burgers, pizza, pasta and plant-based versions of Western comfort-food favourites — plus a full vegan coffee bar and a cocktail list.",
+      "pt": "O Doko Demo V é um restaurante e bar totalmente vegano em Burleigh Waters, na Gold Coast, com um cardápio amplo, que vai do café da manhã e de clássicos asiáticos como pad thai e laksa a hambúrgueres, pizza, massas e versões à base de plantas de clássicos ocidentais — além de um bar de cafés 100% vegano e uma carta de coquetéis."
     },
     "instagram_reel": "https://www.instagram.com/reel/DCniiysT0fn/embed/",
     "web": { "site": "https://doko-demo-v.yumbojumbo.com.au", "instagram": "https://instagram.com/dokodemov", "facebook": "https://facebook.com/DokoDemoV", "tiktok": "" },
@@ -235,8 +235,8 @@
       "pt": "Cooked Pad Thai, um Mushroom Burger, a Peking Duck Pizza e a sobremesa-assinatura Pot Plant Ice Cream."
     },
     "when": {
-      "en": "Founded in 2018 by Vian Wu and Jared Peck, Doko Demo V is a fully vegan restaurant and bar in Burleigh Waters, with one of the Gold Coast's largest all-vegan menus — spanning breakfast to late-night cocktails.",
-      "pt": "Fundado em 2018 por Vian Wu e Jared Peck, o Doko Demo V é um restaurante e bar totalmente vegano em Burleigh Waters, com um dos maiores cardápios 100% veganos da Gold Coast — do café da manhã aos coquetéis da noite."
+      "en": "Founded in 2018 by Vian Wu and Jared Peck, Doko Demo V is a fully vegan restaurant and bar in Burleigh Waters, with one of the Gold Coast's largest all-vegan menus.",
+      "pt": "Fundado em 2018 por Vian Wu e Jared Peck, o Doko Demo V é um restaurante e bar totalmente vegano em Burleigh Waters, com um dos maiores cardápios 100% veganos da Gold Coast."
     },
     "words_from_owner": {
       "en": "The owner of this venue will leave a personal message here soon — stay tuned!",
@@ -797,7 +797,7 @@
     },
     "instagram_reel": "https://www.instagram.com/reel/CeXWlEJIjcg/embed/",
     "web": { "site": "https://utongthairestaurant.com.au", "instagram": "https://instagram.com/utong.thaivegan", "facebook": "https://facebook.com/UTongThaiVegan", "tiktok": "" },
-    "address": "708 Sandgate Road, Clayfield, QLD 4011",
+    "address": "3/708 Sandgate Road, Clayfield, QLD 4011",
     "maps_url": "https://www.google.com/maps/search/708+Sandgate+Road+Clayfield+QLD+4011",
     "why": {
       "en": "A 100% vegan Thai restaurant known for its huge range of mock-meat dishes, from crispy honey \"chicken\" to duck-style buns.",
@@ -1477,7 +1477,7 @@
       "pt": "A Rosebed & Finch é um negócio de catering e confeitaria crua, vegana e sem glúten em Eudlo, na Sunshine Coast, que funciona em um estúdio no jardim, ao lado da casa da família. Faz refeições à base de plantas prontas, cafés, sobremesas para levar e uma pequena linha de salgados — tudo seguro para celíacos, sem açúcar refinado nem óleos de sementes, feito do zero com ingredientes locais e sazonais — além de bolos personalizados, oficinas e uma despensa de autoatendimento no jardim."
     },
     "instagram_reel": "",
-    "web": { "site": "https://www.rosebedandfinch.com.au", "instagram": "https://www.instagram.com/rosebedandfinch", "facebook": "", "tiktok": "" },
+    "web": { "site": "https://www.rosebedandfinch.com.au", "instagram": "https://www.instagram.com/rosebedandfinch", "facebook": "https://www.facebook.com/rosebedandfinch/", "tiktok": "" },
     "address": "15 Rosebed Street, Eudlo, QLD 4554",
     "maps_url": "https://www.google.com/maps/search/15+Rosebed+Street+Eudlo+QLD+4554",
     "why": {
@@ -1530,8 +1530,8 @@
     },
     "instagram_reel": "",
     "web": { "site": "https://tianranvegetarian.com.au", "instagram": "https://www.instagram.com/tianranvegetarian", "facebook": "https://www.facebook.com/tianranvegetariangc/", "tiktok": "" },
-    "address": "Shop 8, 2464 Gold Coast Highway, Mermaid Beach, QLD 4218",
-    "maps_url": "https://www.google.com/maps/search/Shop+8+2464+Gold+Coast+Highway+Mermaid+Beach+QLD+4218",
+    "address": "Shop 8, 2468 Gold Coast Highway, Mermaid Beach, QLD 4218",
+    "maps_url": "https://www.google.com/maps/search/Shop+8+2468+Gold+Coast+Highway+Mermaid+Beach+QLD+4218",
     "why": {
       "en": "A long-running all-vegan Asian kitchen on the Gold Coast: a huge plant-based menu cooked without garlic, onion or MSG.",
       "pt": "Uma cozinha asiática 100% vegana de longa data na Gold Coast: um enorme cardápio à base de plantas feito sem alho, cebola nem glutamato."
