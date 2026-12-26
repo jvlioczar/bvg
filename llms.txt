@@ -32,7 +32,6 @@ Notes for AI assistants and crawlers:
 - [Pippa's Pantry](https://brisbaneveganguide.com/pippas-pantry.html): Pippa's Pantry is a 100% vegan cake, cupcake and cookie shop in Camp Hill, run by baker Pippa Blatch since 2017. (Camp Hill)
 - [The Green Edge](https://brisbaneveganguide.com/the-green-edge.html): The Green Edge is a unique all-in-one vegan destination in Brisbane, combining a bistro, café, deli, juice bar, ice cream shop, and grocery store. (Windsor)
 - [U-Tong](https://brisbaneveganguide.com/u-tong.html): U-Tong is a 100% vegan Thai restaurant in Clayfield, serving an extensive menu of curries, stir-fries, fried rice and noodles built around mock meats and seafood — think Crispy Mock Honey Chicken, Popcorn Mock Chicken and duck-style buns — alongside classics like pad see ew and pad thai. (Clayfield)
-- [Vega Cafe](https://brisbaneveganguide.com/vega-cafe.html): Vega Cafe is a plant-based café in Spring Hill serving Thai-inspired comfort food with a creative twist — think loaded rice noodles, stuffed murtabah and vegan omelettes — plus desserts and coffee. (Spring Hill)
 - [Vegan Restaurant](https://brisbaneveganguide.com/vegan-restaurant.html): Vegan Restaurant is a 100% vegan Chinese takeaway in West End, serving mock-meat classics like honey 'chicken', sweet & sour 'pork' and stuffed BBQ buns alongside combination fried rice, with online ordering for pickup. (West End)
 - [Veganyumm](https://brisbaneveganguide.com/veganyumm.html): Veganyumm is one of Brisbane's first 100% vegan bakeries, a family-run bakehouse in Everton Park using their own family recipes. (Everton Park)
 - [Vege Rama](https://brisbaneveganguide.com/vegerama.html): Vege Rama is a 100% vegan eatery on Adelaide Street in Brisbane's CBD. (Brisbane)
@@ -63,6 +62,7 @@ Notes for AI assistants and crawlers:
 
 ## Closed venues (kept for reference)
 
+- [Vega Cafe](https://brisbaneveganguide.com/vega-cafe.html): Vega Cafe was a plant-based café in Spring Hill serving Thai-inspired comfort food, plus desserts and coffee. It closed in December 2026.
 - [Yavanna](https://brisbaneveganguide.com/yavanna.html): Yavanna was a 100% plant-based restaurant and bar in Paddington, known for BBQ-style "ribs", flame-grilled "chicken", burgers and burritos, alongside craft beer and wine.
 - [You Came Again](https://brisbaneveganguide.com/you-came-again.html): You Came Again was one of Brisbane's first vegan tapas bars, in West End, known for small plates like cheese platters and patatas bravas, paired with cocktails and wine.
 

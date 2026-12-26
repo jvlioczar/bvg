@@ -198,7 +198,7 @@ const SITE_TITLE_PT = {
   'plant-baked': 'Plant Baked — Sobremesas Veganas Sem Glúten por Atacado | Brisbane Vegan Guide',
   'sweet-nectar': 'Sweet Nectar — Sobremesas Veganas Integrais por Atacado | Brisbane Vegan Guide',
   'u-tong': 'U-Tong — Tailandês Vegano em Clayfield | Brisbane Vegan Guide',
-  'vega-cafe': 'Vega Cafe — Café Vegano · Cozinha Tailandesa em Spring Hill | Brisbane Vegan Guide',
+  'vega-cafe': 'Vega Cafe (Encerrado) — Café Vegano · Cozinha Tailandesa em Spring Hill | Brisbane Vegan Guide',
   'vegan-restaurant': 'Vegan Restaurant — Chinês Vegano em West End | Brisbane Vegan Guide',
   'veganyumm': 'Veganyumm — Padaria Vegana em Everton Park | Brisbane Vegan Guide',
   'vegerama': 'Vege Rama — Comida Vegana na Adelaide Street, CBD | Brisbane Vegan Guide',

@@ -836,33 +836,33 @@
     "slug": "vega-cafe",
     "name": "Vega Cafe",
     "vegan": "Yes",
-    "badge": "Last day: 27 December",
-    "badge_pt": "Último dia: 27 de dezembro",
+    "badge": "Closed",
     "founders": ["Pratana Langkapinth", "Prince Khamkaew"],
     "founded": 2021,
+    "closed": 2026,
     "contact": { "emails": ["winfinitycafe@gmail.com"] },
     "delivery": { "ubereats": "https://ubereats.com/au/store/vega-cafe/XFxZTnOsXu-nabjOLcVoRw", "doordash": "https://doordash.com/store/vega-cafe-spring-hill-25010030" },
     "extra_links": { "wanderlog": "https://wanderlog.com/place/details/9257960/vega-cafe" },
     "tags": ["99% Vegan", "Café", "Thai", "Brunch", "Gluten-Free", "Dinner"],
     "desc": {
-      "en": "Vega Cafe is a plant-based café in Spring Hill serving Thai-inspired comfort food with a creative twist — think loaded rice noodles, stuffed murtabah and vegan omelettes — plus desserts and coffee. The whole menu is vegan, with cow's milk available on request. Vega Cafe closes for good after Christmas 2026, so catch it while you can.",
-      "pt": "O Vega Cafe é um café à base de plantas em Spring Hill com comida reconfortante de inspiração tailandesa e um toque criativo — pense em macarrão de arroz caprichado, murtabah recheado e omeletes veganas — além de sobremesas e café. Todo o cardápio é vegano, com leite de vaca disponível a pedido. O Vega Cafe fecha de vez depois do Natal de 2026, então aproveite enquanto dá."
+      "en": "Vega Cafe was a plant-based café in Spring Hill serving Thai-inspired comfort food, including loaded rice noodles, stuffed murtabah and vegan omelettes, plus desserts and coffee. The whole menu was vegan, with cow's milk available on request. It closed for good in December 2026.",
+      "pt": "O Vega Cafe foi um café à base de plantas em Spring Hill, com comida reconfortante de inspiração tailandesa, como macarrão de arroz, murtabah recheado e omeletes veganas, além de sobremesas e café. Todo o cardápio era vegano, com leite de vaca disponível a pedido. Fechou de vez em dezembro de 2026."
     },
     "instagram_reel": "https://www.instagram.com/reel/DcBilf1OUcQ/embed/",
     "web": { "site": "https://vegacafe.com.au/", "instagram": "https://instagram.com/vega_cafe_", "facebook": "https://facebook.com/vegacafebrisbane", "tiktok": "" },
     "address": "1/448 Boundary Street, Spring Hill, QLD 4000",
     "maps_url": "https://www.google.com/maps/search/1+448+Boundary+Street+Spring+Hill+QLD+4000",
     "why": {
-      "en": "A plant-based café in Spring Hill blending Thai flavours with creative brunch and dinner dishes, with plenty of gluten-free options too.",
-      "pt": "Um café à base de plantas em Spring Hill que mistura sabores tailandeses com pratos criativos de brunch e jantar, com bastantes opções sem glúten também."
+      "en": "A plant-based café in Spring Hill, now closed, that blended Thai flavours with creative brunch and dinner dishes and had plenty of gluten-free options.",
+      "pt": "Um café à base de plantas em Spring Hill, hoje encerrado, que misturava sabores tailandeses com pratos criativos de brunch e jantar e tinha bastantes opções sem glúten."
     },
     "what_to_order": {
-      "en": "The First-Kiss rice noodles, a Croffle Stack, Murtabah, and the Vega Wonder for dessert.",
-      "pt": "O macarrão First-Kiss, um Croffle Stack, o Murtabah e o Vega Wonder de sobremesa."
+      "en": "When it was open, the menu included the First-Kiss rice noodles, a Croffle Stack, Murtabah and the Vega Wonder for dessert.",
+      "pt": "Quando estava aberto, o cardápio tinha o macarrão First-Kiss, o Croffle Stack, o Murtabah e o Vega Wonder de sobremesa."
     },
     "when": {
-      "en": "Founded in 2021 by Pratana Langkapinth and Prince Khamkaew, Vega Cafe also hosts monthly board game nights and lunch specials for its Spring Hill regulars.",
-      "pt": "Fundado em 2021 por Pratana Langkapinth e Prince Khamkaew, o Vega Cafe também promove noites mensais de jogos de tabuleiro e pratos do dia no almoço para seus clientes fiéis de Spring Hill."
+      "en": "Founded in 2021 by Pratana Langkapinth and Prince Khamkaew, Vega Cafe hosted monthly board game nights and lunch specials for its Spring Hill regulars until it closed in December 2026.",
+      "pt": "Fundado em 2021 por Pratana Langkapinth e Prince Khamkaew, o Vega Cafe promoveu noites mensais de jogos de tabuleiro e pratos do dia no almoço para seus clientes fiéis de Spring Hill até fechar, em dezembro de 2026."
     },
     "words_from_owner": {
       "en": "The owner of this venue will leave a personal message here soon — stay tuned!",
